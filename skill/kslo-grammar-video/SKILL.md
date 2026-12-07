@@ -47,6 +47,8 @@ content as described below and keep `$P/reference/` for consulting. Never edit t
 1. **Plan (no generation).** Draft the running order and the word-for-word body script in
    `scripts/single_script.py` (same data shape as the reference) per `script_writing.md`. Outro-card points = the unit's
    **real grammar points only**. Estimate timing with the measured speaking rate.
+   Write a concise topic introduction Kayla can explain in full; the book's opening passage is not a template.
+   Script a brief spoken takeaway for each recap sheet. Split a crowded recap into separately held sheets, shown one at a time.
 2. **GATE 1: script approval.** `python3 scripts/build_body_doc.py`. Show the body-script document (lines, timings,
    on-screen plan) in a blocking ask. Record no voice before approval.
 3. **Voice.** `python3 scripts/tts_lines.py` (TTS respellings for recording only, e.g. `K S Low`, `Ching Yee`; add

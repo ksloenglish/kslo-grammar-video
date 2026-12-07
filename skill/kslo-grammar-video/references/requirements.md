@@ -29,12 +29,12 @@ Use this order, adapting the number of levels and the point of the one reusable 
 
 1. **L0 logo opening** — logo, series title and unit title; music sting.
 2. **L1 reusable intro clip** — Kayla greeting K S Lo students, with the on-screen title/overview.
-3. **Hook** — a contextualised question or source example that is answered later.
+3. **Topic introduction** — after the reusable welcome, introduce one easy-to-follow idea. Use an original short example, a familiar action or a minimal contrast that Kayla explains as it appears. The book guides the grammar, not the opening wording. A puzzle or later callback is optional; do not display unaddressed passages.
 4. **Overview map** — show the unit's system/map before its levels where suitable.
 5. **Levels** — level card then the approved form/use/explanation scenes for each real grammar point.
 6. **T reusable transition clip** — normally between the two broad halves of the lesson.
 7. **Quiz** — question, three-second 3–2–1 countdown, then answer/explanation.
-8. **Cheat sheet** — concise 'Pause & screenshot!' recap.
+8. **Narrated screenshot recap** — use one sheet only if it reads comfortably. Otherwise group by grammar point and show the sheets one by one. Kayla briefly restates each sheet's main point while it is visible. Hold each finished sheet still at full brightness for reading and a screenshot; do not shrink the type, speed up the voice or make students pause to get the explanation.
 9. **L3 reusable outro clip** — card lists only the unit's actual grammar points.
 10. **L4 end card** — fade fully to black and to silence; hold black/silence before EOF.
 

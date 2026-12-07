@@ -18,7 +18,7 @@ Use the sequence below, not every possible scene. Fit it to the actual unit and 
 |---|---|---|
 | L0, 4 s | Brand and title | Logo opening; series + unit title only |
 | L1, about 16–18 s | Welcome and promise | Generic reusable intro; title/overview on the left; Kayla name tag |
-| Hook, 8–12 s | Create a question answered later | Source speech bubbles or a contrast pair, **with context labels**; question/plot promise |
+| Topic introduction, about 8–12 s if sufficient | Let students grasp one grammar idea on first viewing | Write a brief original situation, sentence or contrast; cue only the text that Kayla uses and explain it immediately. No textbook puzzle or later callback is required. |
 | Overview map, 10–15 s | Give students the whole system | 2×2 map, colour key, labelled categories |
 | Each level card, voice + 1.2 s | Reset attention | LEVEL card with the real grammar point, not a device name |
 | Form scene, 7–12 s | Show construction before use | Token/formula blocks: pronoun + auxiliary + verb ending; regular/irregular pair cards |
@@ -26,10 +26,12 @@ Use the sequence below, not every possible scene. Fit it to the actual unit and 
 | Diagram/contrast, 8–25 s | Show relation/exception | Timelines, long/short bars, right/wrong pairs, inside/outside story zones, plot-twist comparison |
 | T, about 4 s | Refresh attention | Reusable transition between the two broad halves |
 | Quiz, 7–9 s each | Retrieval, not passive viewing | Boss-quiz intro; solid blank; 3–2–1; spoken answer, grammar tag and reason |
-| Cheat sheet, 8 s + read hold | Consolidate | Map/summary strips and 'Pause & screenshot!' |
+| Narrated recap, time per sheet = speech plus reading hold | Make each main point easy to remember and capture | One readable sheet or several shown in sequence. Give each a grammar heading, minimal cues and Kayla's exact spoken takeaway. Leave a still, full-brightness 'Pause & screenshot!' moment on each. |
 | L3, about 10 s; L4, about 6 s | Close and retain | Reusable outro with **real grammar-point** chips; black and silent end card |
 
 For the completed unit this order became: opening → intro → Snow White hook → Tense Map → Levels 1–2 → transition → Levels 3–4 → Boss quiz → cheat sheet → outro → end card. The final allowed duration was 5:19.6 because the design-led review holds made it readable.
+
+That is a historical running order, not a requirement to reproduce the opening passage or single dense recap. For a new topic, put the opening example and its explanation side by side in the script. For each recap sheet, ask: 'Can a student tell me the takeaway from the narration alone, and capture the supporting example in a single screenshot?' Split by meaning until both tests pass. Budget the extra time; brevity means fewer words, not faster speech.
 
 ## Scene-writing patterns that work
 

@@ -5,6 +5,8 @@ Run all applicable gates from the project root (`$P`) or the stated directory. *
 ## 1. Pre-render content and asset gate
 
 - [ ] **Approved source and title:** teacher has approved the body script, source-page changes, title-only naming, sentence wording and quiz key.
+- [ ] **Opening comprehension:** compare the first topic-specific screen with Kayla's line. Remove any background passage students would have to read on their own. Kayla explains the example and its grammar point without requiring prior book knowledge.
+- [ ] **Spoken, screenshot-ready recap:** check each complete sheet at viewing size and listen to it without looking. Kayla briefly restates its main point; the narration is not just a screenshot instruction. If text is dense, split by meaning and verify each sheet's stable reading hold in the final video.
 - [ ] **Real grammar recaps:** level labels, header chips, quiz grammar tags, cheat sheet, outro chips and chapters name source grammar points, never teaching devices.
 - [ ] **Avatar/library integrity:** use supplied Kayla sprites and generic retimed intro/transition/outro. Check the library clip's pronunciation, gesture timing, neutral endpoints and no slow/stretched tail if it changed.
 - [ ] **TTS take audit:** every take has a falling statement tone, clear phrase/function words, natural delivery, no extra sound and measured/risk-listened pronunciation. Do not use ASR as proof of accent/stress/final consonants.
