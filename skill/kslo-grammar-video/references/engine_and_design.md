@@ -135,13 +135,29 @@ high-contrast text. Keep clear space between the capsule and the example's visib
 stretch the capsule across the full row or apply the treatment to unrelated text or ordinary timeline labels.
 Check the capsule's bounds, text contrast and separation at full resolution and final viewing size.
 
+## Teaching-point scope for suffix emphasis — 9 December 2026, 21:50:33 HKT
+
+Highlight or underline only inflectional suffixes that form part of the grammar point being taught on that screen.
+This supersedes the earlier blanket instruction to emphasise all inflectional suffixes in context. In the contextual
+label 'Two actions at the same time', keep the plural '-s' in 'actions' plain: this screen teaches simultaneous actions,
+not noun plurals. Emphasise '-s' in 'plays', '-ed' in 'walked' or '-ing' in 'walking' only where that ending is directly
+taught. Headings, labels, incidental examples and quiz instructions remain plain by default. Do not auto-mark every
+word ending or apply emphasis merely because a word is inflected. A future topic that teaches noun plurals may
+emphasise the plural morphology it actually teaches; noun suffixes are not categorically excluded.
+
+Map each planned suffix mark to the approved current grammar point and exact characters before building/reviewing.
+Keep irrelevant suffixes plain in all reveal and hold states. Retain relevant phrase underlines and the no-double-
+underline construction below: a taught suffix inside an underlined phrase uses contrasting fill, not a second line.
+Independent taught suffix marks without a parent underline may remain; incidental marks must be removed. Preserve
+the v7 upper-heading gap, independent v6 capsule gap and approved arrowless continuous-action interval convention.
+
 ## Nested suffix emphasis and timeline bands — 9 December 2026, 20:16 HKT
 
-Keep the primary underline beneath the whole verb or verb phrase. When an inflectional suffix inside that underlined
-span needs its own emphasis, replace the nested second underline with a contrasting fill highlight behind the suffix
-letters only. Keep the suffix attached, legible and morphologically correct throughout the reveal. Preserve the
-existing semantic palette and surrounding wording. Leave independent suffix marks with no parent underline unchanged;
-this rule does not remove all suffix underlines or highlight whole sentences.
+Apply the current teaching-point scope above first. Keep a relevant primary underline beneath the whole verb or verb
+phrase. When its directly taught inflectional suffix needs emphasis, replace the nested second underline with a
+contrasting fill highlight behind the suffix letters only. Keep the suffix attached, legible and morphologically
+correct throughout the reveal. Preserve the existing semantic palette and surrounding wording. Keep independent
+taught suffix marks with no parent underline; remove incidental suffix emphasis. Never highlight whole sentences.
 
 Give each timeline a separate band, including its axis, ticks, action marks, labels, notes, brackets and relevant
 illustration. Measure the union of their actually visible bounds after fonts load and transforms apply. The lowest

@@ -116,8 +116,13 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   correction and measure each optical gap independently against its baseline. Preserve v5 timeline clearances and
   readable type (`engine_and_design.md`, `qa_checklist.md`; Ken corrected the heading interpretation on
   9 December 2026, 21:39:48 HKT; the 21:20 heading-to-divider interpretation is superseded).
-- Retain the primary whole-verb/phrase underline; use a contrasting fill highlight for a nested inflectional suffix,
-  never a second underline. Leave independent suffix marks without a parent underline unchanged.
+- Highlight or underline only inflectional suffixes directly taught in the current grammar point. Keep the plural
+  '-s' in 'Two actions at the same time' plain; mark 'plays', 'walked' or 'walking' only where their suffix is taught.
+  Keep headings, labels, incidental examples and quiz instructions plain by default. A future noun-plural lesson may
+  emphasise its taught plural suffixes. This supersedes the earlier blanket all-suffix rule (21:50:33 HKT, 9 December).
+- Retain a pedagogically relevant primary whole-verb/phrase underline; use a contrasting fill highlight for its taught
+  nested inflectional suffix, never a second underline. Keep independent taught suffix marks without a parent underline;
+  remove incidental suffix emphasis under the current teaching-point rule (`engine_and_design.md`, `qa_checklist.md`).
 - Give each timeline its own band. Measure clearance from all visible labels, notes and brackets, not the axis;
   target roughly ≥48 px between bands and ≥64 px to the frame bottom at 1080p where practical, including entrance poses
   (`engine_and_design.md`, `qa_checklist.md`).

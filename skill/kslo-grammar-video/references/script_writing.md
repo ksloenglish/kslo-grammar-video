@@ -99,5 +99,5 @@ Use a source of truth such as `scripts/single_script.py` and generate the approv
 - Address 'K S Lo students'; use British English and British spellings such as *practising*.
 - Use single quotation marks for quoted words/sentences in documents and screen copy where typography permits.
 - Never write a unit number, episode number or S2 label into title/intro/outro speech.
-- Keep examples, grammar terminology and the spoken/on-screen relationship accurate. Highlight only the words being taught.
+- Keep examples, grammar terminology and the spoken/on-screen relationship accurate. Highlight or underline only inflectional suffixes directly taught in the current grammar point (21:50:33 HKT, 9 December correction). Keep the plural '-s' in 'Two actions at the same time' plain. Mark 'plays', 'walked' or 'walking' only where their suffixes are taught; headings, labels, incidental examples and quiz instructions are plain by default. A future noun-plural lesson may emphasise its taught plural morphology. Map each suffix mark to the teaching point; retain no double underline and use contrasting fill for a taught suffix nested inside a relevant phrase underline.
 - Plan all reader-facing holds from the beginning. Do not solve an unreadable scene by shortening the text or speeding Kayla without teacher approval.

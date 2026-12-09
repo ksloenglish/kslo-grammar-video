@@ -246,3 +246,21 @@ Do not access attachments, generate/upload/publish media, edit topic INDEX/NOTES
 or wait for installation. Reconcile a trailing local snapshot only when its complete package is a verified ancestor
 with no unique edits; stop on divergence. Documentation completion does not await actual media QA. Implementation,
 encoded optical QA, programme acceptance and publication remain separate gates; no media PASS is claimed here.
+
+## Teaching-point suffix clarification — 9 December 2026, 21:50:33 HKT
+
+Ken corrected the earlier blanket suffix-emphasis instruction: 'Only highlight and underline inflectional suffixes
+that are part of the grammar point being taught.' Apply that scope before selecting a highlight or underline.
+In 'Two actions at the same time', keep the plural '-s' in 'actions' plain. Mark the endings in 'plays', 'walked'
+or 'walking' only where directly taught. Keep headings, labels, incidental examples and quiz instructions plain
+by default. A future noun-plural topic may emphasise the plural morphology it actually teaches; do not ban all
+noun plural marks. Preserve relevant phrase underlines and no double underline: a taught nested suffix uses
+contrasting fill, while independent taught suffix marks may remain. Remove incidental suffix emphasis.
+
+The active scoped rules replace blanket wording in the skill, standing requirements, current December body brief,
+script-writing reference and design/QA checks. Historical correction entries remain chronology, not permission to
+reintroduce blanket marking. Preserve all v7 spacing and timeline rules, the independent v6 contextual capsule
+correction and the 21:48 arrowless round-capped interval convention. Record this as a separate documentation
+commit and sync the public skill package and private vault with the same guards. Leave topic INDEX/NOTES, scene
+files, media, historical releases and settings unchanged. Documentation completion and source delivery do not
+await installation or media QA; rendering, encoded checks, teacher acceptance and publication remain separate.
