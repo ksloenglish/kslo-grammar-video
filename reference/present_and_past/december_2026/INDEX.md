@@ -83,3 +83,9 @@ Private review: `short11/review/Kayla_timelines_in_motion_v11.mp4` (1,144 frames
 ## 10 December 2026 — spoken reasons for grammar choices
 
 Two annotations on the private v11 excerpt (3.759521 s and 22.147291 s) prompted a narration amendment. The stopped walk must support a spoken explanation of the simple past; the bell event must be distinguished aloud from the walk in progress. Apply the same principle to comparable teaching visuals, not decorative objects. The draft is indexed privately under `short12/records/production_index.json`. V11 remains the latest rendered excerpt. No amended narration has been approved or recorded, and no full programme has been rendered.
+
+## 10 December 2026 — private narration and timeline review 12
+
+The seven amended passages were approved for recording at 03:52 HKT. This supersedes the proposal status above. The chaptered recording is `short12/review/Kayla_approved_narration_v12.m4a` (1:38.687; SHA-256 `fe3144d859c54ef96a05dbb044901c2490d7e7e0c30330f3aeebd6316ae2a717`). The private timeline preview is `short12/review/Kayla_timelines_in_motion_v12.mp4` (54.067 s; SHA-256 `7c18850459ab0ee83aefb2c3e209ed84d8ca01fb8a33aa86d00293e58072355f`). Its English and written Hong Kong Chinese subtitle tracks each contain 14 cues. No review media are hosted here.
+
+The measured 22-scene lesson schedule is 4:59.733. No full lesson has been rendered. `short12/records/production_index.json` indexes current audio, native pictures, timing and checks. For scene 02, use the new prepared WAV with the native picture; the old plate’s baked audio is obsolete. Teacher review, visual approval before the full render and later release acceptance remain separate.
