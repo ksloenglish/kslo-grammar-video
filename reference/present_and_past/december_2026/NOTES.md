@@ -47,3 +47,9 @@ variation for limb separation. This topic-only direction does not recolour Kayla
 This update publishes **skill instructions and records only**. It contains no private media or feedback attachments
 and does not certify replacement figures, a finished revision 3, final audio or the full lesson. Visual approval,
 full render, acceptance and permission to publish remain separate gates.
+
+### 9 December 2026, 20:11 HKT — private motion excerpt v3
+
+The private review file `short03/review/Kayla_timelines_in_motion_v3.mp4` is 1,114 frames (37.133 s) at 1920 × 1080/30. SHA-256 `6af86ce74e25e7e4f42d9e7bf57ff32c1a90074407ddb08b632c54a505366e8a`. Its first 29.133 s preserve the three native-timed teaching excerpts and recorded voice; the last eight seconds show the replacement walker and cyclist enlarged at normal cadence, travelling rightwards against a fixed ground. Both use one ink. A measured deceleration and planted-foot settle replace the abrupt arrival; the endpoint marker sits below the feet. The rider’s shoulders and elbows absorb the pedal movement, with hands and feet held to their targets. A slight crease behind the far knee may be visible enlarged. The annotated sentence remains unboxed on one line under a tinted round-ended remark.
+
+Local recovery: `short03/records/production_index.json`, `web/`, `artwork/walk/actor.json`, `artwork/cycle/actor.json`, `qa/v3/render/travel_qa.json`, `qa/v3/encoded/checks.json`. The original signed Word, v2 gallery and v2 MP4 remain unchanged. The updated layout and movement review rules are in the shared skill. This private excerpt is **not** teacher acceptance, a new full-programme render or publication. The next gate is the teacher’s visual review.
