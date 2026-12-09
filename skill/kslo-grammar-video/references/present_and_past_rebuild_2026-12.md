@@ -144,4 +144,23 @@ time and through the action's end, at normal display size and enlarged. Quantita
 support checks supplement playback per `qa_checklist.md`. This documentation-only update changes no scene, media,
 public topic INDEX/NOTES, settings or account installation; replacement QA and acceptance remain pending.
 
-**Private v13–v14 bell/walk feedback — 10 December 2026:** At **34.372803 s** in v13, Ken requested 'bell rang' near the screen's middle. At **29.935877 s** in v14, he rejected the layout and requested removal of the standalone 'walking' label, a balanced strip and an adjusted walker. On this first bell/walk timeline only, remove that label; preserve the original full sentence and spoken explanation unchanged. Keep the screen-centre aim and align the bell glyph, event dot and 'bell rang' label at the coloured walking strip's actual midpoint. Require equal painted strip lengths to the left and right of the event, with clear 'Past' and 'Now'. Coordinate the walker to reach that midpoint on the original spoken bell cue. Maintain a steady gait and grounded foot contact through the event, keeping the walker visible before 'Now'. Preserve v14 unchanged as rejected teacher-review media; v15 implementation, encoded checks and teacher review remain pending. Do not generalise label removal or event centring to other diagrams.
+**Private v13–v15 bell/walk feedback — 10 December 2026:** At **34.372803 s** in v13, Ken requested 'bell rang' near the screen's middle. At **29.935877 s** in v14, he rejected the layout and requested removal of the standalone 'walking' label, a balanced strip and an adjusted walker. The dated public index records verified private v15: the first timeline's redundant label is removed and the painted strip is balanced around the bell at x960. Its original-cue crossing is at 26.587 s of the private excerpt. Preserve that balance, the full sentence, spoken explanation, clear 'Past'/'Now' and steady grounded gait. Preserve v14 and v15 media unchanged. For later measurements and working status, read the latest dated entry in the [December production index](https://github.com/ksloenglish/kslo-grammar-video/blob/main/reference/present_and_past/december_2026/INDEX.md); do not retain the superseded v15 implementation/encoded-QA 'pending' snapshot. Do not generalise label removal or event centring to other diagrams.
+
+## Private v15 annotation and v16 target — 10 December 2026
+
+Ken's **29.700485 s** v15 annotation requests a slightly shorter coloured strip, a walker matching the preceding scene,
+and an earlier timeline start so the walk continues through the scene's end. For this first bell/walk example, retain
+the balanced, arrowless round-capped interval and removed redundant label. The v16 size target replaces the 90 px walker
+with the preceding past-row **116 px** figure; **120 px** belongs to the other present row, not this comparison.
+
+At normal speed, using the first spoken 'bell' at local **1.82 s** leaves insufficient post-event travel. For this
+example, show the label/reference on that first mention, then ring once as the walker crosses on the second spoken
+'bell' in 'The bell rang once', at local **7.72 s**. The event moves **5.90 s** later; do not change the audio or signed
+wording. This cue separation is specific to this example, not a rule to use every second mention.
+
+Calculate travel before rendering: with constant speed `v`, crossing position `x_bell` and chosen earlier start
+`t_start`, use `x_start = x_bell - v * (7.72 - t_start)`. Remaining travel through the actual scene end `t_end` is
+`v * (t_end - 7.72)`. Fit that travel and the 116 px figure within the visible track while retaining equal painted
+lengths on both sides of the bell. Verify the shortened strip, start time, crossing and end visibility in encoded 1×
+playback, at normal size and enlarged. Record actual measurements and current status in the dated production index.
+This annotation sets revision targets; it grants no teacher acceptance, full-render or publication permission.
