@@ -164,3 +164,19 @@ Calculate travel before rendering: with constant speed `v`, crossing position `x
 lengths on both sides of the bell. Verify the shortened strip, start time, crossing and end visibility in encoded 1×
 playback, at normal size and enlarged. Record actual measurements and current status in the dated production index.
 This annotation sets revision targets; it grants no teacher acceptance, full-render or publication permission.
+
+## Private v16 comparison annotation — 10 December 2026, 05:44:21 HKT
+
+The checked private v16 review is recorded in the [topic production index at `08a8e04e`](https://github.com/ksloenglish/kslo-grammar-video/blob/08a8e04e197f518c48e2a9c2524ddee25eed947b/reference/present_and_past/december_2026/INDEX.md#10-december-2026--larger-walker-and-shorter-interval-private-review-16).
+Use that record for v16 verification evidence, rather than the earlier revision-target snapshot above. For later
+working versions and checks, consult the latest dated entry in the [topic-specific production index](https://github.com/ksloenglish/kslo-grammar-video/blob/main/reference/present_and_past/december_2026/INDEX.md).
+
+Ken annotated **22.087223 s** of v16's continuous comparison. At **05:44:21 HKT on 10 December**, he approved the exact
+replacement final spoken sentence of scene 10: **Both use a form of ‘be’ before the -ing form.**
+
+For this comparison only, remove the standalone past-only auxiliary formula. Keep the two complete examples,
+their walking figures and timelines, and the preceding spoken examples and meanings. Leave all other formula
+displays unchanged. Preserve signed previous continuities, the v16 baseline and earlier review media. The approval
+authorises recording this sentence and preparing a private preview; it records no finished-media verification,
+programme acceptance, full-render or publication permission. This documentation-only update changes no production
+INDEX/NOTES, scene source, media, cache, website or account installation.
