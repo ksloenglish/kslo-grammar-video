@@ -117,3 +117,5 @@ The past-only written formula was removed. The replacement is spoken while both 
 ## Private v18: naming the -ing form
 
 On 10 December 2026 Ken superseded the v17 single-syllable pronunciation. When naming the written ending, Kayla now says the three letter names I–N–G. The verified revision is `short18/review/Kayla_timelines_in_motion_v18.mp4` (SHA-256 `51e7c1169bb85851a20d36c71d9aa38e9b8fa93451a054d3a9e039a90ca73776`). The private recording, matching English and zh-HK captions and QA are indexed in `short18/records/production_index.json`. Private review only; no full-programme render or release.
+
+10 December 2026, 07:43 HKT — The teacher accepted the v18 I–N–G take. Preserve the selected recording (`Kayla_ING_line_v18.wav`, SHA-256 `7cf0087fff0e4f609ac94f2b993b237b28c5be8195b8d3147fea26b5498aa1c9`) when continuing from private v18. The lesson as a whole has not been accepted or released.
