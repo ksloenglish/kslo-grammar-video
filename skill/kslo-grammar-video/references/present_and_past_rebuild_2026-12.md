@@ -1,6 +1,6 @@
 # The present and the past: December rebuild handover
 
-Decision cut-off: **9 December 2026, 17:18 Hong Kong Time (GMT+8)**. Read this before resuming this topic. The next deliverable is a **script for review**, not a render. Tell Ken before starting full-lesson fixes. Do not reuse the old script or gallery approval as permission to build the shorter lesson.
+Decision cut-off: **9 December 2026, 19:31 Hong Kong Time (GMT+8)**. Read this before resuming this topic. The shortened script passed its first approval gate at 18:08:54; isolated visual revision 3 is now **private WIP**, not a finished programme. Preserve the signed script, delivered v2 and earlier review files. Obtain current visual approval before a full lesson render; acceptance and publication remain separate gates.
 
 ## Which version can I use?
 
@@ -10,12 +10,13 @@ Decision cut-off: **9 December 2026, 17:18 Hong Kong Time (GMT+8)**. Read this b
 | 8 December illustrated review v1, 551.066667 s (9:11) | The chronological 34-row script and revised 140-still gallery authorised that render. Ken was dissatisfied with the resulting video. | **Delivered for review; neither accepted nor published.** Keep the MP4, selected takes, two SRTs and YouTube draft as a baseline. Ten questions and four narrated recaps describe that file, not the new brief. |
 | B · Editorial Type v3 | At 15:20 on 9 December, ‘This is good’ approved the 11-second comparison and the body design direction. | Use its type, colour and spacing as the model for this rebuild. A · Guided Diagram and C · Magnetic Type were not selected. The previously selected *slower* clean `-ed` letter-dock remains a useful motion reference. |
 | Horizontal Editorial sweep and five numbered effects | The 6.5-second ink-to-cream sweep was approved at 15:32. At 17:18, ‘All good’ accepted the revised five-effect reel including recoloured no. 8. | These are six available section treatments, **not** an approved sequence of cuts. Choose placements in the script according to what changes in the grammar. Do not replace the reusable Kayla library transition by default. |
-| Shortened December lesson | No revised script, key-stills gallery or finished lesson has been approved under the 9 December brief. | No new full render, release or YouTube upload. Approval of a prototype is not acceptance of a programme or clearance to distribute another creator’s media. |
+| Shortened script / private short03 review | Edited Word script approved at 18:08:54; narration and gallery authorised. Private gallery v1 and visual revision v2 were supplied for review. At 19:23 the v2 walker/cyclist were rejected. | Preserve the signed source and delivered files. Script approval is not gallery approval, programme acceptance or permission to publish. |
+| Isolated short03 visual revision 3 | In progress from 19:26; no finished revision-3 gallery, excerpt or programme is accepted. | Replace rejected figures and review actual anatomy/action. Keep all media private; no full lesson render or release. This is distinct from the accepted B · Editorial Type v3 prototype. |
 
-## What to put in the next script
+## Requirements retained by the approved shortened script
 
 1. Budget the **entire programme at or below 5:00**: logo, welcome, section changes, quiz, recap holds, outro and black tail all count. Trim examples or merge repeated explanations; do not speed up the voice, cut reading holds or promise a fit on body word count alone. Show the estimated total and the proposed cuts from the book/earlier script.
-2. Make third-person singular agreement the point students will remember. Compare ‘I play.’ and ‘She plays.’ side by side; explain the extra `-s`, revisit it with a singular noun (‘One girl plays tennis.’) and an uncountable noun (‘Water freezes.’), then recall it in the quiz or recap. Most verbs take `-s` or `-es` with he, she, it or an equivalent subject in the simple present; avoid a blanket rule for every verb. For the annoyance example, use forgetting to bring a textbook rather than borrowing a pen. Refer to `-ed` as an ending, not ‘the letters e and d’.
+2. Make third-person singular agreement the point students will remember. Compare ‘I play.’ and ‘She plays.’ side by side; explain the extra `-s`, revisit it with a singular noun subject and an uncountable noun (‘Water freezes.’), then recall it in the quiz or recap. Preserve the authorised Kayla subject amendment in private short03; do not restore the older ‘One girl’ wording. Most verbs take `-s` or `-es` with he, she, it or an equivalent subject in the simple present; avoid a blanket rule for every verb. For the annoyance example, use forgetting to bring a textbook rather than borrowing a pen. Refer to `-ed` as an ending, not ‘the letters e and d’.
 3. Teach with correct forms only. The original request for wrong auxiliary + bare-verb examples, and the 8 December exception that removed only the ‘play’ family, are both superseded. Omit **all** such errors everywhere, including distractors, strikes/crosses, narration, on-screen text, animation in-betweens, both subtitle tracks and YouTube copy. A correct finished frame can still have a misleading entrance: introduce the complete phrase atomically; animate emphasis or demonstrate docking in a separate formula. Historical examples of errors belong in a production record, never in the student-facing assets.
 4. Use **exactly five questions**, in the order their points were taught. Write every question out in Kayla’s spoken script. Give enough context for one answer, time for a response, then show the complete correct answer and a brief reason. Make the bracketed base verb legible, rather than a tiny hint. Use the [Simple Present reference](https://youtu.be/nvVdIJ0las0) for its easy-to-follow prompts and meaningful graphics, not footage or an extra visual style.
 5. Introduce each section aloud (‘habits’ versus ‘actions happening now’, for example) before showing its terms. Explain all visible examples, lists, icons and time cues. Avoid inactive, silent teaching screens; let the normal sound bed continue through deliberate reading/screenshot holds. Keep the closing fade fully black and silent. Split dense recap sheets and give each a spoken takeaway; the earlier four-sheet count is not a quota.
@@ -26,6 +27,27 @@ Decision cut-off: **9 December 2026, 17:18 Hong Kong Time (GMT+8)**. Read this b
 - Preserve the stroke/ink contrast of the real ending. Emphasise **all** inflectional suffixes in context, especially `-s`/`-es`, `-ed` and `-ing`. Let `-ing` visibly meet and settle against the verb with no gap; keep the spoken comparison and completed answer readable. Do not underline ‘water’. Bring necessary underlines close to their words and tighten the spacing in ‘am walking’.
 - Give each timeline its own band. Fewer ticks allow larger ‘Yesterday’ and ‘Today’ labels. In the ‘am walking’/‘was walking’ comparison show **when the action is in progress**; omit any connector that does not express that relationship. Do not cycle weekdays to an unexplained ‘Wednesday’. Measure space below ‘every day’, ‘often’ and related cues from visible ink. Keep examples, then their notes, on a common guide; place necessary remarks in a purposeful container or remove them.
 - Use one consistent, professional illustration style **only where the picture teaches something**. Use clear diagrams or licensed, literal catalogue graphics in place of primitive icons. The accepted editorial body takes precedence over the October Neon Stream body layout for **this rebuild only**. Keep the original series identity, header logo/divider relationship, Kayla Design A, natural British Laomedeia voice, library clips, theme and effects. Keep Kayla’s name and role in the opening, omit the redundant body label and match her scale across adjacent scenes. Let her narrate wholly off screen when the content needs the whole frame.
+
+## Current visual revision and standing principles
+
+At 19:23 Ken rejected the v2 walker/cyclist for backwards-looking gait and weak pedalling. Replace those figures,
+not just their travel direction. Review coherent neck/body/limb connections, planted-foot contact, weight transfer,
+swing-foot placement and a complete credible knee/pedal cycle. Inspect the current encoded action at 1× speed in its
+actual teaching context and final display size, then enlarged at the same speed. Pixel changes never certify gait.
+Apply the anatomical QA in `qa_checklist.md`; record media verification as pending until it is performed.
+
+Keep complete examples on one line when they fit at comfortable normal size. Use the available safe width and reflow
+competing content before wrapping; do not shrink the type to force a fit. Measure with the actual loaded fonts at
+native render width. Wrap only if necessary, at a meaning boundary, then verify the encoded result.
+
+The 19:29 standing rule puts a remark introducing the main example, such as ‘Two actions at the same time’, on a
+subtle content-width tint with fully rounded ends, dark legible text and inset padding. Leave clear space to the
+unboxed example. Do not decorate unrelated elements or ordinary timeline labels.
+
+At 19:31 Ken requested **monochrome animated timeline characters** for this topic's walker and cyclist. Use one ink
+family; vary its density where needed so limbs remain distinct. Keep credible motion in the actual rendered context.
+This changes those timeline figures only, not Kayla, the series palette or every illustration. Preserve v2 unchanged;
+revision 3 and its review media remain private WIP.
 
 ## Which section transitions survived review?
 
@@ -47,4 +69,9 @@ Ken marked **5.31 seconds** in the first comparison (5.306833 s, decoded frame 1
 
 Consult the [December production index](https://github.com/ksloenglish/kslo-grammar-video/blob/main/reference/present_and_past/december_2026/INDEX.md) for file names, checksums, private recovery inputs, the decision chronology and source recipes. Do not reconstruct December by rendering the October default. If private media is unavailable, recover it from the owner’s working archive or originating task and verify hashes before use. Do not publish private preview binaries.
 
-First notify Ken, then present the timed, word-for-word script, on-screen copy, Kayla layout, five spoken prompts with answers/reasons, transition placements and changes from source. Stop for script approval before recording or building topic scenes. After approval, inspect and present a **new full key-stills gallery**; stop again before a full render. At final QA, audit **every** scene, not just annotated ones, including intermediate reveals, captions and metadata. Recalculate all timings, regenerate the audio stems and two independent transcripts, and run the normal listening, encoding and end-state checks. Deliver for review; log acceptance and publishing permission separately.
+Recover the approved shortened Word and current private short03 production records; verify hashes before editing.
+Do not rebuild from the superseded 34-row script or modify delivered v2 in place. Finish and self-review the isolated
+revision-3 layouts and replacement motion; present a new private gallery/excerpt for visual approval. Stop before a
+full lesson render. At final QA, audit **every** scene, including intermediate reveals, captions and metadata.
+Recalculate timings, regenerate audio stems and two independent transcripts, and run the normal listening, encoding
+and end-state checks. Deliver for review; log acceptance and publishing permission separately.

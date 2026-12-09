@@ -112,6 +112,29 @@ Each scene is one deterministic file, `$P/proto/scenes/<SID>.js`:
 
 Useful `lib.js` API: `cue(phrase, n, end)`, `fx(t,name,gain)`, `panel()`, `followPanel()`, `panelAt()`, `kaylaAt()`, `masked()/reveal()`, `sentence()/riseWords()/sweep()`, `icon()/drawIcon()`, `badge()/popBadge()` (solid rounded icon badges), `inkGlyph()` (ink-centred + optically corrected single glyph on a canvas: countdown digits), `qToken()/animQToken()` (bold yellow '?' disc), `hrule()`, easing functions and `exitLift()`. Do not edit shared `lib.js`, `shell.html`, `layer.py`, `build.py`, `engine.py` or `gl.py` for a normal scene task.
 
+## Sentence width and introductory remarks — 9 December 2026
+
+Keep a complete main example on one line whenever it fits at a comfortable normal reading size. Use the full safe
+content band, including unused space on the right. Header, avatar, panel padding and other teaching elements remain
+real constraints; a diagram's inherited column is not. Move art below or beside the sentence, reflow the composition
+or resize competing art before wrapping. Keep teaching text dominant. Never reduce the font size merely to force a fit.
+
+Measure at the native 1920×1080 render size after `window.ready` and `document.fonts.ready`. Use the actual example
+DOM with its final font, weight, letter spacing, suffix spans, highlights and punctuation. Measure an unconstrained
+no-wrap copy's `getBoundingClientRect().width` against the safe band's inner width; include highlight/container padding.
+Use `Range.getClientRects()` or equivalent line-box inspection to confirm the final line count. Do not predict width
+from character count or a different font. Keep the measurement and chosen layout in the scene QA record.
+
+If the example still cannot fit without crowding, wrap at a meaningful phrase/clause boundary. Keep verb phrases,
+inflectional endings and punctuation attached. Check every reveal state and the finished sentence in native stills,
+then the actual encoded hold. Wrapping is a measured exception, not a default template choice.
+
+For a remark that introduces the main example, such as 'Two actions at the same time', use a subtle tinted capsule.
+Fit its width to the content plus inset padding; use fully rounded ends (e.g. `border-radius: 999px`) and dark,
+high-contrast text. Keep clear space between the capsule and the example's visible ink. Do not box the sentence,
+stretch the capsule across the full row or apply the treatment to unrelated text or ordinary timeline labels.
+Check the capsule's bounds, text contrast and separation at full resolution and final viewing size.
+
 ## Add or change a scene safely
 
 1. Read the approved body script, the old/reference scene and its current cue words. Render the reference with `NO_HTML=all python3 build.py stills <SID> ...` only to identify content/timing that must survive.

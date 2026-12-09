@@ -27,6 +27,8 @@ python3 build.py sheet H 1.2 2.2 Q1 Q4 C
 
 - [ ] **Full-resolution still review:** for every changed scene, inspect 1920×1080 stills at its entrance, busiest state, review hold and 0.2 s before exit. Do not rely only on 640×360 sheets.
 - [ ] **Layout PASS:** no crop/overflow; visible-ink left edges line up; at least 16 px between neighbouring elements; text clears panel edges, header and Kayla; text is at least 20 px; no unexpected empty state; final lesson graphic exits cleanly.
+- [ ] **Sentence-width PASS:** measure the complete example in its actual loaded font at native render width. Use available safe space and reflow competing art before wrapping; keep comfortable normal type size. Record no-wrap width, available width and final line count. Any necessary wrap is at a meaning boundary, with suffixes/verb phrases/punctuation intact. Inspect reveal states and the encoded finished hold.
+- [ ] **Introductory-remark PASS:** a remark introducing the example uses a subtly tinted content-width capsule, fully rounded ends, dark legible text and inset padding. It clears the example's ink. The example stays unboxed and unrelated labels are not decorated.
 - [ ] **Pedagogy PASS:** every book excerpt/diagram/chip group has enough context; intended words only are highlighted; label and colour meanings agree; final readable material receives its required hold.
 - [ ] **Quiz PASS:** blank is one continuous solid line; answer baseline/pill are optically centred; countdown digits are ink-centred and clear of question text; tags neither duplicate nor wrap/crop.
 - [ ] **Design-led page PASS:** no browser page or console errors. `layer.py` must fail on an `init/seek`/font readiness error; do not ignore warnings.
@@ -53,6 +55,18 @@ ffmpeg -y -v error -i "$SEG" \
 
 - [ ] **Motion PASS:** entrances/reveals occur on the intended cue; no CSS-frame flicker, fallback font, motion jump, surprise overlap or unreadable rapid exit.
 - [ ] **Focus-dimming PASS:** earlier rows dim only after the next begins; all return to full brightness at review; dimmed scenes have `voice_end + 3.9 s` duration (2.5 s clear review after restore).
+
+### Character anatomy, gait and pedalling
+
+Apply this gate whenever an illustrated body, walker or cyclist is introduced or changed. A contact sheet supplements
+motion review; it cannot replace playback. Review the current encoded segment at 1× speed at final display size,
+then an enlarged crop at the same 1× speed. Include at least one complete action cycle and entry/exit or stop states.
+Use slow/frame-by-frame inspection only to diagnose a defect found in context.
+
+- [ ] **Body PASS:** neck joins head/torso coherently; shoulders, hips and limbs stay connected with consistent proportions. No detached joint, impossible bend, limb swap or silhouette collapse appears during the cycle.
+- [ ] **Walking PASS:** forward travel agrees with the gait. The planted foot has credible ground contact without skating; the swing foot clears the ground and lands ahead appropriately. Weight transfer, knee bend and arm opposition read as a plausible walk, including the stop beside the destination.
+- [ ] **Cycling PASS:** feet remain on the pedals; crank rotation, knees and leg extension agree throughout a complete revolution. Knees bend plausibly toward the front rather than folding toward the rear wheel. Hands/body stay credibly attached to the bicycle.
+- [ ] **Evidence PASS:** record the encoded file/hash, reviewed time range/cycle and final-size/enlarged 1× findings. Pixel differences, frame counts, optical flow, timing or stationary poses never certify believable character motion. Keep the gate pending until actual body/action review passes.
 
 ## 3. Retimed-library clip gate (only if clip/assets changed)
 

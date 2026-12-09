@@ -50,6 +50,7 @@ Use only reusable generic library clips for a normal topic. Their spoken lines n
 | V4 | Draw arrows, ticks, crosses and numbered circles as SVG/shapes, not unsupported Unicode glyphs. Run glyph coverage checks for all visible strings. |
 | V5 | Use anti-aliased shapes. Teach the form and identify each use by meaning; do not use the 'Give me five' hand, slogan or finger-count. The old signed-distance-field hand is retained only for reproducing the historical build. |
 | V6 | Make every focal signal **solid and prominent**: the hook/recap question mark is the yellow `qToken()` disc (bold navy '?', glow, gentle wobble) that hands over to the mint tick disc in the same spot; never a thin outline icon. Use literal, decent icons from the MIT catalogue as filled `badge()`s (Phosphor v2.1.1, Fluent Emoji shark); never hand-drawn SVG paths for a featured object (the clapperboard and shark were rejected). |
+| V7 | Review the actual illustrated body and its action: coherent neck, shoulders and connected limbs; credible ground/foot contact; plausible forward gait and knee/pedal cycle. Inspect the current encoded motion at normal speed, at final display size and enlarged. Pixel differences or optical flow prove movement only, never anatomical or gait quality. See `qa_checklist.md`. |
 
 ## Layout, clarity and reading time
 
@@ -66,6 +67,8 @@ Use only reusable generic library clips for a normal topic. Their spoken lines n
 | L9 | Give any final readable item at least **1.5 s** after it appears. Give level cards a **1.2 s** hold. Do not cut a scene until the student has had time to read tips, labels, chips and recap content. |
 | L10 | **Use the free space.** A lone short example in a mostly empty panel is scaled up to fill the band (e.g. 'She plays.' at 132 px). Quiz: 168 px countdown timer disc with running yellow arc; answer pills 86 px with 54 px text; tags 54 px. |
 | L11 | Compound formula chips (`verb`+`-ing`, `was/were`+`verb-ing`) **dock with no gap**, placed by measured width minus the shared border, never by fixed x. Related icons, labels and chips in a column share one centred axis; card text has ≥ 30 px visible-ink padding. |
+| L12 | **Prefer one-line complete examples.** Use the full available safe width at a comfortable normal reading size. Reflow, move or resize competing diagrams/art before breaking the sentence; never shrink type to force it onto one line. Wrap only when necessary, at a meaning boundary, after native-render measurement with the actual loaded font and final highlights/punctuation. Verify the result in a full-resolution encoded frame. |
+| L13 | Put a remark introducing the main example (e.g. 'Two actions at the same time') on a subtly tinted **content-width** background with fully rounded ends, dark legible text and inset padding. Leave clear space before the example. Keep the sentence unboxed; do not decorate ordinary timeline labels or unrelated elements. |
 
 ## Lesson integrity, recap and end
 

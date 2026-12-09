@@ -44,6 +44,22 @@ For an unfinished rebuild, publish **records only**: chronology, status, local r
    push, and deliver the SKILL.md attachment so the owner can choose **Add to My Skills**. A local edit alone does not
    update the account's stored skill.
 
+## Skill-only sync and durable backup
+
+Before editing or pushing, fetch both remotes and compare the local skill with the public `skill/` copy and private
+vault copy. Check clean working trees and ahead/behind counts. Preserve remote changes; stop and coordinate divergence
+or an authentication failure. Do not force-push, silently reset divergent history or use vault `--force`.
+
+Validate with `skill-creator/scripts/quick_validate.py --path /home/ubuntu/skills/kslo-grammar-video`. Sync the whole
+text/script skill folder, not SKILL.md alone. Use the `kslo-skills-vault` engine for the private backup after checking
+its divergence guard. Stage only intended skill files and, where relevant, a text-only topic status note. Never upload
+private review media, user feedback attachments or protected earlier versions during a skill update.
+
+After each push, freshly fetch and compare the committed public/vault skill trees with the delivery folder. Verify
+the public raw files anonymously, without GitHub credentials. Report exact commit SHAs, changed paths, validation and
+comparison results. Deliver the SKILL.md card and state that **Add to My Skills** / universal update is necessary;
+Git backup alone does not install the updated account skill. Keep unaccepted revision 3 labelled private WIP.
+
 ## Terminal gotcha
 
 `gh` can emit terminal colour queries that corrupt the interactive shell (stray `;1R`/`rgb:` text, then

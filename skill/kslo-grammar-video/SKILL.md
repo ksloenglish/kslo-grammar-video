@@ -11,7 +11,7 @@ from the repo. Only the body script, the body voice lines and the scene scripts 
 | Read | When |
 |---|---|
 | `references/requirements.md` | Start here for standing rules; a dated, teacher-approved topic exception takes precedence within its scope. |
-| [December rebuild handover](references/present_and_past_rebuild_2026-12.md) | Read before any work on *The present and the past*: accepted Editorial Type B v3, section transitions, rejected studies, protected versions and the outstanding five-minute script. |
+| [December rebuild handover](references/present_and_past_rebuild_2026-12.md) | Read before any work on *The present and the past*: accepted Editorial Type B prototype, approved shortened script, rejected gait, private visual revision 3, section transitions and protected versions. |
 | `references/cost_saving.md` | ALWAYS before planning. Money-saving rules and the quality gates they must keep |
 | `references/script_writing.md` | turning grammar pages into the body script; tables/vocab strategies; timing; approval documents |
 | `references/engine_and_design.md` | building scenes, timeline, holds, templates, build commands, project file map |
@@ -105,6 +105,14 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   never with glow or backing.
 - Make focal signals solid (`qToken()` '?', mint tick disc), icons literal MIT `badge()`s, compound chips docked with no
   gap, single glyphs ink-centred (`inkGlyph()`), and enlarge lone examples into empty space.
+- Keep a complete example on one line when it fits at a comfortable normal reading size. Use the available safe width
+  and reflow competing content before wrapping; never shrink type to force a fit. Verify any necessary meaning-boundary
+  wrap by native-render width (`engine_and_design.md`).
+- Put a remark introducing the main example in a subtle, content-width, fully rounded capsule with dark legible text,
+  inset padding and clear space before the unboxed sentence. Do not apply this decoration to unrelated elements.
+- Review actual character anatomy and gait: coherent neck/limbs, credible foot contact and knee/pedal cycles. Inspect
+  the encoded motion at normal speed and enlarged; pixel movement alone never certifies believable movement
+  (`qa_checklist.md`).
 - Use no Unicode symbols missing from the fonts (glyph check). Use British spelling and single quotes.
 - ASR and automated video analysis do not prove pronunciation or layout. Look at full-resolution frames and listen in
   context.

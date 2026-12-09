@@ -23,4 +23,27 @@ Decision record through **9 December 2026, 17:18 HKT**. The [production index](I
 - **17:14:** Ken liked 9, 6, 5 and 4. His 5.31-second annotation pointed to no. 8’s diamonds. Changed only their palette in v2: ink `#262522`, brick `#9C2E1B`, cream `#F4EFE4`. The other 480 decoded frames and encoded AAC were identical to v1. The original reel remains protected.
 - **17:18:** Ken: ‘All good.’ **All five numbered transitions in v2 accepted.** This closes the palette review. It does not select lesson placements, re-open discarded effects, approve a revised script, accept the December programme or establish third-party reuse rights.
 
-No shorter lesson, new script, stills gallery or programme was built as part of these auditions. Next: notify Ken, prepare the timed ≤5:00 script for approval, then a new gallery. Record teacher review of the finished video and permission to publish as separate steps.
+No shorter lesson, new script, stills gallery or programme was built as part of the auditions above. The following
+private production work is a separate stage; the earlier prototype approvals remain scoped to their exact files.
+
+## 9 December, 18:08–19:31: private shortened lesson and skill sync
+
+The edited shortened Word script passed its first approval gate at 18:08:54. Private galleries and a revision-2
+excerpt were subsequently supplied for visual review. At 19:23 the walker and cyclist were rejected for
+backwards-looking gait and weak pedalling. The isolated visual revision 3 remains **private work in progress**.
+Preserve the signed script, delivered v2 and older files; no full programme, acceptance or release is recorded.
+
+The skill now makes one-line complete examples the default when they fit at comfortable normal size. Use full safe
+width and reflow competing art before wrapping. Measure necessary meaning-boundary wraps with the actual loaded
+font at native render size; verify the encoded result. The 19:29 rule gives introductory remarks a subtle
+content-width capsule with rounded ends, dark legible text and inset padding. Separate it from the unboxed example
+and leave unrelated elements undecorated.
+
+Body/action QA now requires coherent neck/limbs, credible foot contact and complete knee/pedal cycles, reviewed in
+the current encoded teaching context at normal speed, both final display size and enlarged. Pixel motion does not
+certify believable gait. At 19:31 the walker and cyclist were requested in a monochrome ink family, with density
+variation for limb separation. This topic-only direction does not recolour Kayla or the series palette.
+
+This update publishes **skill instructions and records only**. It contains no private media or feedback attachments
+and does not certify replacement figures, a finished revision 3, final audio or the full lesson. Visual approval,
+full render, acceptance and permission to publish remain separate gates.

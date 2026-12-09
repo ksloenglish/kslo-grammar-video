@@ -138,3 +138,18 @@ The 8 December note above described proposals at that time. The [December handov
 | The agreement note appeared under ‘I play.’; moving it right still left it too close to ‘She plays.’ | B v3: place the note beneath the right-hand sentence; measure the visible ink-to-divider gap in an encoded frame (45 → 101 px). Keep the full sentence intact on entry. Verified and accepted for the prototype. |
 | ‘Change this effect’ was attached to 5.31 s of the numbered reel. A global colour change would alter four already-liked styles. | Map the frame to the correct chapter (#8), recolour keyed foreground classes only and preserve the double aperture. Verify the other 480 decoded frames and the AAC are unchanged. Ken accepted v2 at 17:18. |
 | The older build contains a past-tense error example and silent quiz leads that were permissible under its then-current brief. | Keep the old build as evidence. For the next script: positive models only, five questions read aloud and a complete runtime ≤5:00. Inspect every scene and both subtitle tracks rather than patching just the annotated scenes. **Pending for the full lesson.** |
+
+## Private shortened lesson — 9 December 2026, 19:23–19:29 HKT
+
+The shortened script passed its first approval gate at 18:08:54. Visual revision 2 was supplied for private review;
+its walker and cyclist were rejected at 19:23. Visual revision 3 remains private work in progress. These are new
+standing prevention rules, not evidence that replacement media or the full lesson has passed QA.
+
+| Observed defect or risk | Prevention and required check |
+|---|---|
+| Walker appeared to walk backwards; cyclist showed weak, rearward knee bending. Motion metrics had not established credible action. | Review actual neck/limb anatomy, planted and swing feet, weight transfer and complete knee/pedal cycles. Inspect the current encoded action at 1× speed at final display size and enlarged. Never certify anatomy or gait from pixel motion, frame counts or held poses. |
+| An example sentence wrapped despite unused space on the right. | Use the full safe width at comfortable normal size; move/reflow competing art before wrapping. Never shrink text to force a fit. If a wrap is necessary, measure the actual loaded-font DOM at native width and break at a meaning boundary; verify the encoded result. Apply across comparable scenes. |
+| An introductory remark needed a distinct contextual treatment, not a boxed example. Standing rule added at 19:29. | Fit a subtle tint to the remark's content plus inset padding, with fully rounded ends and dark legible text. Leave clear space before the unboxed example; do not decorate unrelated elements or timeline labels. |
+
+Preserve delivered v2, its sources, signed wording and voice. Keep revision-3 recovery and review media private;
+do not amend historical v2 or publish an unfinished programme as part of a skill sync.
