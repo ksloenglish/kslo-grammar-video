@@ -69,3 +69,9 @@ The delivered short03 v3 is preserved. Isolated short04 revision 4 is **private 
 certify its implementation, encoded QA or teacher acceptance. Visual approval, full render and publication remain
 separate gates. No screenshot, private review media or earlier version is changed or distributed here. Project settings
 are unchanged. Local documentation evidence: `short04/records/revision4/SKILL_SYNC.md`.
+
+### 9 December 2026, 20:25 HKT — private timeline review v4
+
+The signed script and original soundtrack are unchanged. Version 4 retains a single underline under each entire verb phrase and uses a fill highlight on its nested ending. At the annotated time (16.20 s), the decoded 1920×1080 frame has 64 px between the upper ‘Now’ label and the next contextual remark, and 125 px from the lowest label to the screen bottom. V3 had a 32 px vertical band overlap and a 19 px bottom margin. Past and present ‘now’ ticks share a guide. The completed-action and simultaneous-action diagrams were also checked; independent suffix marks were kept.
+
+Private recovery: `short04/review/Kayla_timelines_in_motion_v4.mp4` (fb8b45c29715e9aa00105bbc8ef1f4923a58d38d53cd360b644739e65a5a8c32); `short04/review/Timeline_at_16.20s_v4.png` (264b99cfe6fae3c5361baa9ffe5f7bc8cebdd7f576b95bfbf05bb3d1917f9232). 1,114 frames, 37.133 s; encoded audio payload and decoded audio identical to v3; final four frames black and tail silent. `short04/records/production_index.json` indexes the v3 checksum, versioned sources, native layout and encoded audio checks. Teacher acceptance is outstanding. The unchanged full programme was not rendered, and no media are included in this record update.

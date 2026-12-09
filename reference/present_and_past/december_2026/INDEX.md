@@ -47,3 +47,5 @@ v3 is preserved; isolated short04 revision 4 is **private WIP**, with implementa
 approval pending as separate gates. Apply the reusable rules in the [skill handover](../../../skill/kslo-grammar-video/references/present_and_past_rebuild_2026-12.md)
 and [QA checklist](../../../skill/kslo-grammar-video/references/qa_checklist.md). This text-only update publishes no review
 media and grants no full-render or release permission; project settings remain unchanged.
+
+**Current private review (9 December 2026, 20:25 HKT):** the requested corrections are implemented in version 4 of the 37.133-second excerpt. The v3 baseline remains intact. See [the dated production note](NOTES.md) for verification and recovery hashes. No full programme or review media are published; teacher approval remains outstanding.
