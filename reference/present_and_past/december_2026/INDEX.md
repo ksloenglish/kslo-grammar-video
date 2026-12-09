@@ -63,3 +63,9 @@ acceptance or release is part of this documentation update.
 **Current private review, 9 December 2026 at 21:32 HKT:** version 6 corrects the two optical gaps confirmed by the teacher. See the [production note](NOTES.md) for the recovery fingerprint and measured changes. No full programme, public review media or release.
 
 **Private correction, 9 December 2026 at 21:46 HKT:** version 7 supersedes v6 for review. The first annotation means more space above the heading, from the dark masthead, not below it. The separate tinted-label spacing remains. [Verified review record](NOTES.md).
+
+## 9 December 2026, 21:48–22:02 HKT — private timeline reviews 8 and 9
+
+Revision 8 removed the three extra red interval arrowheads and verified plain round caps on all five continuous tracks. The grey chronological axis keeps its directional tip. Its 37.133 s preview (`72047f96ebd9bd6d4bfc403d24cec4b89d9c6a53fb92e067a822e1cbf98fe465`) was superseded before delivery.
+
+Revision 9 limits suffix emphasis to the grammar point directly taught. The plural ending of ‘actions’ in the overlap label is plain; the two model past-continuous phrases retain their -ing emphasis. Check fixed plates, quiz, recaps, transitions and diagrams under the same rule. The shared skill was synchronised in public `3f0880a5` and private `e1e57baf`. The verified private review excerpt is `short09/review/Kayla_timelines_in_motion_v9.mp4`, SHA-256 `c7c3e8f4247daecf3af68a67ac3ac648eefc598c56441f1d1db6ecccaa639d4e` (1080p30, 1,114 frames). No full programme, release or acceptance; private media remains with the originating task. Current local records: `short09/records/production_index.json`, `short09/records/revision9/v8_to_v9.patch`, `short09/qa/v9/`.
