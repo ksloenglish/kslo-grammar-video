@@ -57,3 +57,5 @@ revision 5 is **private WIP**. Apply the full upper/lower visible-ink bands, sha
 gap checks in the [skill handover](../../../skill/kslo-grammar-video/references/present_and_past_rebuild_2026-12.md).
 Implementation, current encoded optical QA and teacher review remain separate gates; no review media, full render,
 acceptance or release is part of this documentation update.
+
+**Current private review, 9 December 2026 at 21:11 HKT:** revision 5 has been checked and is available for teacher review. The [dated production note](NOTES.md) indexes the exact private deliverable and annotated moment. This is not an accepted full programme or a media release.

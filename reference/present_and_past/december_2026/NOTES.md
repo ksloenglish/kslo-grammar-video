@@ -93,3 +93,9 @@ Protect delivered v4 and all earlier sources/media. Isolated `short05/` revision
 current encoded checks and teacher visual approval are separate gates. This update distributes documentation only,
 not a user attachment or private preview, and grants no full-programme render, acceptance or release. Local standing
 rule/sync evidence is `short05/records/revision5/RULES.md`.
+
+### 9 December 2026, 21:11 HKT — private timeline review v5
+
+Both ‘Now’ ticks moved left from x=1738 to x=1376 and match in case, size, weight and offset. The earlier tick is at x=824, leaving about 390 px between the lower labels. The decoded 9.70-second comparison was checked at full resolution. In the corresponding native frame there are 58 px above the upper walker and 60 px above the lower one; the bottom label has 109 px of clearance. The original examples, single-line type size, suffix treatment, monochrome movement and soundtrack are retained. Native layout checks cover 40 states; v4 is protected.
+
+Private recovery: `short05/review/Kayla_timelines_in_motion_v5.mp4` (SHA-256 `23276a7fe6d096fa6f8288145cffdb90ea405cac64b9b7a809445abcc38b54c8`); `short05/review/Timeline_at_9.70s_v5.png` (`a78f108a7445f0c25971557b058b88f6f9aa920f3dbee4521486ddee42d3733f`). See `short05/records/production_index.json` and the version’s `qa/v5` evidence. The private excerpt is 1,114 frames (37.133 s); identical audio to v4, black and silent at the end. The standing aesthetic rules are saved in the series skill; live project-setting update was not confirmed. No private media uploaded; full render and teacher acceptance remain outstanding.
