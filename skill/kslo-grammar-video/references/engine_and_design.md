@@ -187,21 +187,23 @@ further from the second Now. Review the resulting horizontal and vertical balanc
 specific time label belong to that revision; other layouts inherit the consistency, inset and clear-gap principles,
 not an arbitrary coordinate, minimum distance or requirement that unrelated timelines share a present anchor.
 
-## Heading and contextual-example optical gaps — 9 December 2026, 21:20 HKT
+## Heading and contextual-example optical gaps — corrected 9 December 2026, 21:39:48 HKT
 
-Ken expressly confirmed both spacing changes. Apply them wherever the same relationships occur; measure them as
-two independent optical gaps. Do not reinterpret either as extra margin beneath or around the dark masthead.
+Ken corrected the v6 heading interpretation: give 'Simple past · Finished' breathing room ABOVE the heading.
+Apply this to comparable mast-to-heading relationships. Retain the separate v6 tinted contextual-label-to-example
+correction. Measure the two optical gaps independently; the 21:20 heading-to-lower-divider interpretation is superseded.
 
-For a heading followed by a divider, measure `heading_divider_gap = divider_top_visible_y − heading_bottom_visible_y`.
-Use the heading's lowest actual ink, underline or highlight extent, whichever reaches furthest down. Include the
-divider's stroke thickness when locating its top visible edge. A heading line box, CSS margin or masthead edge is
-not the measurement boundary. Increase the clear gap relative to the corresponding baseline and review its balance.
+Measure `mast_heading_gap = heading_top_visible_y − dark_mast_bottom_visible_y`.
+Use the dark mast's lower visible edge and the uppermost printed title extent, including the full heading, suffix
+and any highlight. Measure actual rendered bounds after fonts and transforms, not the title's line box or CSS margin.
+Increase this upper clear band relative to v6 and review the whole composition. Preserve a reasonable lower gap to
+the heading's following divider, without treating that gap as the request or blindly expanding it.
 
 For a tinted contextual label followed by its example, measure
 `context_example_gap = example_top_visible_ink_y − contextual_capsule_bottom_visible_y`.
 Use the capsule's complete visible tint/border extent, not just the label's text baseline; use the example's actual
 first visible ink/highlight extent. Retain the content-width rounded capsule, inset padding, dark legible text and
-unboxed example. Increase this clear gap independently of the heading-to-divider gap.
+unboxed example. Increase this clear gap independently of the mast-to-heading gap; retain the v6 correction.
 
 Measure after final fonts and transforms at native 1920×1080. For each applicable relationship, record baseline and
 revised visible bounds, gap in pixels, controlling elements and timestamp/frame index. Check entrance/reveal, busiest

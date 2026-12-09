@@ -110,10 +110,12 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   wrap by native-render width (`engine_and_design.md`).
 - Put a remark introducing the main example in a subtle, content-width, fully rounded capsule with dark legible text,
   inset padding and clear space before the unboxed sentence. Do not apply this decoration to unrelated elements.
-- Measure and increase two separate optical gaps wherever comparable: actual heading ink/highlight to the following
-  divider, and tinted contextual capsule to its example's first visible ink. Record each gap independently against
-  its baseline; preserve v5 timeline clearances and readable type. Do not substitute extra dark-masthead margin
-  (`engine_and_design.md`, `qa_checklist.md`; Ken confirmed both on 9 December 2026, 21:20 HKT).
+- Measure and increase breathing room ABOVE 'Simple past · Finished' and comparable headings: from the dark mast's
+  lower visible edge to the uppermost printed title, including suffix/highlight extents. Preserve a reasonable gap
+  below the heading; do not blindly expand its lower divider gap. Keep the separate tinted contextual capsule-to-example
+  correction and measure each optical gap independently against its baseline. Preserve v5 timeline clearances and
+  readable type (`engine_and_design.md`, `qa_checklist.md`; Ken corrected the heading interpretation on
+  9 December 2026, 21:39:48 HKT; the 21:20 heading-to-divider interpretation is superseded).
 - Retain the primary whole-verb/phrase underline; use a contrasting fill highlight for a nested inflectional suffix,
   never a second underline. Leave independent suffix marks without a parent underline unchanged.
 - Give each timeline its own band. Measure clearance from all visible labels, notes and brackets, not the axis;

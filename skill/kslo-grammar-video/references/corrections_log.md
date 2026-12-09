@@ -184,7 +184,12 @@ standing priority. Preserve delivered v4 and earlier files; short05 revision 5 i
 This entry records standing requirements only. Revision-5 implementation, encoded optical QA and teacher review are
 separate gates. No user attachment or private review media is distributed by the documentation/skill sync.
 
-## Private v5 feedback — 9 December 2026, 21:20 HKT
+## Private v5 feedback — 9 December 2026, 21:20 HKT — heading interpretation superseded
+
+Retain this entry as chronology only for the heading interpretation and the then-current removal scope. Ken corrected
+the heading boundary at 21:39:48 HKT; use the following entry and active design/QA rules. The separate tinted
+contextual-label-to-example correction remains valid and unchanged. The skill is enabled again; the earlier
+no-restoration/no-card restriction below applied to that earlier sync, not the newly authorised local-source update.
 
 Ken expressly confirmed both: more space from actual heading ink/highlight to its following divider, and more space
 between a tinted contextual label and its example. Apply each relationship wherever comparable. The request is not
@@ -200,3 +205,21 @@ The environment reported removal of the managed skill at 21:20:45 HKT. Respect t
 documentation correction updates version-tracked public/private source packages only. Do not restore the account
 skill or an absent `/home/ubuntu/skills/kslo-grammar-video`, deliver an installation card, generate/publish media,
 edit earlier versions or save project settings as part of this correction.
+
+## Private v6 correction — 9 December 2026, 21:39:48 HKT
+
+Ken means breathing room ABOVE 'Simple past · Finished', from the dark mast's lower visible edge to the uppermost
+printed title, including suffix/highlight extents. Apply the same measurement to comparable relationships:
+`mast_heading_gap = heading_top_visible_y − dark_mast_bottom_visible_y`. Supersede the 21:20 heading-to-lower-divider
+interpretation. Preserve a reasonable lower divider gap; do not blindly expand it as if it were the request.
+
+Preserve the independent v6 tinted contextual-label-to-example correction exactly, including its visible capsule
+boundary, unboxed example and separate baseline/revised measurement. Keep all v5 timeline, Now-anchor, lower-clearance,
+safe-zone, readable-type and aesthetic rules. Active definitions are in `engine_and_design.md` and `qa_checklist.md`.
+
+The skill is enabled again but its stored/local copy trails the common latest public/private source package.
+Compare all package files before updating the editable local source; preserve any unique changes and stop on divergence.
+Validate and sync the full package, then deliver the verified source `SKILL.md` link without waiting for installation.
+Account installation remains the owner's choice. This is a small documentation-only sync: leave historical v6 media
+and state, topic INDEX/NOTES, production code, project settings and prompt/cards unchanged. Generate or publish no media;
+rendering, encoded optical QA and teacher acceptance remain the media owner's separate gates.
