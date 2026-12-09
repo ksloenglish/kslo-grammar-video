@@ -1,0 +1,40 @@
+# The present and the past: December production index
+
+As of **9 December 2026, 17:18 HKT**, the 9:11 illustrated programme remains a private review copy. B · Editorial Type v3, the separate horizontal sweep, and all five numbered transitions in the recoloured v2 comparison are approved prototypes. **No shortened programme has been approved or released.**
+
+Start with the [decision chronology](NOTES.md), the [current teaching and design brief](../../../skill/kslo-grammar-video/references/present_and_past_rebuild_2026-12.md) and the [authored recovery recipes](recipes/README.md). The [October release `present-and-past-v1`](https://github.com/ksloenglish/kslo-grammar-video/releases/tag/present-and-past-v1) is a different 319.6-second programme. Do not reinterpret that public tag as December v1, or the October engine as a December checkpoint.
+
+## Private production sources
+
+Paths in code below are relative to the owner’s `kslo_grammar/` working directory, **not** to this public checkout. The [checksum inventory](SHA256SUMS.txt) identifies the exact archived material. Public records and recipes do not contain or grant download access to private binaries. For a new workspace, recover the two December ZIPs and final programme from the owner or originating task; verify checksums before restoring into a fresh directory.
+
+| What to recover | Controlling source or evidence |
+|---|---|
+| Source pages and Word | The original book covers the present and past, pp. 52–54 (the unit number is not a video title). The December 34-row Word snapshot is `fullrender_01/active/source/approved.docx`. It is the original illustrated build input, not approval for a five-minute rewrite. |
+| Original 8 December gallery build | `recovery/December_illustrated_gallery_v2_20261208_195334_HKT.zip`: 449 entries rooted at `production_dec08_v2/`. Prefer this to the partial loose directory. Restore the contents of its top-level folder as `fullrender_01/active/`. Art, selected voice takes and original gallery staging are in that archive. |
+| December review build override | `recovery/December_illustrated_render_v1_private_supplement.zip`: follow `SUPPLEMENT_INDEX.json`; overlay the recorded `active/` changes only after restoring the base. The final MP4 is separate. Both recovery archives passed CRC checks. Never overlay an accepted baseline in place. |
+| Script, voice and timeline | `fullrender_01/active/source/{scenes.json,captions_bilingual.json,VISUAL_SUPERSESSION.md}`, `active/qa/{timeline.json,voice_alignment.json}`, `active/voice/{teaching_log.md,quiz_recap_log.md}` (the last two groups are under `fullrender_01/`). `edit_positive_examples.py` and `qa/voice_cuts.json` under `fullrender_01/` document the three positive-only edits. Keep their original audio takes. |
+| Gallery versions | `production_dec08/review/Kayla_key_stills.pdf` is the earlier gallery. `production_dec08_v2/review/{Kayla_key_stills.pdf,Kayla_full_resolution_stills.zip}` is the revised gallery. The 22:23 approval applied only to that version. |
+| Picture and sound | `fullrender_01/picture/README.md` and `picture/run_02/picture.mp4` document the reviewed colour-corrected picture; do not use `run_01`. Final sound is `fullrender_01/audio/final/mix.m4a`; see `audio/FINAL_AUDIO_QA.md`. `audio/final/{mix_transcription_20261208_144012.json,asr_local.json}` and `qa/phonetic_coda/` record the mixed-audio checks. |
+| December review delivery | `fullrender_01/output/`: `Kaylas_Grammar_Lab_The_present_and_the_past_v1.mp4`, matching `.en.srt` and `.zh-HK.srt`, `YouTube_text_v1.md`, `Revised_examples_v1.jpg`. `fullrender_01/qa/{FINAL_QA.md,delivery_evidence.json}` identifies the verified streams, caption timings and comparisons. Keep the file set versioned. |
+
+## Accepted previews and their predecessors
+
+All following paths are under private `style_choices_20261209/`. Their SHA-256 values are in [the inventory](SHA256SUMS.txt). For a colleague without these files, use the **text-only** [recipes](recipes/README.md) and the decision chronology; do not substitute a similar-looking effect and call it accepted.
+
+| Status | Location and purpose |
+|---|---|
+| Comparison, then superseded B v2 | `output/Kayla_three_motion_styles.mp4` compares A/B/C. `editorial_v2/output/Kayla_Editorial_Type_v2.mp4` fixes right-column ownership but precedes the spacing correction. |
+| **Accepted B v3** | `editorial_v3/output/Kayla_Editorial_Type_v3.mp4`; `editorial_v3/{B.html,stage.html,render.py,internal/final_QA.json}`. The approved note sits under ‘She plays.’ with 101 px clear below its ink. |
+| **Accepted horizontal sweep** | `transition_01/output/Editorial_section_transition_v1.mp4`; recipe and evidence in `transition_01/{stage.html,storyboard.md,internal/final_QA.json}`. Separate from the generic Kayla transition clip. |
+| Numbered v1, palette superseded | `numbered_WCcL67LS88Q/output/Kayla_numbered_styles_9_8_6_5_4.mp4`; `build.py`, `stage.html`, `source/ids.json` and `internal/final_QA.json` under the numbered directory. |
+| **Accepted numbered v2** | `numbered_WCcL67LS88Q/palette_v2/output/Kayla_transitions_v2.mp4`; `palette_v2/{recolour.py,verify.py,internal/QA.json}` under the numbered directory. The five effects are accepted as shown; no full-lesson placement is approved. |
+| Rejected or not selected | `transitions_variety_v1/` and `reference_hPRcH-62O10/{sample,five}/`; see [NOTES](NOTES.md) for each distinct verdict. Keep only as history. |
+
+## Recovery limitations and next approval
+
+The historical `active/qa/speech_timing_log.md` was not in the working tree or base ZIP. Use the measured timeline, voice alignment and take logs instead. There was no separate all-in-one 9 December archive; the original v3 picture-only intermediate was absent while its final MP4 and layout sources were present. The numbered v1 mux uses a pre-existing private `internal/bed.wav`; the numbered v2 verification originally used an external attachment as its comparator. Use the inventoried v1 as the baseline and check its hash. Recipes preserve design decisions, not a promise of byte-identical reconstruction without the original inputs.
+
+Neither unaccepted lessons nor third-party overlays or derived reels are distributed here. Locate the original templates via [Spidy Intro’s page](https://spidyintro.blogspot.com/2021/07/top-10-smooth-transitions-effects-green.html) and [creator folder](https://drive.google.com/drive/folders/1zQblJyayS02mIf4r9Eql12pghk7kf-ce); establish applicable rights before public use. The repo’s icon licences cover the icon catalogue only.
+
+Next working state: **notify Ken before full-lesson fixes; prepare a new script, not a render**. The whole programme must fit in five minutes; all five questions are spoken, in teaching order. Check all scenes for erroneous auxiliary + bare forms, including partial animation frames. Seek new script and gallery approvals in sequence. No media release or upload forms part of this records update.

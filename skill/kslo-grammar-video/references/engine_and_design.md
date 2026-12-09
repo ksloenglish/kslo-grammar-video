@@ -2,6 +2,8 @@
 
 Use this reference after `scripts/fetch_assets.sh` and `scripts/init_project.sh`. Let `$P` mean the new project directory and `$A` the cloned public asset repository (`~/kslo-grammar-video` by default). Read **`$A/engine/proto/DESIGN.md`** in full before designing or delegating any lesson scene; it is the detailed scene-builder brief copied to `$P/proto/DESIGN.md`.
 
+The October design brief below is a reference implementation. For the December rebuild, use the [accepted Editorial Type B layout and transition recipes](present_and_past_rebuild_2026-12.md); preserve the shared series identity and technical QA.
+
 ## What renders a video
 
 The production is a 1920×1080, 30 fps local render. It has two composited graphic layers.

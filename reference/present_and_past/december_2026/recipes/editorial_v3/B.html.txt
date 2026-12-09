@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, initial-scale=1">
+<title>Editorial Type — private visual direction</title>
+<style>
+  @font-face {
+    font-family: 'Study Nunito';
+    src: url('./assets/Nunito.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 200 1000;
+    font-display: block;
+  }
+  :root {
+    --paper: #f4efe4;
+    --ink: #262522;
+    --vermilion: #9c2e1b;
+    --ink-wash: rgba(156, 46, 27, .12);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    width: 1920px;
+    height: 974px;
+    overflow: hidden;
+    background: var(--paper);
+  }
+  body { -webkit-font-smoothing: antialiased; }
+  #study {
+    position: relative;
+    width: 1920px;
+    height: 974px;
+    overflow: hidden;
+    color: var(--ink);
+    background: var(--paper);
+    isolation: isolate;
+  }
+  .sans { font-family: 'Study Nunito', sans-serif; }
+  .serif { font-family: 'Liberation Serif', 'DejaVu Serif', serif; }
+  .print-rule {
+    position: absolute;
+    left: 108px;
+    width: 1704px;
+    height: 2px;
+    background: var(--ink);
+    transform-origin: left center;
+  }
+  #top-rule { top: 64px; }
+  #task {
+    position: absolute;
+    left: 103px;
+    top: 95px;
+    margin: 0;
+    font-size: 86px;
+    line-height: 1.17;
+    font-weight: 900;
+    letter-spacing: -3.6px;
+    white-space: nowrap;
+  }
+  #task .subject { font-weight: 1000; }
+  #task-rule { top: 239px; opacity: .3; }
+  #comparison {
+    position: absolute;
+    left: 0;
+    top: 294px;
+    width: 1920px;
+    height: 248px;
+  }
+  .example {
+    position: absolute;
+    top: 0;
+    margin: 0;
+    font-size: 188px;
+    line-height: 1.18;
+    font-weight: 400;
+    letter-spacing: -4.5px;
+    white-space: nowrap;
+    font-kerning: normal;
+    font-variant-ligatures: none;
+    opacity: 0;
+    will-change: opacity, transform;
+  }
+  #left { left: 103px; }
+  #right { left: 990px; }
+  .example-subject { position: relative; }
+  .subject-line {
+    position: absolute;
+    left: 3px;
+    right: 3px;
+    bottom: 17px;
+    height: 4px;
+    background: var(--ink);
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  #divider {
+    position: absolute;
+    left: 922px;
+    top: 302px;
+    width: 2px;
+    height: 208px;
+    background: var(--ink);
+    opacity: 0;
+    transform-origin: center top;
+  }
+  #suffix {
+    position: relative;
+    color: var(--vermilion);
+    display: inline;
+  }
+  #suffix::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    left: -4px;
+    right: -4px;
+    top: 10px;
+    bottom: -5px;
+    background: var(--ink-wash);
+    transform: scaleX(var(--suffix-wash, 0));
+    transform-origin: left center;
+  }
+  #suffix::after {
+    content: '';
+    position: absolute;
+    left: -2px;
+    right: -2px;
+    bottom: 17px;
+    height: 8px;
+    background: var(--vermilion);
+    transform: scaleX(var(--suffix-line, 0));
+    transform-origin: left center;
+  }
+  #lower-rule { left: 997px; top: 609px; width: 815px; transform: scaleX(0); }
+  #rule-copy {
+    position: absolute;
+    left: 996px;
+    top: 647px;
+    margin: 0;
+    font-weight: 800;
+    font-size: 63px;
+    line-height: 1.24;
+    letter-spacing: -2px;
+  }
+  .rule-line {
+    display: block;
+    position: relative;
+    white-space: nowrap;
+    opacity: 0;
+    will-change: opacity, clip-path, transform;
+  }
+  #rule-second { margin-top: 10px; }
+  #endings {
+    position: relative;
+    display: inline-block;
+    font-size: 77px;
+    font-weight: 400;
+    letter-spacing: -2px;
+    line-height: .94;
+    vertical-align: baseline;
+    padding: 0 5px 8px 1px;
+    margin-left: 5px;
+  }
+  #endings::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    left: -3px;
+    right: 0;
+    top: 0;
+    bottom: 5px;
+    background: var(--ink-wash);
+    transform: scaleX(var(--ending-wash, 0));
+    transform-origin: left center;
+  }
+  #endings::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 6px;
+    background: var(--vermilion);
+    transform: scaleX(var(--ending-line, 0));
+    transform-origin: left center;
+  }
+  .ending { color: var(--vermilion); }
+  .ending-or { color: var(--ink); }
+</style>
+</head>
+<body>
+<main id="study" aria-label="Check the subject first. I play. She plays. With he, she or it, most verbs take -s or -es.">
+  <div id="top-rule" class="print-rule" aria-hidden="true"></div>
+  <h1 id="task" class="sans">Check the <span class="subject">subject</span> first.</h1>
+  <div id="task-rule" class="print-rule" aria-hidden="true"></div>
+  <section id="comparison" aria-label="Compare the subjects and verbs">
+    <p id="left" class="example serif"><span class="example-subject">I<span id="left-subject-line" class="subject-line" aria-hidden="true"></span></span> play.</p>
+    <p id="right" class="example serif"><span class="example-subject">She<span id="right-subject-line" class="subject-line" aria-hidden="true"></span></span> play<span id="suffix">s</span>.</p>
+  </section>
+  <div id="divider" aria-hidden="true"></div>
+  <div id="lower-rule" class="print-rule" aria-hidden="true"></div>
+  <p id="rule-copy" class="sans"><span id="rule-first" class="rule-line">With he, she or it,</span><span id="rule-second" class="rule-line">most verbs take <span id="endings" class="serif"><span class="ending">-s</span><span class="ending-or"> or </span><span class="ending">-es</span></span>.</span></p>
+</main>
+<script>
+(() => {
+  'use strict';
+  // Private source only: no player, audio, header, logo, external JS or live lesson edits.
+  // The fixed virtual canvas is 1920 x 974; the parent supplies the 106 px header.
+  // Every frame is a pure function of seconds. Seeking backwards is supported.
+  const $ = id => document.getElementById(id);
+  const nodes = {
+    left: $('left'), right: $('right'), divider: $('divider'),
+    leftLine: $('left-subject-line'), rightLine: $('right-subject-line'),
+    lowerRule: $('lower-rule'), first: $('rule-first'), second: $('rule-second'),
+    suffix: $('suffix'), endings: $('endings')
+  };
+  const clamp = v => Math.max(0, Math.min(1, v));
+  const progress = (t, start, duration) => clamp((t - start) / duration);
+  const cubic = p => 1 - Math.pow(1 - p, 3);
+  const smooth = p => p * p * (3 - 2 * p);
+  let lastTime = 0;
+
+  // Examples enter atomically. No mask ever separates 'play' from its suffix:
+  // whenever the right sentence is visible it reads the complete 'She plays.'.
+  function sentence(node, p) {
+    node.style.opacity = String(smooth(p));
+    node.style.transform = `translateY(${(1 - cubic(p)) * 15}px)`;
+  }
+  function editorialWipe(node, p) {
+    const e = cubic(p);
+    node.style.opacity = String(smooth(p));
+    node.style.clipPath = `inset(0 ${(1 - e) * 100}% 0 0)`;
+    node.style.transform = `translateY(${(1 - e) * 7}px)`;
+  }
+  window.draw = function draw(seconds) {
+    const number = Number(seconds);
+    const t = Math.max(0, Math.min(11, Number.isFinite(number) ? number : 0));
+    lastTime = t;
+    const leftIn = progress(t, 2.1, .48);
+    const rightIn = progress(t, 3.28, .48);
+    sentence(nodes.left, leftIn);
+    sentence(nodes.right, rightIn);
+    nodes.leftLine.style.transform = `scaleX(${cubic(progress(t, 2.1, .6))})`;
+    nodes.rightLine.style.transform = `scaleX(${cubic(progress(t, 3.28, .6))})`;
+    nodes.divider.style.opacity = String(.24 * smooth(rightIn));
+    nodes.divider.style.transform = `scaleY(${cubic(rightIn)})`;
+
+    // A right-column print rule leads the two aligned typographic wipes.
+    nodes.lowerRule.style.transform = `scaleX(${cubic(progress(t, 4.8, .58))})`;
+    editorialWipe(nodes.first, progress(t, 4.8, .64));
+    editorialWipe(nodes.second, progress(t, 5.62, .74));
+
+    // Audio focus: actual suffix ink, never a detached letter or replacement word.
+    const sFocus = cubic(progress(t, 7.6, .38));
+    const ruleFocus = cubic(progress(t, 8.02, .72));
+    nodes.suffix.style.setProperty('--suffix-line', String(sFocus));
+    nodes.suffix.style.setProperty('--suffix-wash', String(sFocus));
+    nodes.endings.style.setProperty('--ending-line', String(ruleFocus));
+    nodes.endings.style.setProperty('--ending-wash', String(ruleFocus));
+    // All animation is complete at 8.74; 8.95–11 remains fully lit and identical.
+    return true;
+  };
+  window.draw(0);
+  window.ready = document.fonts.ready.then(() => {
+    window.draw(lastTime);
+    return true;
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+from pathlib import Path
+import sys,subprocess as sp,shutil
+from PIL import Image
+import numpy as np
+P=Path(__file__).resolve().parent;root=P.parent;sys.path.insert(0,str(root));import build as b
+old=b.I;I=P/'internal';orig=root/'output/Kayla_numbered_styles_9_8_6_5_4.mp4';out=P/'output/Kayla_transitions_v2.mp4'
+source_lookup=b.lookup
+# Classify from the original keyed colour (and alpha), never from card pixels.
+def recolour(n):
+ assert n==8
+ a,p=source_lookup(n);solid=a>0;ratio=np.zeros_like(p);ratio[solid]=p[solid]//a[solid,None];fg=np.tile([38,37,34],(len(a),1)).astype(np.uint16);fg[ratio[:,0]==204]=[156,46,27];fg[ratio[:,0]==253]=[244,239,228];assert set(np.unique(ratio[solid,0]))=={18,204,253};return a,fg*a[:,None]
+b.lookup=recolour;b.I=I
+for fn in ['p8_0.png','p8_1.png']:shutil.copyfile(old/fn,I/fn)
+if sys.argv[1]=='proof':
+ b.effect(8,'proof');quit()
+b.effect(8,'video');L=I/'parts.txt';L.write_text(''.join(f"file '{(I if n==8 else old) / f's{n}.mp4'}'\nduration 4\n" for n in b.nums));sp.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i',str(L),'-i',str(orig),'-map','0:v:0','-map','1:a:0','-map_metadata','1','-map_chapters','1','-c','copy','-movflags','+faststart',str(out)],check=True);print(out)

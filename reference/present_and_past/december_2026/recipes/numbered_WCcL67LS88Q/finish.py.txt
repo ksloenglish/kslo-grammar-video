@@ -1,0 +1,20 @@
+from pathlib import Path
+import subprocess as sp,json,numpy as np,hashlib,av
+from PIL import Image
+from fractions import Fraction
+from build import nums,I,O,picks,lead
+names=['Corner sweep','Diamond rings','Rising chevron','Square grid','Dot grid'];out=O/'Kayla_numbered_styles_9_8_6_5_4.mp4';(I/'concat.txt').write_text(''.join(f"file 's{n}.mp4'\nduration 4.0\n" for n in nums));(I/'chapters.txt').write_text(';FFMETADATA1\ntitle=Kayla’s Grammar Lab — Spidy Intro transition comparison\nartist=K S Lo English\ncomment=Private comparison with green-screen overlays by Spidy Intro. Source: https://www.youtube.com/watch?v=WCcL67LS88Q\n'+''.join(f'[CHAPTER]\nTIMEBASE=1/1000\nSTART={i*4000}\nEND={(i+1)*4000}\ntitle=Style {n} — {names[i]}\n' for i,n in enumerate(nums)));sp.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i',str(I/'concat.txt'),'-i',str(I/'bed.wav'),'-i',str(I/'chapters.txt'),'-map','0:v','-map','1:a','-map_metadata','2','-map_chapters','2','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','faststart',str(out)],check=True)
+j=json.loads(sp.check_output(['ffprobe','-v','error','-show_format','-show_chapters','-show_streams','-of','json',str(out)]));v=j['streams'][0];assert (v['width'],v['height'],v['avg_frame_rate'],int(v['nb_frames']))==(1920,1080,'30/1',600);assert float(j['format']['duration'])==20 and [c['tags']['title'] for c in j['chapters']]==[f'Style {n} — {names[i]}' for i,n in enumerate(nums)] and j['streams'][1]['channels']==2
+sheet=Image.new('RGB',(1920,900));qa={};mov=[[] for n in nums];prev=None;end=[];green=0;final=-1
+with av.open(str(out)) as container:
+ for k,f in enumerate(container.decode(video=0)):
+  assert f.pts*f.time_base==Fraction(k,30);i=k//120;n=nums[i];t=k%120;final=k;im=f.to_image();sm=np.array(im.resize((320,180)),dtype=int);green=max(green,int(((sm[:,:,1]-np.maximum(sm[:,:,0],sm[:,:,2])>45)&(sm[:,:,1]>100)).sum()));
+  if prev is not None:mov[i].append(float(np.abs(sm-prev).mean()));
+  prev=sm;test=[10]+[lead+x for x in picks[n]]+[95];
+  if t in test:
+   p=np.asarray(Image.open(I/f'{n}_{t:03d}.jpg').resize((320,180)),dtype=int);d=float(abs(sm-p).mean());qa[str(k)]=round(d,2);assert d<5.0,(k,d);sheet.paste(im.resize((320,180),Image.Resampling.LANCZOS),(test.index(t)*320,i*180));
+  if k>=597:end.append(int(np.asarray(im).max()))
+assert final==599 and max(end)<=1 and green==0,(final,end,green);assert all(sum(d>.5 for d in arr[15:75])>12 for arr in mov);sheet.save(I/'encoded.jpg',quality=94)
+log=sp.run(['ffmpeg','-hide_banner','-i',str(out),'-map','0:a','-af','loudnorm=I=-16:TP=-1.2:LRA=7:print_format=json','-f','null','-'],stderr=sp.PIPE,text=True,check=True).stderr;a=json.loads(log[log.rfind('{'):]);assert abs(float(a['input_i'])+16)<.6 and 10**(float(a['input_tp'])/20)<=.89
+pcm=np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',str(out),'-vn','-f','f32le','-']),np.float32);assert abs(pcm[-9600:]).max()<.00001
+r={'file':str(out),'sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'seconds':20,'frames':600,'style_order':nums,'source':'Spidy Intro, creator-supplied transition overlays','qa_frame_mean_errors':qa,'max_green_pixels_320px':green,'last_three_frames_max':end,'last_100ms_peak':float(abs(pcm[-9600:]).max()),'LUFS':a['input_i'],'dBTP':a['input_tp']};(I/'final_QA.json').write_text(json.dumps(r,indent=2));print(out,r['LUFS'],r['dBTP'],r['sha256'],flush=True)

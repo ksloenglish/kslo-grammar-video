@@ -1,0 +1,61 @@
+from pathlib import Path
+import json, sys, subprocess as sp, numpy as np
+from PIL import Image
+from playwright.sync_api import sync_playwright
+from concurrent.futures import ThreadPoolExecutor
+P=Path(__file__).resolve().parent;S=P/'source';I=P/'internal';O=P/'output';nums=[9,8,6,5,4];peaks={9:25,8:28,6:14,5:17,4:19};last={9:54,8:52,6:33,5:40,4:49};picks={9:[5,15,25,34],8:[16,21,28,39],6:[5,9,13,21],5:[6,10,17,25],4:[6,11,20,35]};W,H=1696,954;X,Y=112,96;FPS=30;L=120;lead=18
+
+def run(*args):return sp.check_output(args)
+def plates():
+ with sync_playwright() as pl:
+  b=pl.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage','--force-color-profile=srgb','--hide-scrollbars']);t=b.new_page(viewport={'width':1920,'height':1080});t.goto((P/'stage.html').as_uri());
+  for n in nums:
+   for p in [0,1]:
+    t.evaluate('async ([n,p])=>await page(n,p)',[n,p]);t.screenshot(path=str(I/f'p{n}_{p}.png'))
+  b.close()
+
+def lookup(n):
+ # Solve each quantised pixel as a mixture of screen and the nearest foreground colour, keeping the anti-aliased edges.
+ key=np.array([28,215,27],np.float32);palette={9:[[66,37,252],[253,253,253]],8:[[18,18,18],[204,0,0],[253,253,253]],6:[[26,26,26],[253,253,253]],5:[[17,17,17]],4:[[16,16,16]]}[n];v=np.stack(np.meshgrid(*([np.arange(0,256,4,dtype=np.float32)+1.5]*3),indexing='ij'),-1).reshape(-1,3);d=v-key;best=np.full(len(v),np.inf);aw=np.zeros(len(v));fg=np.zeros((len(v),3));
+ for col in palette:
+  col=np.array(col,np.float32);axis=col-key;w=np.clip((d*axis).sum(1)/(axis*axis).sum(),0,1);res=((d-w[:,None]*axis)**2).sum(1);m=res<best;best[m]=res[m];aw[m]=w[m];fg[m]=col
+ aw=np.clip((aw-.023)/.954,0,1);a=np.rint(aw*255).astype(np.uint16);premul=np.rint(fg*a[:,None]).astype(np.uint16);return a,premul
+
+def framegen(n):
+ i=nums.index(n);base=np.array(Image.open(I/f'p{n}_{i%2}.png').convert('RGB'));dest=np.array(Image.open(I/f'p{n}_{1-i%2}.png').convert('RGB'));A=base[Y:Y+H,X:X+W].copy();B=dest[Y:Y+H,X:X+W].copy();out=base.copy();alpha,ink=lookup(n);cmd=['ffmpeg','-loglevel','error','-threads','2','-i',str(S/f'{n}.mp4'),'-an','-vf',f'scale={W}:{H}:flags=lanczos','-frames:v',str(last[n]+1),'-pix_fmt','rgb24','-f','rawvideo','-'];r=sp.Popen(cmd,stdout=sp.PIPE);installed=np.zeros((H,W),bool);npix=H*W*3
+ try:
+  for f in range(L):
+   t=f-lead
+   if t<0:im=base
+   elif t<=last[n]:
+    buf=r.stdout.read(npix);assert len(buf)==npix;(raw,)= [np.frombuffer(buf,np.uint8).reshape(H,W,3)];z=raw.astype(np.uint32)>>2;ix=(z[:,:,0]<<12)|(z[:,:,1]<<6)|z[:,:,2];a=alpha[ix];
+    # Change background only behind opaque effect pixels. The diamond's centre opens before its far corners close.
+    if n==8 and t==28:
+     bg=A.copy(); hh,ww=H//4,W//4; bg[hh:-hh,ww:-ww]=B[hh:-hh,ww:-ww]
+    elif n==8:bg=B if t>28 else A
+    else:bg=B if t>=peaks[n] else A
+    out[Y:Y+H,X:X+W]=((ink[ix]+bg.astype(np.uint16)*(255-a[:,:,None])+127)//255).astype(np.uint8);im=out
+   else:im=dest
+   if i==4 and f>=108: im=np.rint(im*max(0,1-(f-108)/8)).astype(np.uint8)
+   yield f,im
+ finally:r.stdout.close();r.wait()
+
+def effect(n,mode):
+ fs=[10]+[lead+f for f in picks[n]]+[95]; e=None
+ if mode=='video':e=sp.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','30','-i','-','-an','-vf','scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p','-c:v','libx264','-threads','2','-crf','17','-preset','veryfast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-g','60','-video_track_timescale','90000',str(I/f's{n}.mp4')],stdin=sp.PIPE)
+ for f,im in framegen(n):
+  if mode=='proof' and f in fs: Image.fromarray(im).save(I/f'{n}_{f:03d}.jpg',quality=95)
+  if e:e.stdin.write(im.tobytes())
+ if e:e.stdin.close();assert e.wait()==0
+ print(n,mode,'done',flush=True)
+
+def sheet():
+ im=Image.new('RGB',(6*320,5*180));
+ for row,n in enumerate(nums):
+  for j,f in enumerate([10]+[lead+x for x in picks[n]]+[95]):im.paste(Image.open(I/f'{n}_{f:03d}.jpg').resize((320,180),Image.Resampling.LANCZOS),(j*320,row*180))
+ im.save(I/'proof.jpg',quality=94)
+if __name__=='__main__':
+ mode=sys.argv[1];ids=[int(x) for x in sys.argv[2:]] or nums
+ if mode=='proof':plates()
+ with ThreadPoolExecutor(3) as ex:list(ex.map(lambda n:effect(n,mode),ids));
+ if mode=='proof':sheet()

@@ -13,6 +13,8 @@ The repo was created **PUBLIC on 20 October 2026 at the owner's request**, and a
 README 200, release MP4 200, and a credential-free `git clone`. Public availability does not grant a new blanket copyright
 licence. Retain existing rights and notices.
 
+For an unfinished rebuild, publish **records only**: chronology, status, local recovery file names/hashes and rights-cleared authored recipes. Keep unaccepted programmes, private auditions and uncleared third-party sources out of commits and releases. See the [December case](present_and_past_rebuild_2026-12.md).
+
 ## Colleague setup
 
 1. Install the **whole** skill folder (SKILL.md + references/ + scripts/), either from the shared Manus skill card

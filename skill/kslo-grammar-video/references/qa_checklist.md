@@ -4,6 +4,8 @@ Run all applicable gates from the project root (`$P`) or the stated directory. *
 
 ## 1. Pre-render content and asset gate
 
+For the December rebuild, apply the [topic-specific checks](present_and_past_rebuild_2026-12.md) at script, still and final gates: ≤5:00 end to end; exactly five recorded questions in teaching order; no disallowed form anywhere, including intermediate frames. Compare each selected transition against its accepted version; check rights before any external use. Record these as pending until verified on the actual programme.
+
 - [ ] **Approved source and title:** teacher has approved the body script, source-page changes, title-only naming, sentence wording and quiz key.
 - [ ] **Opening comprehension:** compare the first topic-specific screen with Kayla's line. Remove any background passage students would have to read on their own. Kayla explains the example and its grammar point without requiring prior book knowledge.
 - [ ] **Spoken, screenshot-ready recap:** check each complete sheet at viewing size and listen to it without looking. Kayla briefly restates its main point; the narration is not just a screenshot instruction. If text is dense, split by meaning and verify each sheet's stable reading hold in the final video.

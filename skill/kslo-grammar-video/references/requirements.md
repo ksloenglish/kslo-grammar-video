@@ -1,6 +1,6 @@
 # Kayla's Grammar Lab: standing requirements
 
-Treat these as **acceptance criteria** for every new video unless Mr Kum explicitly changes a rule. The finished reference video is *Kayla's Grammar Lab — The present and the past* (5:19.6). Use British English, British spelling and British single-quotation-mark punctuation throughout.
+Treat these as **acceptance criteria** for every new video unless Mr Kum explicitly changes a rule. For the December rebuild of *The present and the past*, apply the [dated handover](present_and_past_rebuild_2026-12.md) before the historical body templates. The finished October reference video is *Kayla's Grammar Lab — The present and the past* (5:19.6). Use British English, British spelling and British single-quotation-mark punctuation throughout.
 
 ## Audience, series and title
 
@@ -9,7 +9,7 @@ Treat these as **acceptance criteria** for every new video unless Mr Kum explici
 | A1 | Make 1920×1080, 16:9, 30 fps videos for Hong Kong secondary students of HKMA K S Lo College. Address them on screen and in speech as **'K S Lo students'**. |
 | A2 | Present Kayla as an upbeat, friendly **grammar study buddy**, not a formal teacher. Make the work polished, teenage-appropriate and self-contained. |
 | A3 | Use **'Kayla's Grammar Lab'** plus the teacher's **unit title only** (for example, *The present and the past*). Never show a unit, episode or form number; do not infer one. This keeps the series future-proof. |
-| A4 | Make one concise video per grammar unit. Aim for roughly **4–5 minutes**, but do not rush teaching to force a five-minute limit. A video may exceed five minutes where reading/review time requires it; the reference video is 5:19.6. |
+| A4 | Make one concise video per grammar unit. Aim for roughly **4–5 minutes**, but do not rush teaching to force a five-minute limit. A video may exceed five minutes where reading/review time requires it; the October reference video is 5:19.6. The 9 December rebuild of that topic has an explicit 5:00 maximum, including reading holds and the outro. |
 | A5 | Base grammar content on the teacher's supplied pages and an approved body script. Retain correct textbook terms and examples unless the teacher approves a change. Do not try to include every example. |
 
 ## Kayla, voice and branding
@@ -17,11 +17,11 @@ Treat these as **acceptance criteria** for every new video unless Mr Kum explici
 | ID | Requirement / pass condition |
 |---|---|
 | K1 | Use approved **Design A, 'Neon Pop'**: the original trendy VTuber-style study buddy. Use the supplied cut-out avatar/sprites; never substitute another character or regenerate her casually. |
-| K2 | Keep Kayla as a cut-out, with **no box or facecam frame**. Use the standard, small or large layout as the scene needs; resize/reposition her so she never covers lesson text, labels, icons or quiz content. |
+| K2 | Keep Kayla as a cut-out, with **no box or facecam frame**. Use the standard, small or large layout as the scene needs; match her scale on adjacent shots; resize, reposition or omit her cut-out when the teaching needs more room. She may still narrate off screen. |
 | K3 | Use **Laomedeia**, `en-GB`, at the approved natural pitch (no pitch lift). Use the exact styles and pronunciation/verification procedure in `voice_and_audio.md`. |
 | B1 | Show the white K S Lo English logo at the opening, in the body header and on the end card. Preserve the transparent logo: **never add a glow, plate, fill, backing or box behind it**. Put it against the dark/vivid series background. |
 | B2 | In the body header, set the logo to the **same height as the divider** (reference: y=30–88, 58 px high). Do not make a smaller arbitrary logo. |
-| B3 | Use the title lock-up without a unit-number pill. Use a Kayla name tag in the opening: 'KAYLA' / 'your grammar study buddy'. |
+| B3 | Use the title lock-up without a unit-number pill. Use a Kayla name tag in the opening: 'KAYLA' / 'your grammar study buddy'. Do not repeat the role above her in body scenes. |
 
 ## Mandatory running order
 
@@ -44,11 +44,11 @@ Use only reusable generic library clips for a normal topic. Their spoken lines n
 
 | ID | Requirement / pass condition |
 |---|---|
-| V1 | Keep the approved **Style A, 'Neon Stream'** identity: midnight-violet field; Fredoka display type and Nunito body type; yellow = simple tense verbs, pink = continuous verb phrases, cyan = time/signal words, lilac = structural labels, mint/orange = PRESENT/PAST tags, mint tick/red cross = correct/wrong. |
+| V1 | Default body style and October reference: **Style A, 'Neon Stream'** (use approved Editorial Type B instead for the December rebuild): midnight-violet field; Fredoka display type and Nunito body type; yellow = simple tense verbs, pink = continuous verb phrases, cyan = time/signal words, lilac = structural labels, mint/orange = PRESENT/PAST tags, mint tick/red cross = correct/wrong. |
 | V2 | Use the **design-led HTML/SVG/CSS layer** for lesson graphics. The first PIL/PowerPoint-like lesson treatment is **superseded**; use it only through `NO_HTML` for comparison/debugging, not for a new production scene. Keep L0, L1, T, L3 and L4 as the library/base scenes unless a replacement is approved. |
 | V3 | Make motion serve an explanation: cue visual events to the narration; use diagrams, timelines, formula tokens, comparison pairs and maps rather than decorative bullets. Use masked rises, word reveals, highlighter sweeps and restrained draw-on icons. No spins, wobbles, flashing, clip-art, emoji, rainbow gradients or WordArt. |
 | V4 | Draw arrows, ticks, crosses and numbered circles as SVG/shapes, not unsupported Unicode glyphs. Run glyph coverage checks for all visible strings. |
-| V5 | Use anti-aliased shapes. Keep the approved signed-distance-field 'Give me five' hand; do not replace it with separately stamped/blurred fingers. |
+| V5 | Use anti-aliased shapes. Teach the form and identify each use by meaning; do not use the 'Give me five' hand, slogan or finger-count. The old signed-distance-field hand is retained only for reproducing the historical build. |
 | V6 | Make every focal signal **solid and prominent**: the hook/recap question mark is the yellow `qToken()` disc (bold navy '?', glow, gentle wobble) that hands over to the mint tick disc in the same spot; never a thin outline icon. Use literal, decent icons from the MIT catalogue as filled `badge()`s (Phosphor v2.1.1, Fluent Emoji shark); never hand-drawn SVG paths for a featured object (the clapperboard and shark were rejected). |
 
 ## Layout, clarity and reading time
@@ -84,7 +84,7 @@ Use only reusable generic library clips for a normal topic. Their spoken lines n
 
 ## Superseded decisions (do not revive)
 
-- **Four short episodes / a hard under-five-minute cap**: superseded by one video per grammar unit; clarity outranks a strict duration cap.
+- **Four short episodes:** superseded by one video per grammar unit. An under-five-minute ceiling is not a series-wide rule; Ken explicitly reinstated a 5:00 maximum for the December rebuild on 9 December.
 - **Old PIL/PowerPoint-like body graphics**: superseded by the approved design-led HTML motion system.
 - **A generic outro recap of lesson devices**: superseded by real grammar-point-only recaps.
 - **Any unit/S2/episode number in titles or speech**: superseded by title-only future-proofing.

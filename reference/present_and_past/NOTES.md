@@ -496,3 +496,7 @@ Before stills: build/qa13/before/*.png (scripts/qa_stills.py OUTDIR SID:t,t ...)
   ASR-timed outro cue ends (≤ 20 ms). YouTube text unchanged. Encoded-frame review build/qa15 (20 frames) all OK;
   4.4 '?'->tick handover at 4.4+10.8 s clean. Benign 'Broken pipe' clip-decoder log lines as in every render.
   NEXT: teacher acceptance -> release present-and-past-v2 (MP4 + SRTs), publish_assets.sh, sync skill copy, push.
+
+## December 2026 rebuild (separate from the October release)
+
+[December production index](december_2026/INDEX.md) · [decision chronology through 9 December, 17:18 HKT](december_2026/NOTES.md). The December review programme was not accepted or released. The Editorial Type B preview and six available section treatments were accepted; the shortened lesson needs a new script and gallery.

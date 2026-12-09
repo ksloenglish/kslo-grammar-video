@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Library-only transition audio; writes exclusively beside this script."""
+import json
+import math
+import re
+import subprocess
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parent
+LIB = Path('/home/ubuntu/kslo_grammar/fullrender_01/active/source/baseline_audio')
+MUSIC = LIB / 'music/study_bed.wav'
+SWEEP = LIB / 'sfx/whoosh.wav'
+DURATION = 6.5
+
+def run(args):
+    result = subprocess.run(args, check=True, text=True, capture_output=True)
+    return result.stderr
+
+def measure(path):
+    log = run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(path), '-af',
+               'loudnorm=I=-16:TP=-1.2:LRA=7:print_format=json', '-f', 'null', '-'])
+    return json.loads(re.findall(r'\{\s*"input_i".*?\}', log, re.S)[-1])
+
+rough = OUT / '_premaster.wav'
+filters = (
+    '[0:a]atrim=start=12:end=18.5,asetpts=PTS-STARTPTS,'
+    'aresample=48000,aformat=channel_layouts=stereo,'
+    'afade=t=in:st=0:d=0.15:curve=hsin,'
+    'afade=t=out:st=6.30:d=0.20:curve=hsin[bed];'
+    '[1:a]aresample=48000,aformat=channel_layouts=stereo,'
+    'atrim=duration=0.45,asetpts=PTS-STARTPTS,'
+    'highpass=f=160,lowpass=f=6000,volume=0.30,'
+    'afade=t=in:st=0:d=0.025,afade=t=out:st=0.35:d=0.10,'
+    'adelay=1300|1300[sweep];'
+    '[bed][sweep]amix=inputs=2:duration=first:normalize=0,'
+    'atrim=duration=6.5[out]'
+)
+run(['ffmpeg', '-y', '-hide_banner', '-i', str(MUSIC), '-i', str(SWEEP),
+     '-filter_complex', filters, '-map', '[out]', '-ar', '48000', '-ac', '2',
+     '-c:a', 'pcm_f32le', str(rough)])
+measured = measure(rough)
+normalizer = (
+    'loudnorm=I=-16:TP=-1.2:LRA=7:linear=true:'
+    f'measured_I={measured["input_i"]}:'
+    f'measured_TP={measured["input_tp"]}:'
+    f'measured_LRA={measured["input_lra"]}:'
+    f'measured_thresh={measured["input_thresh"]}:'
+    f'offset={measured["target_offset"]},'
+    'aresample=48000,alimiter=limit=0.88:level=false:latency=true,'
+    'apad=whole_dur=6.5,atrim=duration=6.5'
+)
+mix = OUT / 'mix.wav'
+run(['ffmpeg', '-y', '-hide_banner', '-i', str(rough), '-af', normalizer,
+     '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s24le', str(mix)])
+final = measure(mix)
+import numpy as np
+import soundfile as sf
+samples, rate = sf.read(mix, dtype='float64', always_2d=True)
+peak = float(np.max(np.abs(samples)))
+frames = len(samples)
+assert rate == 48000 and samples.shape[1] == 2
+assert frames == 312000, frames
+assert peak <= 0.89, peak
+assert abs(float(final['input_i']) + 16) <= 0.4, final
+assert 10 ** (float(final['input_tp']) / 20) <= 0.89
+record = {
+    'file': str(mix),
+    'duration_seconds': frames / rate,
+    'sample_frames': frames,
+    'sample_rate_hz': rate,
+    'channels': 2,
+    'encoding': '24-bit signed little-endian PCM WAV',
+    'integrated_loudness_LUFS': float(final['input_i']),
+    'true_peak_dBTP': float(final['input_tp']),
+    'true_peak_linear': round(10 ** (float(final['input_tp']) / 20), 6),
+    'sample_peak_linear': round(peak, 8),
+    'peak_limit_linear': 0.89,
+    'limiter_ceiling_linear': 0.88,
+    'boundary_first_sample_abs_max': float(np.max(np.abs(samples[0]))),
+    'boundary_last_sample_abs_max': float(np.max(np.abs(samples[-1]))),
+    'music_source': str(MUSIC),
+    'music_source_range_seconds': [12.0, 18.5],
+    'sweep_source': str(SWEEP),
+    'sweep_count': 1,
+    'sweep_cue_seconds': [1.30, 1.75],
+    'sweep_cue_frames_at_30fps': [39, 52.5],
+    'sweep_gain_before_master_dB': round(20 * math.log10(0.30), 3),
+    'fade_in_seconds': [0.0, 0.15],
+    'fade_out_seconds': [6.30, 6.50],
+    'visual_reference': {
+        'fps': 30,
+        'outgoing_hold_end_seconds': 1.30,
+        'dark_page_entry_seconds': [1.30, 2.10],
+        'return_to_cream_seconds': [3.45, 4.30],
+        'example_hold_end_seconds': 6.50,
+        'return_sweep': False
+    },
+    'generation': 'None. Existing library music and one existing soft whoosh only; no narration.',
+    'verification': 'PASS: exact duration, stereo 48 kHz PCM, loudness within 0.4 LU of -16, and sample/true peaks below 0.89.',
+    'audition_status': 'Not auditioned; timing, encoding, endpoints, loudness and peaks verified numerically.'
+}
+(OUT / 'verification.json').write_text(json.dumps(record, indent=2) + '\n')
+rough.unlink()
+print(json.dumps(record, indent=2))

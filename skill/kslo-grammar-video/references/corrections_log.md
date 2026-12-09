@@ -128,3 +128,13 @@ This is the chronological failsafe record. Apply the prevention rule to future t
 - **Introduction:** At 0:28 the reference video displays two Snow White passages, but Kayla samples verbs rather than taking students through the text. The earlier template treated a source puzzle as the default; context labels alone did not reduce the reading burden. After the reusable welcome, write a concise introduction whose visible example Kayla explains. Keep the grammar faithful to the teacher's pages; original wording is welcome. A puzzle and callback are optional.
 - **Recap:** Near 5:01 the reference video puts four tense boxes and two further rules on one screen; the spoken lines simply introduce the cheat sheet and invite a screenshot. The template budgeted a single static sheet, not a spoken summary. Split crowded material into sequential sheets, give each a brief spoken takeaway and its own stable reading/screenshot hold. Use one sheet only when genuinely readable.
 - **Scope:** These are production and review defaults for future topics. The reference video is not revised. Further motion treatments are proposals, not a replacement for the approved Neon Stream direction; prototype and obtain teacher approval before adopting a substantial redesign.
+
+## The present and the past — 9 December 2026, 17:18 HKT
+
+The 8 December note above described proposals at that time. The [December handover](present_and_past_rebuild_2026-12.md) records which prototypes Ken subsequently accepted and which he discarded. These decisions apply to the rebuild, not retrospectively to the October release.
+
+| Observed defect or risk | Fix and check |
+|---|---|
+| The agreement note appeared under ‘I play.’; moving it right still left it too close to ‘She plays.’ | B v3: place the note beneath the right-hand sentence; measure the visible ink-to-divider gap in an encoded frame (45 → 101 px). Keep the full sentence intact on entry. Verified and accepted for the prototype. |
+| ‘Change this effect’ was attached to 5.31 s of the numbered reel. A global colour change would alter four already-liked styles. | Map the frame to the correct chapter (#8), recolour keyed foreground classes only and preserve the double aperture. Verify the other 480 decoded frames and the AAC are unchanged. Ken accepted v2 at 17:18. |
+| The older build contains a past-tense error example and silent quiz leads that were permissible under its then-current brief. | Keep the old build as evidence. For the next script: positive models only, five questions read aloud and a complete runtime ≤5:00. Inspect every scene and both subtitle tracks rather than patching just the annotated scenes. **Pending for the full lesson.** |

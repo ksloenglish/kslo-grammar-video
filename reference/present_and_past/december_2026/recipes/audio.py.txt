@@ -1,0 +1,9 @@
+from pathlib import Path
+import json,hashlib,subprocess
+import numpy as np,soundfile as sf,pyloudnorm as pyln
+from scipy.signal import resample_poly
+P=Path(__file__).resolve().parent; V=P.parent/'fullrender_01/active'; S=48000;D=11; M=pyln.Meter(S); voice=np.zeros(S*D);records=[]
+# Quiet-boundary 10 ms crossfades; no pitch, speed or voice replacement.
+for sid,a,b,at in [('R1',1.64,3.09,.48),('04',0,2.10,2.07),('04',7.67,12.10,4.52)]:
+ p=V/f'voice/prepared/{sid}.wav';x,s=sf.read(p);assert s==S;y=x[round(a*S):round(b*S)].copy();fade=np.linspace(0,1,480);y[:480]*=fade;y[-480:]*=fade[::-1];idx=round(at*S);voice[idx:idx+len(y)]=y;records.append([sid,a,b,at]);
+voice=np.column_stack([voice,voice]);music,s=sf.read(V/'source/baseline_audio/music/study_bed.wav',always_2d=True);music=resample_poly(music[round(14*s):round(25*s)],160,147,axis=0);music=music[:S*D];music=pyln.normalize.loudness(music,M.integrated_loudness(music),-33);music[:12000]*=np.linspace(0.06,1,12000)[:,None];music[-19000:]*=np.linspace(1,.02,19000)[:,None];voice=pyln.normalize.loudness(voice,M.integrated_loudness(voice),-16.3);mix=voice+music;peak=np.max(abs(mix)); mix*=min(1,.85/peak);sf.write(P/'internal/sound.wav',mix,S,subtype='PCM_24');subprocess.run(['ffmpeg','-v','error','-y','-i',str(P/'internal/sound.wav'),'-c:a','aac','-b:a','192k',str(P/'internal/sound.m4a')],check=True);print('LUFS',M.integrated_loudness(mix),'peak',np.max(abs(mix)));(P/'internal/audio-record.json').write_text(json.dumps({'speech':'Check the subject first. I play. She plays. With he, she or it, most verbs take -s or -es.','source_cuts':records,'lufs':M.integrated_loudness(mix),'peak':np.max(abs(mix))},indent=2))

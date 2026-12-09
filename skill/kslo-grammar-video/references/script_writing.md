@@ -8,7 +8,7 @@
 4. Turn lists into a memorable visual system. In the reference unit, the 2×2 Tense Map turned four lists into PRESENT/PAST × SIMPLE/CONTINUOUS, with yellow dots for whole/fact/finished actions and pink bars for actions in progress.
 5. Mark every approved deviation from the book (shortening, a safer/localised example, a needed gloss, or an added quiz) for teacher approval. Do not hide a rewrite in layout work.
 
-**Timing estimate:** start with the measured reference delivery rate of **2.4 words per second**, then add animation/read/quiz holds. This is an estimate only: final duration comes from chosen voice takes and required reading time. The older 2.6 wps estimate and a strict under-five-minute target are superseded.
+**Timing estimate:** start with the measured reference delivery rate of **2.4 words per second**, then add animation/read/quiz holds. This is an estimate only: final duration comes from chosen voice takes and required reading time. The older 2.6 wps estimate and a strict under-five-minute target are superseded. This is the series default. For the 9 December rebuild of *The present and the past*, budget at most 5:00 end to end; reduce the number of examples rather than the reading holds.
 
 ## Recommended running-order template
 
@@ -50,10 +50,12 @@ Viewers have not read the page. Add a short label above source bubbles ('Someone
 
 - Group state/non-action verbs by meaning: feelings, thinking, senses, owning.
 - Pair each category with a single meaningful icon and a small chip row.
-- Use a mnemonic such as **'Give me five!'** only inside the lesson. It can make five uses memorable, but it is not a grammar point and must never appear as a recap/outro/YouTube chapter subject.
-- Use a 'No -ing Zone' sign to frame an exception, then give right/wrong sentence pairs and a 'Plot twist' that explains when meaning changes.
+- Teach each use by its meaning and show the grammatical form. Do not reuse the October 'Give me five' hand, slogan or finger-count in new work.
+- Show how meaning changes with a pair of correct examples. The October 'No -ing Zone' and right/wrong devices are historical examples, not a default; never show rejected auxiliary + bare-verb forms in the December rebuild, even during a reveal.
 
 ### Write fair quizzes
+
+For the December rebuild use the [dated brief](present_and_past_rebuild_2026-12.md): exactly five, in teaching order. Script Kayla reading each prompt; do not inherit the old ten-question template or silent leads.
 
 - Give enough wording/context for only one answer. The reference added 'Right now' so *want* rather than *wanted* was required, and 'and saves the planet' so a synopsis needed *flies*.
 - Display `___` in planning, but render **one solid blank line** in the final scene. Make answers large and state the reason, not merely the word.

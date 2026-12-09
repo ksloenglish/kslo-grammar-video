@@ -1,6 +1,6 @@
 ---
 name: kslo-grammar-video
-description: Produce, revise and share "Kayla's Grammar Lab" grammar explainer videos for HKMA K S Lo College ("K S Lo students") from teacher-supplied grammar-book pages. One 16:9 video per unit title (never unit numbers), presented by VTuber study buddy Kayla (design A 'Neon Pop', Laomedeia voice), with reusable Seedance intro/transition/outro clips, design-led HTML/Chromium motion graphics, K S Lo English logo at start, body and end, English + written Chinese captions and YouTube text. Assets, engine and every past production record live in the PUBLIC repo ksloenglish/kslo-grammar-video. Use to make a new grammar topic, fix script/voice/pronunciation/layout/timing in an existing one, rebuild, cut production cost, publish assets or set up colleagues. Not for vocabulary videos (use kslo-vocab-video).
+description: Produce, revise and share "Kayla's Grammar Lab" grammar explainer videos for HKMA K S Lo College ("K S Lo students") from teacher-supplied grammar-book pages. One 16:9 video per unit title (never unit numbers), presented by VTuber study buddy Kayla (design A 'Neon Pop', Laomedeia voice), with reusable Seedance intro/transition/outro clips, design-led HTML/Chromium motion graphics, K S Lo English logo at start, body and end, English + written Chinese captions and YouTube text. Public assets, engine and topic records live in ksloenglish/kslo-grammar-video. Private review media are indexed, not released. Use to make a new grammar topic, fix script/voice/pronunciation/layout/timing in an existing one, rebuild, cut production cost, publish assets or set up colleagues. Not for vocabulary videos (use kslo-vocab-video).
 ---
 
 # Kayla's Grammar Lab (grammar video series)
@@ -10,7 +10,8 @@ from the repo. Only the body script, the body voice lines and the scene scripts 
 
 | Read | When |
 |---|---|
-| `references/requirements.md` | ALWAYS first. Every approved rule is an acceptance criterion |
+| `references/requirements.md` | Start here for standing rules; a dated, teacher-approved topic exception takes precedence within its scope. |
+| [December rebuild handover](references/present_and_past_rebuild_2026-12.md) | Read before any work on *The present and the past*: accepted Editorial Type B v3, section transitions, rejected studies, protected versions and the outstanding five-minute script. |
 | `references/cost_saving.md` | ALWAYS before planning. Money-saving rules and the quality gates they must keep |
 | `references/script_writing.md` | turning grammar pages into the body script; tables/vocab strategies; timing; approval documents |
 | `references/engine_and_design.md` | building scenes, timeline, holds, templates, build commands, project file map |
@@ -31,7 +32,7 @@ P=/home/ubuntu/kslo_grammar_<topic>        # ONE folder per video
 bash $S/init_project.sh $P                  # engine + assets + reference topic; old absolute paths rewritten
 cd $P/render && python3 build.py timeline   # smoke test: reference topic = 319.60 s
 ```
-`init_project.sh` copies the reference topic (`present_and_past`) so the project builds at once. Replace its topic
+`init_project.sh` copies the historical October reference topic (`present_and_past`), not the December review video or its chosen editorial treatment. Replace its topic
 content as described below and keep `$P/reference/` for consulting. Never edit the asset-repo copy directly.
 
 ## Inputs: ask first (blocking)
@@ -40,7 +41,7 @@ content as described below and keep `$P/reference/` for consulting. Never edit t
 2. The exact **unit title** (e.g. "The present and the past"). On-screen title = "Kayla's Grammar Lab" + unit title.
    **Never show unit numbers.**
 3. Anything unclear: target form level, preferred terms, length limits. Default length is about 4-5 min. Going longer
-   is acceptable when nothing would otherwise be rushed.
+   is acceptable without a teacher-set limit. For the December rebuild of *The present and the past*, the whole programme must fit within 5:00; trim scope, not reading time.
 
 ## Workflow and approval gates
 
@@ -73,7 +74,7 @@ content as described below and keep `$P/reference/` for consulting. Never edit t
 8. **Deliver** the MP4, both SRTs and `output/YouTube_text.md` as file links. Keep `NOTES.md` current throughout:
    decisions, chosen takes, defects/fixes, metrics, versions. It is the failsafe when context is compacted.
 9. **Record and publish** after acceptance. Add this production's defects and fixes to
-   `references/corrections_log.md`. Run `scripts/publish_assets.sh`, push, create the release and sync the skill
+   `references/corrections_log.md`. Keep in-progress records separate from media releases. Publish only with acceptance and publishing authority; then run `scripts/publish_assets.sh`, push, create the release and sync the skill
    copy in the repo (`sharing_and_access.md`).
 10. **After any skill edit**, local changes are overwritten by the account's stored copy at the next message. Validate,
     sync `skill/kslo-grammar-video/` in the public repo and the private vault (`kslo-skills-vault`), then deliver

@@ -1,5 +1,7 @@
 # Kayla's Grammar Lab — design-led motion system (read fully before building a scene)
 
+**Scope — 9 December 2026:** This is the October Neon Stream reference implementation. Its content, reveal and timing examples reproduce that production; they do not override a later topic brief. For the December rebuild of *The present and the past*, follow the [Editorial Type B handover](https://github.com/ksloenglish/kslo-grammar-video/blob/main/skill/kslo-grammar-video/references/present_and_past_rebuild_2026-12.md): complete correct phrases on entry, no finger-count hand or slogan, and a 5:00 programme limit. Keep this engine and the October media intact.
+
 Video: "Kayla's Grammar Lab — The present and the past", 1920x1080, 30 fps, for Hong Kong secondary students
 (K S Lo English). Kayla is a VTuber-style study buddy drawn by the engine (NOT by you). Teacher: British English,
 British spelling, British single quotes (‘ ’). The teacher APPROVED two design-led scenes and asked for ALL other

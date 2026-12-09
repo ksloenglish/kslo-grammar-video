@@ -1,0 +1,13 @@
+# Recovery kit verification
+
+The delivered kit contains **17 text files**: twelve exact authored source snapshots, README, manifest, read-only verifier, this report and SHA256SUMS. The shared B body is stored once and mapped to both original body paths.
+
+The verification command is `PYTHONDONTWRITEBYTECODE=1 python3 verify_kit.py --originals`, run from this recipes directory. It checks every snapshot against its original SHA-256, byte count and current original bytes. It also checks the duplicate-B alias, local README links, manifest IDs and restoration records, Python AST syntax and JavaScript syntax through `node --check` on stdin. SHA256SUMS covers all sixteen other files.
+
+The numerical tests isolate only the original pure lookup and recolour function definitions. No production module is imported or run. They check the 64³ lookup table for all five styles, full alpha preservation and the three exact style-8 colour-class mappings. Static checks retain the original zero-based constants, source/output frame mapping, style-8 centre/corner hand-off, annotation frame 159 and style-4 final fade. The tests do not generate images or frames.
+
+The original local dependency fingerprints are checked read-only, including the five third-party source MP4s, private original plates/segments/mixes, four original preview MP4s, system serif fonts, the attachment used by the historical palette verifier, and the common public font/logo candidate copies. Inspection of the source MP4s used `ffprobe` metadata only. The five creator IDs were cross-checked against the authored IDs file and storyboard; remote creator/download URLs were not network-retested. The README and manifest state exact required restoration locations rather than implying bundled or licensed assets.
+
+The file allowlist, UTF-8 decoding, absence of NUL bytes and symlinks, embedded-media scan and high-signal credential scan pass. No media, third-party source material, credentials, cache, private transcript or generated reel is delivered. All recovery artifacts are confined to this recipes folder. No lesson/reel render, browser launch, commit, push or skill edit occurred.
+
+Historical encoded-frame, AAC-identity, audio loudness and visual-layout QA are documented as historical facts, not rerun results. Visual reconstruction still needs matching assets/runtime; byte-identical MP4 recovery requires the original archived MP4. The original Editorial sound recipe requires `pyloudnorm`, which is missing from the inspected environment. The original numbered bed construction source is absent, so its exact private mix must be restored from the owner's archive.

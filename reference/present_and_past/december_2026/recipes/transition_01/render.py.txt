@@ -1,0 +1,29 @@
+from pathlib import Path
+from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+from functools import partial
+from concurrent.futures import ThreadPoolExecutor
+import threading,sys,subprocess,time,json,base64
+from playwright.sync_api import sync_playwright
+P=Path(__file__).resolve().parent; M=P/'internal';O=P/'output';fps=30; N=195
+class Quiet(SimpleHTTPRequestHandler):
+ def log_message(self,*args):pass
+server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(P)));threading.Thread(target=server.serve_forever,daemon=True).start()
+def run(s,mode):
+ with sync_playwright() as pw:
+  br=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage','--font-render-hinting=none','--hide-scrollbars','--force-color-profile=srgb']);p=br.new_page(viewport={'width':1920,'height':1080},device_scale_factor=1);errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.goto(f'http://127.0.0.1:{server.server_port}/stage.html?s={s}',wait_until='load');p.wait_for_function('typeof document.querySelector("iframe").contentWindow.draw==="function"');p.evaluate('async()=>{await document.fonts.ready;await document.querySelector("iframe").contentDocument.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));await seek(10);await document.querySelector("iframe").contentDocument.fonts.ready;}'); cd=p.context.new_cdp_session(p)
+  async_st='async t=>{await seek(t);void document.querySelector("iframe").contentDocument.body.offsetWidth;}'; 
+  if mode=='proof':
+   for t in [0.8,1.7,2.6,3.8,4.8,6.15]:
+    p.evaluate(async_st,t);p.screenshot(path=str(M/f'{s}_{t:.2f}.jpg'),type='jpeg',quality=91)
+   tx=p.frames[1].locator('body').inner_text();(M/f'{s}_text.txt').write_text(tx); print(s,repr(tx[:300]),flush=True)
+  else:
+   cmd=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','pipe:0','-an','-vf','scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p','-c:v','libx264','-crf','17','-preset','veryfast','-threads','2','-g','60','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-video_track_timescale','90000',str(M/f'{s}_vid.mp4')]; proc=subprocess.Popen(cmd,stdin=subprocess.PIPE); 
+   for i in range(N):
+    p.evaluate(async_st,i/fps);data=cd.send('Page.captureScreenshot',{'format':'jpeg','quality':95,'fromSurface':True,'captureBeyondViewport':False,'optimizeForSpeed':True});proc.stdin.write(base64.b64decode(data['data']));
+    if i and i%100==0: print(s,i,'frames',flush=True)
+   proc.stdin.close();assert proc.wait()==0; print('Done',s,flush=True)
+  br.close();assert not errs,errs
+if __name__=='__main__':
+ mode=sys.argv[1]; styles=sys.argv[2:] or list('ABC');
+ with ThreadPoolExecutor(max_workers=3) as pool:list(pool.map(lambda s:run(s,mode),styles))
+ server.shutdown()

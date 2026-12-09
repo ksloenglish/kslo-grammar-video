@@ -1,0 +1,880 @@
+{
+  "format_version": 1,
+  "scope": "Text-only authored recovery recipes. No execution, media, redistribution grant or complete media archive.",
+  "source_root": "/home/ubuntu/kslo_grammar/style_choices_20261209",
+  "snapshot_count": 12,
+  "snapshots": [
+    {
+      "file": "editorial_v3/B.html.txt",
+      "original_relative_path": "editorial_v3/B.html",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/editorial_v3/B.html",
+      "bytes": 8473,
+      "sha256": "fc884838f2adb1df6d10e26502d9626fa2a8454c9aa473dac7ecf1dea22a62fe",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "editorial_v3/stage.html.txt",
+      "original_relative_path": "editorial_v3/stage.html",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/editorial_v3/stage.html",
+      "bytes": 1536,
+      "sha256": "77193f7a220db0fb8db97b8ec7717a646ddfd1cf5475e4e2aec25f4ea7e279ae",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "editorial_v3/render.py.txt",
+      "original_relative_path": "editorial_v3/render.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/editorial_v3/render.py",
+      "bytes": 2870,
+      "sha256": "73fab508c77fa92965162ef0a7185299305f80e12f6fe6770cb854729ef9fb93",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "transition_01/stage.html.txt",
+      "original_relative_path": "transition_01/stage.html",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/stage.html",
+      "bytes": 4087,
+      "sha256": "c4ddc6fa30f5c3bd8bb51fdec4e3b77f76774c499bbddc6e74ac839182ae0ac3",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "transition_01/render.py.txt",
+      "original_relative_path": "transition_01/render.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/render.py",
+      "bytes": 2873,
+      "sha256": "a16543edee804f4ac22cb24f0034a9b2c7fcf45c2d29dbc9e6a5156549dec714",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "transition_01/audio/build_mix.py.txt",
+      "original_relative_path": "transition_01/audio/build_mix.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/audio/build_mix.py",
+      "bytes": 4239,
+      "sha256": "d0be543aa1a2606e7fb977a8d1f72322c195c5ed71933fcb4a8397904f6f5e4a",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "audio.py.txt",
+      "original_relative_path": "audio.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/audio.py",
+      "bytes": 1678,
+      "sha256": "8d83a4e7539c6f61727b88ad6d5ecd79a9a601f5661657acaf97d7ae1dbd0214",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "numbered_WCcL67LS88Q/stage.html.txt",
+      "original_relative_path": "numbered_WCcL67LS88Q/stage.html",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/stage.html",
+      "bytes": 2523,
+      "sha256": "a85bb7ba7a60224f7461d3bf107978acf6abf0206e8e3b20f2f49da1647c1e2b",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "numbered_WCcL67LS88Q/build.py.txt",
+      "original_relative_path": "numbered_WCcL67LS88Q/build.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/build.py",
+      "bytes": 4295,
+      "sha256": "1dac6ab9b37ec66a257002c293e7c1d697cfa4e82fb4cbecdd551dc890bf81e4",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "numbered_WCcL67LS88Q/finish.py.txt",
+      "original_relative_path": "numbered_WCcL67LS88Q/finish.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/finish.py",
+      "bytes": 3390,
+      "sha256": "932ae2ea76e0e19350ab5478036ff68c12bfe4885fd27efdb0e1b904cc6b069a",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "numbered_WCcL67LS88Q/palette_v2/recolour.py.txt",
+      "original_relative_path": "numbered_WCcL67LS88Q/palette_v2/recolour.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/palette_v2/recolour.py",
+      "bytes": 1241,
+      "sha256": "46e9f1259371e47cf56e59110a31605ea7aba44b84653e452b49cafbf43a8b66",
+      "byte_identical_snapshot": true
+    },
+    {
+      "file": "numbered_WCcL67LS88Q/palette_v2/verify.py.txt",
+      "original_relative_path": "numbered_WCcL67LS88Q/palette_v2/verify.py",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/palette_v2/verify.py",
+      "bytes": 2368,
+      "sha256": "f689272543dacd3d02c85378952e4058222ea72768b0596517344f39b38fc4e6",
+      "byte_identical_snapshot": true
+    }
+  ],
+  "restore_aliases": [
+    {
+      "snapshot": "editorial_v3/B.html.txt",
+      "additional_restore_relative_path": "transition_01/B.html",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/B.html",
+      "bytes": 8473,
+      "sha256": "fc884838f2adb1df6d10e26502d9626fa2a8454c9aa473dac7ecf1dea22a62fe",
+      "reason": "Original B bodies are byte-identical; one snapshot retained."
+    }
+  ],
+  "numbered_provenance": {
+    "creator": "Spidy Intro",
+    "youtube_id": "WCcL67LS88Q",
+    "youtube_url": "https://www.youtube.com/watch?v=WCcL67LS88Q",
+    "template_page_url": "https://spidyintro.blogspot.com/2021/07/top-10-smooth-transitions-effects-green.html",
+    "sources": [
+      "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/source/ids.json",
+      "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/storyboard.md"
+    ],
+    "styles": [
+      {
+        "style": 9,
+        "order_index": 0,
+        "name": "Corner sweep",
+        "creator_file_id": "1zrHa2GVFvHyQY50ENWWMvZYEWQJULM57",
+        "creator_view_url": "https://drive.google.com/file/d/1zrHa2GVFvHyQY50ENWWMvZYEWQJULM57/view",
+        "remote_url_status": "Provenance ID transcribed from authored files; no current download or permission guarantee.",
+        "local_overlay_asset_id": "third-party-style-9",
+        "source_peak_frame_zero_based": 25,
+        "last_source_frame_inclusive_zero_based": 54,
+        "proof_source_frames_zero_based": [
+          5,
+          15,
+          25,
+          34
+        ],
+        "proof_local_output_frames_zero_based": [
+          10,
+          23,
+          33,
+          43,
+          52,
+          95
+        ],
+        "background_switch": "B when t>=25",
+        "creator_filename_note": null
+      },
+      {
+        "style": 8,
+        "order_index": 1,
+        "name": "Diamond rings",
+        "creator_file_id": "1zqzjy1y-SW-PJTI1ArUbn3boLI_9DFxL",
+        "creator_view_url": "https://drive.google.com/file/d/1zqzjy1y-SW-PJTI1ArUbn3boLI_9DFxL/view",
+        "remote_url_status": "Provenance ID transcribed from authored files; no current download or permission guarantee.",
+        "local_overlay_asset_id": "third-party-style-8",
+        "source_peak_frame_zero_based": 28,
+        "last_source_frame_inclusive_zero_based": 52,
+        "proof_source_frames_zero_based": [
+          16,
+          21,
+          28,
+          39
+        ],
+        "proof_local_output_frames_zero_based": [
+          10,
+          34,
+          39,
+          46,
+          57,
+          95
+        ],
+        "background_switch": "A for t<28; central rectangle B at t=28; all B for t>28",
+        "creator_filename_note": null
+      },
+      {
+        "style": 6,
+        "order_index": 2,
+        "name": "Rising chevron",
+        "creator_file_id": "1zk7D8wzhscF9yq-QbJjPAR6jiXaU4DtN",
+        "creator_view_url": "https://drive.google.com/file/d/1zk7D8wzhscF9yq-QbJjPAR6jiXaU4DtN/view",
+        "remote_url_status": "Provenance ID transcribed from authored files; no current download or permission guarantee.",
+        "local_overlay_asset_id": "third-party-style-6",
+        "source_peak_frame_zero_based": 14,
+        "last_source_frame_inclusive_zero_based": 33,
+        "proof_source_frames_zero_based": [
+          5,
+          9,
+          13,
+          21
+        ],
+        "proof_local_output_frames_zero_based": [
+          10,
+          23,
+          27,
+          31,
+          39,
+          95
+        ],
+        "background_switch": "B when t>=14",
+        "creator_filename_note": null
+      },
+      {
+        "style": 5,
+        "order_index": 3,
+        "name": "Square grid",
+        "creator_file_id": "1zbXsgRhTIaMqB_4inIO2WshrYtYWNWIZ",
+        "creator_view_url": "https://drive.google.com/file/d/1zbXsgRhTIaMqB_4inIO2WshrYtYWNWIZ/view",
+        "remote_url_status": "Provenance ID transcribed from authored files; no current download or permission guarantee.",
+        "local_overlay_asset_id": "third-party-style-5",
+        "source_peak_frame_zero_based": 17,
+        "last_source_frame_inclusive_zero_based": 40,
+        "proof_source_frames_zero_based": [
+          6,
+          10,
+          17,
+          25
+        ],
+        "proof_local_output_frames_zero_based": [
+          10,
+          24,
+          28,
+          35,
+          43,
+          95
+        ],
+        "background_switch": "B when t>=17",
+        "creator_filename_note": "New Project 5"
+      },
+      {
+        "style": 4,
+        "order_index": 4,
+        "name": "Dot grid",
+        "creator_file_id": "1zS3j1RCFG7_jXogtun_ZAIwhisA9dQmr",
+        "creator_view_url": "https://drive.google.com/file/d/1zS3j1RCFG7_jXogtun_ZAIwhisA9dQmr/view",
+        "remote_url_status": "Provenance ID transcribed from authored files; no current download or permission guarantee.",
+        "local_overlay_asset_id": "third-party-style-4",
+        "source_peak_frame_zero_based": 19,
+        "last_source_frame_inclusive_zero_based": 49,
+        "proof_source_frames_zero_based": [
+          6,
+          11,
+          20,
+          35
+        ],
+        "proof_local_output_frames_zero_based": [
+          10,
+          24,
+          29,
+          38,
+          53,
+          95
+        ],
+        "background_switch": "B when t>=19",
+        "creator_filename_note": null
+      }
+    ]
+  },
+  "excluded_assets": [
+    {
+      "id": "series-Nunito.ttf",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/editorial_v3/assets/Nunito.ttf",
+      "role": "Recoverable public series font/logo candidate; retain existing rights/notices.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 276932,
+      "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+      "restore_to": [
+        "editorial_v3/assets/Nunito.ttf",
+        "transition_01/assets/Nunito.ttf",
+        "numbered_WCcL67LS88Q/assets/Nunito.ttf"
+      ],
+      "public_candidate_url": "https://raw.githubusercontent.com/ksloenglish/kslo-grammar-video/main/fonts/Nunito.ttf",
+      "remote_url_status": "Not network-retested by this task; local candidate verified.",
+      "verified_local_candidate": "/home/ubuntu/kslo_grammar/recovery/skill_sync_dec09/setup_check/anonymous-assets/fonts/Nunito.ttf",
+      "candidate_sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+      "candidate_byte_identical": true,
+      "other_authored_copies": [
+        {
+          "path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/assets/Nunito.ttf",
+          "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+          "byte_identical": true
+        },
+        {
+          "path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/assets/Nunito.ttf",
+          "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "id": "series-Fredoka.ttf",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/editorial_v3/assets/Fredoka.ttf",
+      "role": "Recoverable public series font/logo candidate; retain existing rights/notices.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 159184,
+      "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+      "restore_to": [
+        "editorial_v3/assets/Fredoka.ttf",
+        "transition_01/assets/Fredoka.ttf",
+        "numbered_WCcL67LS88Q/assets/Fredoka.ttf"
+      ],
+      "public_candidate_url": "https://raw.githubusercontent.com/ksloenglish/kslo-grammar-video/main/fonts/Fredoka.ttf",
+      "remote_url_status": "Not network-retested by this task; local candidate verified.",
+      "verified_local_candidate": "/home/ubuntu/kslo_grammar/recovery/skill_sync_dec09/setup_check/anonymous-assets/fonts/Fredoka.ttf",
+      "candidate_sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+      "candidate_byte_identical": true,
+      "other_authored_copies": [
+        {
+          "path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/assets/Fredoka.ttf",
+          "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+          "byte_identical": true
+        },
+        {
+          "path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/assets/Fredoka.ttf",
+          "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "id": "series-logo_white.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/editorial_v3/assets/logo_white.png",
+      "role": "Recoverable public series font/logo candidate; retain existing rights/notices.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 15160,
+      "sha256": "9be92c8c4f2b76cc7db2ce338be855a5e24f1a4c403139ae157e36e018f0a9e7",
+      "restore_to": [
+        "editorial_v3/assets/logo_white.png",
+        "transition_01/assets/logo_white.png",
+        "numbered_WCcL67LS88Q/assets/logo_white.png"
+      ],
+      "public_candidate_url": "https://raw.githubusercontent.com/ksloenglish/kslo-grammar-video/main/brand/logo_white.png",
+      "remote_url_status": "Not network-retested by this task; local candidate verified.",
+      "verified_local_candidate": "/home/ubuntu/kslo_grammar/recovery/skill_sync_dec09/setup_check/anonymous-assets/brand/logo_white.png",
+      "candidate_sha256": "9be92c8c4f2b76cc7db2ce338be855a5e24f1a4c403139ae157e36e018f0a9e7",
+      "candidate_byte_identical": true,
+      "other_authored_copies": [
+        {
+          "path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/assets/logo_white.png",
+          "sha256": "9be92c8c4f2b76cc7db2ce338be855a5e24f1a4c403139ae157e36e018f0a9e7",
+          "byte_identical": true
+        },
+        {
+          "path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/assets/logo_white.png",
+          "sha256": "9be92c8c4f2b76cc7db2ce338be855a5e24f1a4c403139ae157e36e018f0a9e7",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "id": "Liberation Serif",
+      "original_path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+      "role": "Installed system font dependency, not included; no redistribution assertion.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 393692,
+      "sha256": "705903ae1382f0150f115d6f10a30f5b2f3d6ade649c474afe6366c39174fb65",
+      "restore_to": "System font resolver; do not rename or substitute silently."
+    },
+    {
+      "id": "DejaVu Serif",
+      "original_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "role": "Installed system font dependency, not included; no redistribution assertion.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 380660,
+      "sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+      "restore_to": "System font resolver; do not rename or substitute silently."
+    },
+    {
+      "id": "voice-R1",
+      "original_path": "/home/ubuntu/kslo_grammar/fullrender_01/active/voice/prepared/R1.wav",
+      "role": "Private prepared Kayla narration; original Editorial sound recipe.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 1866342,
+      "sha256": "88bf92863fd15123818ec6d23883df38084b953e2eaa8cd07c09a7474f1c3a88",
+      "restore_to": "/home/ubuntu/kslo_grammar/fullrender_01/active/voice/prepared/R1.wav"
+    },
+    {
+      "id": "voice-04",
+      "original_path": "/home/ubuntu/kslo_grammar/fullrender_01/active/voice/prepared/04.wav",
+      "role": "Private prepared Kayla narration; original Editorial sound recipe.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 3064422,
+      "sha256": "07cc6531676a8e550977b608e55a2a06298583cb5ecf3f4c864cab7f1cd57985",
+      "restore_to": "/home/ubuntu/kslo_grammar/fullrender_01/active/voice/prepared/04.wav"
+    },
+    {
+      "id": "baseline-study-bed",
+      "original_path": "/home/ubuntu/kslo_grammar/fullrender_01/active/source/baseline_audio/music/study_bed.wav",
+      "role": "Original library dependency through private production path; not bundled or licensed by this kit.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 3540803,
+      "sha256": "605ad5832e87a956b5baaa3b9e9822cd0d45ea55ac59a5eebd8ab84005100e7e",
+      "restore_to": "/home/ubuntu/kslo_grammar/fullrender_01/active/source/baseline_audio/music/study_bed.wav"
+    },
+    {
+      "id": "baseline-whoosh",
+      "original_path": "/home/ubuntu/kslo_grammar/fullrender_01/active/source/baseline_audio/sfx/whoosh.wav",
+      "role": "Original library dependency through private production path; not bundled or licensed by this kit.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 43244,
+      "sha256": "a854b10760f8023167b55c52c02559df0b8ce8dbd404eb2dc26753d125811e3f",
+      "restore_to": "/home/ubuntu/kslo_grammar/fullrender_01/active/source/baseline_audio/sfx/whoosh.wav"
+    },
+    {
+      "id": "internal/sound.wav",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/internal/sound.wav",
+      "role": "Private prepared audio dependency; not included.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 3168044,
+      "sha256": "003c354e275224d614cff366e1292b4b25b55f73bdd4add40bb0a2c51afe8a92",
+      "restore_to": "internal/sound.wav",
+      "construction_source_in_kit": true
+    },
+    {
+      "id": "internal/sound.m4a",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/internal/sound.m4a",
+      "role": "Private prepared audio dependency; not included.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 272887,
+      "sha256": "be4c3b2d3cbfcb50efea4d42c2bc4db1c8c6793d81f2bc24296410c8ca2382d3",
+      "restore_to": "internal/sound.m4a",
+      "construction_source_in_kit": true
+    },
+    {
+      "id": "transition_01/audio/mix.wav",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/audio/mix.wav",
+      "role": "Private prepared audio dependency; not included.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 1872102,
+      "sha256": "f1cd54a4dff2b214fd9e4963d1a628e1139d7c79e40b37cb896f9f55949f9a12",
+      "restore_to": "transition_01/audio/mix.wav",
+      "construction_source_in_kit": true
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/bed.wav",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/bed.wav",
+      "role": "Private prepared audio dependency; not included.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 5760102,
+      "sha256": "6cdc732ac9485ea767f71bc5080d63c3e2ac67c27736dc952699e85cde41c5ff",
+      "restore_to": "numbered_WCcL67LS88Q/internal/bed.wav",
+      "construction_source_in_kit": false
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/bedbase.wav",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/bedbase.wav",
+      "role": "Private prepared audio dependency; not included.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 5760102,
+      "sha256": "6246ccbe1b12b78abdd40e372c03b24633bc1927294dcc5da5c902ac0964d48a",
+      "restore_to": "numbered_WCcL67LS88Q/internal/bedbase.wav",
+      "construction_source_in_kit": false
+    },
+    {
+      "id": "third-party-style-9",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/source/9.mp4",
+      "role": "Third-party creator-supplied green-screen overlay. Restore only with rights; no approximation supplied.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 572025,
+      "sha256": "454fabdbdd078635a91b09abb91f2c5ce3e28da2ecb864edd2706082c20bde08",
+      "restore_to": "numbered_WCcL67LS88Q/source/9.mp4",
+      "inspection_metadata": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "duration": "5.300000",
+            "nb_frames": "159"
+          }
+        ],
+        "format": {
+          "duration": "5.333333"
+        }
+      }
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p9_0.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p9_0.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 64239,
+      "sha256": "9366ebf0c0af3c50d6758458a642ebdc433377b135d0a1ca8055dcf4e794dbeb",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p9_0.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p9_1.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p9_1.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 69707,
+      "sha256": "fbba44c1d0d9fd732754d5a0df7d40e5b0f901e56dcad8d5d23c71603905b58a",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p9_1.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/s9.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/s9.mp4",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 176033,
+      "sha256": "fff262024d40317698daac550b08c55d3a5fbd52cb38e9ad661cc0dc3118b6be",
+      "restore_to": "numbered_WCcL67LS88Q/internal/s9.mp4"
+    },
+    {
+      "id": "third-party-style-8",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/source/8.mp4",
+      "role": "Third-party creator-supplied green-screen overlay. Restore only with rights; no approximation supplied.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 1624223,
+      "sha256": "ed442fa10add6bb927b5457581e92bee5b8c7b26589a91f789c25cdb292043a7",
+      "restore_to": "numbered_WCcL67LS88Q/source/8.mp4",
+      "inspection_metadata": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "duration": "4.466667",
+            "nb_frames": "134"
+          }
+        ],
+        "format": {
+          "duration": "4.480000"
+        }
+      }
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p8_0.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p8_0.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 64280,
+      "sha256": "d6c0d822394756149b852dc2786b7fcc9035a599e4959e796340484e5a793080",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p8_0.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p8_1.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p8_1.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 69748,
+      "sha256": "260bc2596b7f571594f66bc49de077b8a6dad01dad7799397b0e66448d4d5eec",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p8_1.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/s8.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/s8.mp4",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 315635,
+      "sha256": "f4c87c992ad7327590ae1dde0c9a881720c2b6d662c3e21a6c54138e53f5b841",
+      "restore_to": "numbered_WCcL67LS88Q/internal/s8.mp4"
+    },
+    {
+      "id": "third-party-style-6",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/source/6.mp4",
+      "role": "Third-party creator-supplied green-screen overlay. Restore only with rights; no approximation supplied.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 788321,
+      "sha256": "089e246e2c7871cc73f4562c2a632e70bbd47dbe4c36d65b635b518ec423cdaa",
+      "restore_to": "numbered_WCcL67LS88Q/source/6.mp4",
+      "inspection_metadata": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "duration": "3.200000",
+            "nb_frames": "96"
+          }
+        ],
+        "format": {
+          "duration": "3.242667"
+        }
+      }
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p6_0.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p6_0.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 64280,
+      "sha256": "adfce99d34ef51f06a636a3cb96eb7ed8a2aaedef99300a7bec96a237464ce8a",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p6_0.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p6_1.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p6_1.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 69747,
+      "sha256": "c9ad52ff11f5cafbc6853c49ce553469dfb3dd8cf10d55dd0d589b34056b5e2a",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p6_1.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/s6.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/s6.mp4",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 168265,
+      "sha256": "198b41694c806a7d48d2df0ae5418b379000935b97592b2723a27904c0e7cf5c",
+      "restore_to": "numbered_WCcL67LS88Q/internal/s6.mp4"
+    },
+    {
+      "id": "third-party-style-5",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/source/5.mp4",
+      "role": "Third-party creator-supplied green-screen overlay. Restore only with rights; no approximation supplied.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 951277,
+      "sha256": "29722a8326fdbf8b49a7791a9dedaa200d98ff51496d0cbd89db56659d2bf69e",
+      "restore_to": "numbered_WCcL67LS88Q/source/5.mp4",
+      "inspection_metadata": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "duration": "3.833333",
+            "nb_frames": "115"
+          }
+        ],
+        "format": {
+          "duration": "3.882667"
+        }
+      }
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p5_0.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p5_0.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 64111,
+      "sha256": "e32fee071a538269efd647bfd07a9b40b53fabd22b1813bcde074a65482961ce",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p5_0.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p5_1.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p5_1.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 69555,
+      "sha256": "8f72c6ac3eb10566cb991c7c4abca405b5512f227b6d0a252873d2df90ebb7a4",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p5_1.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/s5.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/s5.mp4",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 320305,
+      "sha256": "87ad6608334cf10761de676434b1f0a0dc2aca42a155e0cd094733ff79bd1705",
+      "restore_to": "numbered_WCcL67LS88Q/internal/s5.mp4"
+    },
+    {
+      "id": "third-party-style-4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/source/4.mp4",
+      "role": "Third-party creator-supplied green-screen overlay. Restore only with rights; no approximation supplied.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 1925978,
+      "sha256": "294f6adc0e2880fbd5e6257314bd7ce4744aa124b5bab860141d94ce1652e521",
+      "restore_to": "numbered_WCcL67LS88Q/source/4.mp4",
+      "inspection_metadata": {
+        "programs": [],
+        "streams": [
+          {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "duration": "2.900000",
+            "nb_frames": "87"
+          }
+        ],
+        "format": {
+          "duration": "2.944000"
+        }
+      }
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p4_0.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p4_0.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 64012,
+      "sha256": "a802faadda624d69e17558cd396648e88e84799f2763a200b557d43b0439346d",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p4_0.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/p4_1.png",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/p4_1.png",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 69463,
+      "sha256": "70f475ed7bb7f6639272347cf64a34514cc4d8a35ca5de47dcab2995eed64d33",
+      "restore_to": "numbered_WCcL67LS88Q/internal/p4_1.png"
+    },
+    {
+      "id": "numbered_WCcL67LS88Q/internal/s4.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/internal/s4.mp4",
+      "role": "Private original plate/segment dependency; archive fingerprint only, no copy.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 541212,
+      "sha256": "e32740f738774493d5c8165022c7542b12aa94d3e2b8423b707412975777c28b",
+      "restore_to": "numbered_WCcL67LS88Q/internal/s4.mp4"
+    },
+    {
+      "id": "archive-editorial_v3/output/Kayla_Editorial_Type_v3.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/editorial_v3/output/Kayla_Editorial_Type_v3.mp4",
+      "role": "Original generated preview: archive fingerprint only, deliberately excluded.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 544909,
+      "sha256": "e5d38ccdcc11975b196d1ce24c05a1e0424bc7c1852e12ed6d67db9f84becc8c",
+      "restore_to": "editorial_v3/output/Kayla_Editorial_Type_v3.mp4"
+    },
+    {
+      "id": "archive-transition_01/output/Editorial_section_transition_v1.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/transition_01/output/Editorial_section_transition_v1.mp4",
+      "role": "Original generated preview: archive fingerprint only, deliberately excluded.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 536303,
+      "sha256": "a322318ff8d82653b46c37308cbe2cdb0b7401f3c1caa3fc977da071a6c38a50",
+      "restore_to": "transition_01/output/Editorial_section_transition_v1.mp4"
+    },
+    {
+      "id": "archive-numbered_WCcL67LS88Q/output/Kayla_numbered_styles_9_8_6_5_4.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/output/Kayla_numbered_styles_9_8_6_5_4.mp4",
+      "role": "Original generated preview: archive fingerprint only, deliberately excluded.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 2031914,
+      "sha256": "6e2710a822f79879e358d93637359c8184f788b0855917e3ef185bee8857ac3f",
+      "restore_to": "numbered_WCcL67LS88Q/output/Kayla_numbered_styles_9_8_6_5_4.mp4"
+    },
+    {
+      "id": "archive-numbered_WCcL67LS88Q/palette_v2/output/Kayla_transitions_v2.mp4",
+      "original_path": "/home/ubuntu/kslo_grammar/style_choices_20261209/numbered_WCcL67LS88Q/palette_v2/output/Kayla_transitions_v2.mp4",
+      "role": "Original generated preview: archive fingerprint only, deliberately excluded.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 1982949,
+      "sha256": "2a33e68be41bc77065c7005fcab90d2265e0125008cc244ce30b33a5a7798fee",
+      "restore_to": "numbered_WCcL67LS88Q/palette_v2/output/Kayla_transitions_v2.mp4"
+    },
+    {
+      "id": "uploaded-v1-reference",
+      "original_path": "/home/ubuntu/upload/Kayla_numbered_styles_9_8_6_5_4.mp4",
+      "role": "Private original attachment used by the preserved palette verifier.",
+      "included": false,
+      "inspected_local_exists": true,
+      "bytes": 2031914,
+      "sha256": "6e2710a822f79879e358d93637359c8184f788b0855917e3ef185bee8857ac3f",
+      "restore_to": "/home/ubuntu/upload/Kayla_numbered_styles_9_8_6_5_4.mp4",
+      "matches_original_v1_sha256": true
+    }
+  ],
+  "approval_record": {
+    "authored_source": "/home/ubuntu/kslo_grammar/style_choices_20261209/NOTES.md",
+    "timezone": "HKT",
+    "date": "2026-12-09",
+    "editorial_v3": "15:20 accepted preview/design only",
+    "horizontal_sweep": "15:32 separately approved sample",
+    "numbered_9_6_5_4": "17:14 accepted",
+    "numbered_8_palette_v2": "17:18 accepted; all five approved",
+    "full_lesson": "Unchanged; no revised script/programme/publication approval implied."
+  },
+  "timing": {
+    "fps": 30,
+    "editorial_frames": 330,
+    "horizontal_frames": 195,
+    "numbered_frames": 600,
+    "numbered_segment_frames": 120,
+    "numbered_lead_frames": 18,
+    "source_frame_formula": "t = f - 18; source frames start at zero",
+    "composite_region": {
+      "x": 112,
+      "y": 96,
+      "width": 1696,
+      "height": 954
+    },
+    "style4_fade": "Only order index i==4; f>=108: rint(image * max(0,1-(f-108)/8)); black from f=116.",
+    "annotation": {
+      "recorded_seconds": 5.306833,
+      "zero_based_global_frame": 159,
+      "style8_local_output_frame": 39,
+      "source_frame": 21
+    }
+  },
+  "palette_v2": {
+    "style": 8,
+    "alpha": "unchanged",
+    "classes": {
+      "18,18,18": [
+        38,
+        37,
+        34
+      ],
+      "204,0,0": [
+        156,
+        46,
+        27
+      ],
+      "253,253,253": [
+        244,
+        239,
+        228
+      ]
+    },
+    "classifier": "original keyed colour and alpha; never card pixels",
+    "unchanged_other_decoded_frames_historical": 480,
+    "unchanged_encoded_audio_historical": true,
+    "historical_qa_not_rerun": true
+  },
+  "inspection_runtime_not_historical_lock": {
+    "chromium": "Chromium 156.0.8078.114 built on Ubuntu 24.04.5 LTS",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+    "packages": {
+      "Pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "playwright": "1.65.3",
+      "av": "19.0.2",
+      "soundfile": "0.14.0",
+      "scipy": "1.18.1",
+      "pyloudnorm": "NOT INSTALLED"
+    },
+    "historical_versions_pinned": false
+  },
+  "limits": [
+    "Media and private materials excluded.",
+    "No browser opened; no frames generated; no source scripts imported/executed; no lesson or reel rendered.",
+    "Remote URLs are provenance/restoration candidates, not current network or licence verification.",
+    "Byte identity applies to snapshots and original-file fingerprints, not regenerated media.",
+    "Original numbered bed construction source absent; restore exact archived mix."
+  ]
+}
