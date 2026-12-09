@@ -318,3 +318,28 @@ findings and status per `qa_checklist.md`. Drafts remain **not recorded and not 
 listener QA, teacher acceptance and publication are separate states. This entry records the reusable requirements
 only. Actual script proposals, production records, recording, render and media/listener QA belong to the project
 owner; none is performed or passed by this skill-only sync.
+
+## Private v12 ongoing-walk slowdown — 10 December 2026
+
+Ken annotated the private v12 preview at **30.515524 s**: the walker slows unnaturally after the bell while the walk
+is still in progress. The supplied source finding identifies explicit post-bell `room*age/(age+room/speed)` travel
+in v12 `past.js`, with pose driven by distance. An ease-out travel tail was used where the action needed to continue;
+distance-driven pose can carry that slowdown into cadence. Record this as reported feedback and source diagnosis,
+not an independent inspection of the attachment or a verified media repair.
+
+For this lesson and comparable future ongoing actions, reject easing out at a mid-action event or to fill narration
+or fit the screen. Plan travel distance, screen scale, marker location and available track/duration together around
+a natural validated gait. Keep consistent natural speed and cadence while preserving the cue, visibility and
+existing clearances. Reserve genuine deceleration for a semantic stop, such as school arrival. Apply V8 and the
+ongoing-action construction and QA rules in `engine_and_design.md` and `qa_checklist.md`.
+
+Require actual encoded 1× playback on both event sides, around the reported time and through the action's end, at
+normal display size and enlarged. Compare equal-window velocity, cadence and planted-foot support as diagnostics;
+they never replace believable-motion review. Record current file/hash, timing mapping, ranges, methods and findings.
+
+This is a targeted skill-policy update only. Preserve v12 and all other media unchanged; leave scene code, public
+topic INDEX/NOTES, project settings and account installation to their authorised owners. Save sync evidence in
+`short13/qa/v13/skill`; validate and re-read the changed skill files, compare local/public/vault packages and remote
+histories before edits, guard divergence, and verify committed copies including anonymous public raw bytes.
+Use the official private vault script without force and report exact public/vault SHAs and the local SKILL.md path.
+Implementation, replacement encoded QA and teacher acceptance remain pending with the media owner.

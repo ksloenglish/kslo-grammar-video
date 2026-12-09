@@ -63,6 +63,8 @@ content as described below and keep `$P/reference/` for consulting. Never edit t
    from DESIGN.md and the reference scenes. Level cards and quiz questions use `_level.js` / `_quiz.js`. Holds go in
    `proto/holds/<SID>.txt` (focus-dimmed review scenes `3.9`; level cards `1.2`). For 5+ new scenes, parallel
    subagent builders may be used with the DESIGN.md brief and strict per-file ownership.
+   Plan ongoing-action travel, scale, marker position and available track/duration together around a natural validated
+   gait before building; use the ongoing-action rule in `engine_and_design.md` and encoded checks in `qa_checklist.md`.
 5. **GATE 2: stills gallery.** Render key moments of EVERY scene (`build.py stills <SID> t ...`). Self-QA them
    (`qa_checklist.md`, incl. `align_audit.py`). Show one batched gallery for teacher review **before the full render**.
    Any new visual direction gets a mockup first.
@@ -150,6 +152,10 @@ frames with the links. Publish an accepted revision as the next release tag; nev
 - Review actual character anatomy and gait: coherent neck/limbs, credible foot contact and knee/pedal cycles. Inspect
   the encoded motion at normal speed and enlarged; pixel movement alone never certifies believable movement
   (`qa_checklist.md`).
+- Keep comparable ongoing actions at consistent natural speed and cadence across a mid-action event. Never ease out
+  after a bell, to fill narration or to fit the screen. Plan geometry and duration together while preserving cue and
+  visibility; reserve genuine deceleration for a semantic stop, such as school arrival (`engine_and_design.md`).
+  Check both event sides, the reported time and the action's end in actual encoded 1× playback, normal-size and enlarged.
 - Use no Unicode symbols missing from the fonts (glyph check). Use British spelling and single quotes.
 - ASR and automated video analysis do not prove pronunciation or layout. Look at full-resolution frames and listen in
   context.

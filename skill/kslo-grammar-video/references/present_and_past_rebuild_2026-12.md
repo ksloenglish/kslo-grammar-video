@@ -128,3 +128,18 @@ Preserve all earlier constraints. Draft replacement wording is **not recorded an
 handles proposals and production records; verify the latest isolated working version from those records instead of
 treating the historical short05 resume recipe as current. This skill-only clarification edits no topic record, scene,
 media or configuration and claims no recording, render, listener QA, programme acceptance or publishing permission.
+
+## Private v12 ongoing-walk feedback — 10 December 2026
+
+Ken reported unnatural slowing after the bell at **30.515524 s** of private v12, during an ongoing walk.
+The supplied source diagnosis identifies explicit post-bell `room*age/(age+room/speed)` travel with distance-driven
+pose in v12 `past.js`. Preserve v12 unchanged. Apply [standing V8](requirements.md#visual-and-motion-system) and the
+[ongoing-action planning rule](engine_and_design.md#ongoing-action-speed-and-travel--10-december-2026) to this lesson
+and comparable future actions. Keep natural speed/cadence through the event; plan geometry and duration together
+rather than easing out to fill narration or fit the screen. Preserve cue and visibility; decelerate only for a
+semantic stop, such as school arrival.
+
+The media owner must review actual replacement encoded 1× playback before and after the bell, around the reported
+time and through the action's end, at normal display size and enlarged. Quantitative velocity/cadence and planted-foot
+support checks supplement playback per `qa_checklist.md`. This documentation-only update changes no scene, media,
+public topic INDEX/NOTES, settings or account installation; replacement QA and acceptance remain pending.

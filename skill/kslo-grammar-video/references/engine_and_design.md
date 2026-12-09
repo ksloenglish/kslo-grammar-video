@@ -274,6 +274,27 @@ states when media QA is performed. Record the file/hash and checked frames. Docu
 complete independently of implementation, encoded QA, teacher acceptance and publication; do not wait for media QA
 or generate, upload or publish media as part of a documentation-only update.
 
+## Ongoing-action speed and travel — 10 December 2026
+
+For a walk or comparable action that remains in progress across an event, keep natural forward speed and cadence
+consistent on both sides. A bell is a mid-action cue, not a reason to brake. Never use ease-out or an asymptotic
+travel tail to fill narration, keep the figure on screen or exhaust the remaining track. Distance-driven poses do
+not make a decelerating path natural: they can slow the gait along with travel. The teacher-reported v12 `past.js`
+post-bell expression `room*age/(age+room/speed)` is a rejected design pattern for this ongoing-action use.
+
+Before building, plan travel distance, screen scale, marker location and available track/duration together around
+a natural validated gait. Record the visible safe track, figure's full pose extents, intended speed and cadence,
+event time/location and remaining action duration. Ensure the whole continuing action fits at that gait, including
+post-event travel and the final visible cycle. Recompose the track, scale and marker placement as a coordinated
+solution rather than slowing an otherwise valid walk. Preserve the approved cue, teaching relationship, character
+visibility, readable type and timeline clearances; obtain approval for changes to signed narration or timing.
+
+Reserve genuine deceleration for an action that semantically stops, such as arriving at school. Plan that stop and
+its foot placement explicitly; do not imply a stop at an unrelated event or narration/scene boundary. Keep forward
+travel, stride/cadence and planted-foot support coherent through the moving phase and any genuine arrival.
+Apply the encoded 1× ongoing-action QA in `qa_checklist.md`; quantitative diagnostics alone never validate the gait.
+This policy update leaves implementation, media review and teacher acceptance with the media owner.
+
 ## Add or change a scene safely
 
 1. Read the approved body script, the old/reference scene and its current cue words. Render the reference with `NO_HTML=all python3 build.py stills <SID> ...` only to identify content/timing that must survive.
