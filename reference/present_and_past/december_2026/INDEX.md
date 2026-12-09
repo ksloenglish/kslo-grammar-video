@@ -73,3 +73,9 @@ Revision 9 limits suffix emphasis to the grammar point directly taught. The plur
 ## 10 December 2026 — first-content spacing, private review 10
 
 Use the 41 clear rows from the dark mast to the first body heading or first contextual capsule in a direct-to-paper layout (1080p). The source of truth is the unchanged v9 ‘Simple past · Finished’ frame at 2.12008 s. In v10 ‘Today · In progress now’ at 9.518316 s and ‘When and while’ match it. The 64 px mast-to-rule family has its own deliberate spacing. Private review: `short10/review/Kayla_timelines_in_motion_v10.mp4` (37.133333 s; SHA-256 `229882584bfe1bf8fff26da3069a3f271c9b8d360cb7eb83f8987dcfee8ec6bd`). Private records: `short10/records/production_index.json`; source recipe `short10/records/revision10/v9_to_v10.patch`. Earlier media preserved; no full programme, media release or acceptance.
+
+## 10 December 2026 — reading time for the finished journey, private review 11
+
+After ‘The trip is over’, the walker stays at the school with ‘Yesterday’, ‘Finished’ and ‘Now’ visible for one additional second. This is specific to the example, not a change to other reading holds. Preview frames 116–145 are the extra second. The next shot begins at frame 146 (4.866667 s). In the full lesson, ‘Walk is regular’ and subsequent cues come one second later. The measured programme is 4:48.833; no full programme was rendered.
+
+Private review: `short11/review/Kayla_timelines_in_motion_v11.mp4` (1,144 frames at 30 fps; SHA-256 `22aa9d1f5d39a21b003d20edcf9f06eabd417e31895deaf0c00955310a8e4763`). Native scene, export, reconstructed voice and both fresh transcripts were checked against v10. The complete local evidence is indexed in `short11/records/production_index.json`; the reproducible timing operation is `short11/tools/finished_reading_hold.py`. Teacher review is pending. No private review media or release captions are published here.
