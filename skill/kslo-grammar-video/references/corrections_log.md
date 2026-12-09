@@ -290,3 +290,31 @@ package in the public skill copy and the private vault through the vault script 
 Leave public production INDEX/NOTES, source, video, historical releases and account settings unchanged. Use no upload
 file tools and install no account skill. Documentation completion does not wait for media QA; this spacing decision
 approves the guide, not the whole private v9 programme, encoded QA or publication.
+
+## Spoken visual-to-grammar teaching link — 10 December 2026, 03:42 HKT
+
+Ken's two annotations on private v11 at **3.759521 s** and **22.147291 s** identify teaching gaps. They are supplied
+feedback, not accepted replacement wording or evidence of recorded drafts. Do not revise delivered v11 in place.
+
+The earlier L5/script-writing guidance relied on contextual labels and 'LONG = past continuous / SHORT = simple past'
+coding. That shorthand left the visible relationship's meaning and grammatical reason for viewers to infer, and
+could imply an inaccurate duration rule. Existing timing and transcript gates did not separately require recorded
+evidence that the final soundtrack actually explained the visual.
+
+After a teaching timeline or similar visual presents a concept, have Kayla state naturally what its visible
+event/relationship means, why the named form fits, and how this applies to the actual example. On a bell/walking
+contrast, name 'bell rang' as a completed event in the simple past and 'was walking' as an action in progress in the
+past continuous; link them at the depicted past moment. Teach meaning/viewpoint, not a universal duration rule or
+`when`/`while` choosing tense. Replace the old shorthand with meaning-based labels.
+
+Plan reveal → spoken explanation → preserved silent reading hold, with the normal bed allowed through the hold.
+Do not substitute longer holds, labels or added text panels for speech. Avoid duplicate wording, decorative-art or
+physical-axis narration and repeated explanations on every recap; keep each required recap takeaway. Preserve all
+existing spacing, suffix-scope, arrowless-interval, source-fidelity, approval, audio and runtime constraints.
+
+Record the script-stage teaching-link audit and exact approval status before recording. Separately listen to the
+actual final encoded audio without looking, then with its picture; log file/hash, time ranges, listener/method,
+findings and status per `qa_checklist.md`. Drafts remain **not recorded and not accepted**; script approval, final
+listener QA, teacher acceptance and publication are separate states. This entry records the reusable requirements
+only. Actual script proposals, production records, recording, render and media/listener QA belong to the project
+owner; none is performed or passed by this skill-only sync.

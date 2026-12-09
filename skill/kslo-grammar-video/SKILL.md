@@ -48,10 +48,13 @@ content as described below and keep `$P/reference/` for consulting. Never edit t
 1. **Plan (no generation).** Draft the running order and the word-for-word body script in
    `scripts/single_script.py` (same data shape as the reference) per `script_writing.md`. Outro-card points = the unit's
    **real grammar points only**. Estimate timing with the measured speaking rate.
+   For each concept-bearing timeline or similar visual, script Kayla's natural spoken link from the visible event/relationship
+   to its meaning, the named grammatical form and the actual example. Plan reveal → explanation → preserved silent reading hold.
    Write a concise topic introduction Kayla can explain in full; the book's opening passage is not a template.
    Script a brief spoken takeaway for each recap sheet. Split a crowded recap into separately held sheets, shown one at a time.
 2. **GATE 1: script approval.** `python3 scripts/build_body_doc.py`. Show the body-script document (lines, timings,
-   on-screen plan) in a blocking ask. Record no voice before approval.
+   on-screen plan), including the spoken teaching-link audit in `script_writing.md`, in a blocking ask.
+   Record the exact script version and approval status; drafts are not approval. Record no voice before approval.
 3. **Voice.** `python3 scripts/tts_lines.py` (TTS respellings for recording only, e.g. `K S Low`, `Ching Yee`; add
    new ones to its `RESPELL` list before take 1) → one `generate_speech` call per line with the recorded Kayla
    settings → `prep_voice.py` → `word_times.py`. Blind-check only risky words
@@ -68,7 +71,8 @@ content as described below and keep `$P/reference/` for consulting. Never edit t
    (about 10-15 min, 6 workers). For revisions, re-render only the changed SIDs (`build.py render <SID> ...`), then
    `audio` + `mux`.
 7. **QA and copy.** Run every gate in `qa_checklist.md`: encoded-frame spot checks, two transcriptions +
-   `verify_transcript.py`, black and silent ending, −16 LUFS. Delete the cached `build/qa/final_audio_fw_words.json` and re-crop
+   `verify_transcript.py`, actual final-audio teaching-link listening with recorded findings, black and silent ending,
+   −16 LUFS. Script/still checks do not pass the final listener gate. Delete the cached `build/qa/final_audio_fw_words.json` and re-crop
    `bye.wav` (L3 t0 + 6.13 s) after **every** render, or the checks run on stale audio. Then `captions.py` (EN + written Chinese zh-HK, same
    timings) and `youtube_text.py` (chapters from the final timeline; never mention AI/Manus).
 8. **Deliver** the MP4, both SRTs and `output/YouTube_text.md` as file links. Keep `NOTES.md` current throughout:
@@ -97,6 +101,11 @@ frames with the links. Publish an accepted revision as the next release tag; nev
 ## Non-negotiables (most-repeated defects)
 
 - Viewers have not read the book. Label every screen so they know what the bubbles, chips and lists are about.
+- After a teaching visual presents a concept, have Kayla say what the depicted event/relationship means and why the
+  named form fits the actual example. On contrasts name both relevant forms: 'bell rang' as a completed event in the
+  simple past; 'was walking' as an action in progress in the past continuous. Labels, LONG/SHORT coding and longer holds
+  cannot supply the spoken explanation. Avoid duration/connector shortcuts, duplicate wording, decorative-art or physical-axis
+  narration and extra text panels; retain required recap takeaways and silent reading holds (`script_writing.md`).
 - Highlight only the intended words. Align related lines by visible ink edge. Centre text vertically in pills.
   Leave breathing space round icons and labels. Use solid quiz blank lines, never underscores. Kayla and the header
   never cover content.

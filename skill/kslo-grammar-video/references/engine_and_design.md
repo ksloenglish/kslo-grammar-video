@@ -70,6 +70,14 @@ For a voice scene, nominal duration is:
 
 The normal lead is 0.3 s. A file `proto/holds/<SID>.txt` overrides the hold **after the voice**. For a focus-dimmed sequential scene, use `3.9` (review restoration + 2.5 s full-brightness review). For a level card use `1.2`; give other text a deliberately chosen reading hold.
 
+For a concept-bearing timeline or similar explanatory visual, coordinate its reveal with the approved spoken
+meaning → named form → actual example link (`script_writing.md`). Show the relationship before its interpretation,
+keep its supporting example visible during speech, then preserve a separate stable silent reading hold; the bed may
+continue. Added explanation increases the speech budget; it must not consume the hold. Cue from the selected current take,
+not an earlier word map. Use meaning-based labels; no duration/connector shorthand or extra prose panel substitutes
+for Kayla's explanation. Record reveal, explanation and hold intervals and check the current encoded picture/audio
+per `qa_checklist.md`. Keep decorative art and physical-axis description out of narration unless they teach the concept.
+
 Run commands from `$P/render`:
 
 ```bash

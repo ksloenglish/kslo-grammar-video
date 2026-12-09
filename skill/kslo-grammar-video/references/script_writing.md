@@ -23,7 +23,7 @@ Use the sequence below, not every possible scene. Fit it to the actual unit and 
 | Each level card, voice + 1.2 s | Reset attention | LEVEL card with the real grammar point, not a device name |
 | Form scene, 7–12 s | Show construction before use | Token/formula blocks: pronoun + auxiliary + verb ending; regular/irregular pair cards |
 | Uses, 12–35 s | Explain applications | Numbered rows with icon, labelled use, example sentence, time-word chips; focus dimming and review hold for 3+ rows |
-| Diagram/contrast, 8–25 s | Show relation/exception | Timelines, long/short bars, right/wrong pairs, inside/outside story zones, plot-twist comparison |
+| Diagram/contrast, 8–25 s | Explain relation/exception | Meaning-labelled timelines, completed-event/in-progress contrasts, right/wrong pairs, inside/outside story zones; spoken meaning-to-form link and reading hold |
 | T, about 4 s | Refresh attention | Reusable transition between the two broad halves |
 | Quiz, 7–9 s each | Retrieval, not passive viewing | Boss-quiz intro; solid blank; 3–2–1; spoken answer, grammar tag and reason |
 | Narrated recap, time per sheet = speech plus reading hold | Make each main point easy to remember and capture | One readable sheet or several shown in sequence. Give each a grammar heading, minimal cues and Kayla's exact spoken takeaway. Leave a still, full-brightness 'Pause & screenshot!' moment on each. |
@@ -37,7 +37,19 @@ That is a historical running order, not a requirement to reproduce the opening p
 
 ### Make textbook material self-explanatory
 
-Viewers have not read the page. Add a short label above source bubbles ('Someone talks about a favourite story'; 'The same person then sums up what happens in the story'), label chip rows ('Habit words that go with the simple present'), and spell out diagram relationships ('LONG = past continuous', 'SHORT = simple past'). Use a short gloss for a likely unfamiliar word only where it helps the grammar point.
+Viewers have not read the page. Add a short label above source bubbles ('Someone talks about a favourite story'; 'The same person then sums up what happens in the story') and label chip rows ('Habit words that go with the simple present'). Label diagrams by meaning, such as 'completed event' and 'action in progress'. Replace the old 'LONG = past continuous / SHORT = simple past' shorthand. Use a short gloss for a likely unfamiliar word only where it helps the grammar point.
+
+### Speak the link from visual meaning to grammatical form
+
+After a concept-bearing timeline, comparison or similar visual reveals its teaching relationship, write Kayla's natural explanation of what it means and why the named form fits the actual example. Identify the relevant event/action and reference moment, then connect the meaning to the verb phrase students see. Do not leave this reasoning in a label, a colour key or a longer hold.
+
+For a bell/walking contrast, explain that the bell rang as a completed event, so 'rang' is simple past. The walking was in progress at that past moment, so 'was walking' is past continuous. Link the two clauses to the relationship shown. This is a writing pattern, not approved replacement narration for the private v11 review.
+
+Teach meaning and viewpoint rather than duration: a long completed event can use simple past, and a brief action can be presented in progress. `When` and `while` connect clauses; their presence alone does not choose a tense. Explain their role only when relevant to the actual example. Name both grammatical forms when contrasting them.
+
+Keep the explanation concise and conversational. Do not narrate decorative artwork, physical axes or every repeated recap visual. Retain the required spoken takeaway on each recap sheet without duplicating an earlier explanation. Add no panels of prose to compensate for missing speech. If the approved line already makes the link, coordinate it with the reveal instead of saying it twice.
+
+Plan concept reveal → spoken meaning/form/example link while the relevant visual is visible → stable silent reading hold. The sound bed may continue through silence. Budget the explanation and hold separately; never spend the existing hold on added speech. Seek approval for changed wording and any scope cut needed to meet a topic's runtime limit.
 
 ### Present forms and tables as structure, not prose
 
@@ -71,7 +83,7 @@ Do not build the final video before the relevant blocking approvals.
 
 1. **Series proposal / options** — concept distinct from the vocab series, Kayla design/voice options, reusable-clips plan, cost approach and generic library scripts.
 2. **Single-video plan** — title-only naming, intended length, running order, grammar map/levels, selected examples and caption approach.
-3. **Word-for-word body-script table** — for every scene: on-screen content, exactly what Kayla says, Kayla layout/expression, estimated duration, quiz key and a table of changes from the book. Obtain explicit body-script approval before building.
+3. **Word-for-word body-script table** — for every scene: on-screen content, exactly what Kayla says, Kayla layout/expression, estimated duration, quiz key and a table of changes from the book. Audit every concept-bearing visual against its spoken meaning/form/example link and separate hold. Record the script file/hash or version, audited SIDs, any justified non-teaching/repeated-visual exclusions, findings, teacher approval time and status. Keep proposed wording pending until explicitly approved; the private v11 annotations are gap reports, not acceptance. Obtain explicit body-script approval before building or recording.
 4. **Key visual mockups** — title/header, teaching panel, timeline/formula, quiz, cheat sheet, outro/end card. Resolve logo height, avatar safe area, labels, pill centring and blank-line rules here.
 5. **Library clip approval/QA** — record/generate once; verify pronunciation, gestures, neutral endpoints and lip timing before reuse.
 6. **Complete key-stills gallery** — show every scene's entrance/busiest/review state as one batched gallery; get explicit approval before a full final render.
@@ -89,6 +101,8 @@ Use a source of truth such as `scripts/single_script.py` and generate the approv
 | Purpose / source point | Guards against silently changing pedagogy |
 | On-screen text and labels | Lets the teacher approve self-contained wording, highlights and context |
 | Kayla says | Exact spoken text, later used for TTS and captions |
+| Visual meaning → named form → actual example | Makes each teaching relationship explicit in natural speech; names both forms on a contrast |
+| Reveal / explanation / silent hold plan | Keeps the relevant visual visible during its explanation and preserves separate reading time |
 | Kayla layout/expression | Prevents text/avatar collisions and unmotivated reactions |
 | Approximate duration | Exposes a rushed section before build |
 | Colour/highlight intention | Keeps tense/time-word colour semantics consistent |

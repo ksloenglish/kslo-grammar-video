@@ -1,6 +1,6 @@
 # The present and the past: December rebuild handover
 
-Decision cut-off: **9 December 2026, 20:50 Hong Kong Time (GMT+8)**. Read this before resuming this topic. The shortened script passed its first approval gate at 18:08:54; private visual revision 4 was delivered after the 20:16 request and received new spacing/typography feedback at 20:50. Isolated short05 visual revision 5 is **private WIP**, not accepted. Preserve the signed script, delivered v4/v3/v2 and earlier review files. Obtain current visual approval before a full lesson render; acceptance and publication remain separate gates.
+Historical handover through **9 December 2026, 20:50 Hong Kong Time (GMT+8)**; apply the later dated clarifications below before resuming. The shortened script passed its first approval gate at 18:08:54; private visual revision 4 was delivered after the 20:16 request and received new spacing/typography feedback at 20:50. Isolated short05 visual revision 5 was **private WIP**, not accepted. Preserve the signed script, delivered v4/v3/v2 and earlier review files. Obtain current visual approval before a full lesson render; acceptance and publication remain separate gates.
 
 ## Which version can I use?
 
@@ -21,7 +21,7 @@ Decision cut-off: **9 December 2026, 20:50 Hong Kong Time (GMT+8)**. Read this b
 2. Make third-person singular agreement the point students will remember. Compare ‘I play.’ and ‘She plays.’ side by side; explain the extra `-s`, revisit it with a singular noun subject and an uncountable noun (‘Water freezes.’), then recall it in the quiz or recap. Preserve the authorised Kayla subject amendment in private short03; do not restore the older ‘One girl’ wording. Most verbs take `-s` or `-es` with he, she, it or an equivalent subject in the simple present; avoid a blanket rule for every verb. For the annoyance example, use forgetting to bring a textbook rather than borrowing a pen. Refer to `-ed` as an ending, not ‘the letters e and d’.
 3. Teach with correct forms only. The original request for wrong auxiliary + bare-verb examples, and the 8 December exception that removed only the ‘play’ family, are both superseded. Omit **all** such errors everywhere, including distractors, strikes/crosses, narration, on-screen text, animation in-betweens, both subtitle tracks and YouTube copy. A correct finished frame can still have a misleading entrance: introduce the complete phrase atomically; animate emphasis or demonstrate docking in a separate formula. Historical examples of errors belong in a production record, never in the student-facing assets.
 4. Use **exactly five questions**, in the order their points were taught. Write every question out in Kayla’s spoken script. Give enough context for one answer, time for a response, then show the complete correct answer and a brief reason. Make the bracketed base verb legible, rather than a tiny hint. Use the [Simple Present reference](https://youtu.be/nvVdIJ0las0) for its easy-to-follow prompts and meaningful graphics, not footage or an extra visual style.
-5. Introduce each section aloud (‘habits’ versus ‘actions happening now’, for example) before showing its terms. Explain all visible examples, lists, icons and time cues. Avoid inactive, silent teaching screens; let the normal sound bed continue through deliberate reading/screenshot holds. Keep the closing fade fully black and silent. Split dense recap sheets and give each a spoken takeaway; the earlier four-sheet count is not a quota.
+5. Introduce each section aloud (‘habits’ versus ‘actions happening now’, for example) before showing its terms. Explain visible teaching examples, lists, meaningful icons and time relationships, including their grammatical reason; do not narrate decorative art or physical axes. Avoid unexplained teaching screens; let the normal sound bed continue through deliberate silent reading/screenshot holds. Keep the closing fade fully black and silent. Split dense recap sheets and give each a spoken takeaway without duplicating every earlier explanation; the earlier four-sheet count is not a quota.
 
 ## How the approved body should look
 
@@ -113,3 +113,18 @@ capsule-to-example clearance, reasonable lower heading gaps, safe zones and read
 emphasis and the arrowless round-capped action interval rule. This approval sets a spacing guide only; it neither
 accepts private v9 as a whole nor grants a full-render or publishing gate. Skill-only validation and backup do not
 wait for media QA or alter production records, source or media.
+
+## Private v11 teaching gaps — 10 December 2026, 03:42 HKT
+
+Ken's annotations at **3.759521 s** and **22.147291 s** identify missing teaching links, not accepted script edits.
+After each concept-bearing timeline or similar visual, Kayla must naturally explain the visible event/relationship's
+meaning, why the named form fits, and the actual example. For a bell/walking contrast, name 'bell rang' as a completed
+event in the simple past and 'was walking' as an action in progress in the past continuous at that past moment.
+Do not teach tense through duration or the presence of `when`/`while` alone. Use meaning-based labels instead of the
+old LONG/SHORT shorthand, and coordinate reveal, explanation and the preserved separate silent reading hold.
+
+Use the script teaching-link audit and actual final-audio listener gates in `script_writing.md` and `qa_checklist.md`.
+Preserve all earlier constraints. Draft replacement wording is **not recorded and not accepted**. The project owner
+handles proposals and production records; verify the latest isolated working version from those records instead of
+treating the historical short05 resume recipe as current. This skill-only clarification edits no topic record, scene,
+media or configuration and claims no recording, render, listener QA, programme acceptance or publishing permission.

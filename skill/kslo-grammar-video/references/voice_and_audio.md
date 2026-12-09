@@ -19,6 +19,8 @@ The British language setting does **not** prove a British accent. Kayla was sele
 ## Before recording
 
 1. Obtain approval of the final spoken body script. Keep approved display/caption wording separate from TTS-only pronunciation text.
+   Verify the script teaching-link audit (`script_writing.md`) and record the approved file/version and time. Proposed
+   explanations for the private v11 gaps remain unrecorded and unaccepted until explicitly approved.
 2. Run `python3 scripts/tts_lines.py` to create/review `audio/tts_lines.json`. For a new topic, preserve the same `id`, `text`, `approved` and `style` structure.
 3. Apply only the known TTS respellings below **before** the first take. Never let a respelling appear on screen or in captions.
 4. Generate one full line per call. Save each candidate with a clear take suffix in `audio/vo/`; record the selected take in `audio/takes.json`.
@@ -128,3 +130,10 @@ Do not stretch/cut clean audio to make lips fit. The old slow-motion fault came 
 | End | Fade picture and sound together to full black/silence; no theme, tail, SFX or encoder residue may remain in the held black. |
 
 After **any** voice/timing change, re-run word timing, timeline/render/audio/mux, fresh final-audio transcription, captions, transcript verification and final listening. Regenerate captions only from the final audio, never from an earlier cue map.
+
+For each concept-bearing visual, listen to the actual final encoded soundtrack at normal speed without looking,
+then with the picture. Check that Kayla naturally explains the event/relationship, names the relevant form(s) and
+links the reason to the actual example. Verify reveal → explanation → separate silent reading hold, with no lost
+reading time or duplicate wording. Record file/hash, ranges/SIDs, listener identity or method, findings and status
+under the final-audio teaching-link gate in `qa_checklist.md`. ASR/script approval and earlier-take listening do not
+pass this final check; leave it pending when actual listening has not happened.
