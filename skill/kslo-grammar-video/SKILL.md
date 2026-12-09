@@ -125,6 +125,10 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   preceding sentence's last ink/underline to the timeline's highest actual figure/mark without sacrificing lower gaps.
   In paired comparisons, use matching 'Now' case, weight and size on one inset anchor guide; leave an evident horizontal
   gap from earlier time labels. Choose spacing for the composition, not universal coordinates (`engine_and_design.md`).
+- For this lesson and comparable future series timelines, draw the coloured continuous-action interval as an arrowless
+  continuous strip with the same plain round cap at BOTH ends. The separate thin neutral chronological axis may retain
+  its directional arrow, as in Ken's chosen example. Leave grammar-transfer arrows and event markers unchanged; do not
+  apply this convention to every arrow in unrelated videos (`engine_and_design.md`; 9 December 2026, 21:48 HKT).
 - Review actual character anatomy and gait: coherent neck/limbs, credible foot contact and knee/pedal cycles. Inspect
   the encoded motion at normal speed and enlarged; pixel movement alone never certifies believable movement
   (`qa_checklist.md`).

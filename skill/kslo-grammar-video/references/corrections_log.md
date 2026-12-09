@@ -223,3 +223,26 @@ Validate and sync the full package, then deliver the verified source `SKILL.md` 
 Account installation remains the owner's choice. This is a small documentation-only sync: leave historical v6 media
 and state, topic INDEX/NOTES, production code, project settings and prompt/cards unchanged. Generate or publish no media;
 rendering, encoded optical QA and teacher acceptance remain the media owner's separate gates.
+
+## Continuous-action interval convention — 9 December 2026, 21:48 HKT
+
+Ken approved arrowless continuous strips across this lesson's timelines and comparable future series timelines.
+The coloured continuous-action interval must use the same plain round cap at BOTH ends. Remove only its arrowheads;
+neither coloured end may remain pointed, triangular, chevron-shaped or arrow-like. Keep the strip continuous and
+its action-in-progress meaning, timing and semantic colour intact, including reveal states.
+
+The separate thin neutral chronological axis may retain its directional arrow, as in the chosen example.
+Leave grammar-transfer arrows and event markers unchanged. Limit the convention to comparable action-in-progress
+timeline intervals; do not apply it to everything in unrelated videos or amend old accepted media/releases.
+
+Preserve every v7 rule, including the corrected upper mast-to-heading optical gap, and the independent v6 tinted
+contextual-capsule-to-example correction. Retain upper/lower/inter-band/bottom timeline clearances, matched inset
+'Now' anchors, earlier-time separation, nested suffix emphasis, safe zones, readable type and whole-screen aesthetics.
+The active construction rule and media check are in `engine_and_design.md` and `qa_checklist.md`.
+
+This documentation owner updates, validates and syncs only the authorised skill sources and documentation commits.
+Keep the durable revision-8 result at `short08/records/revision8/RULES.md` and deliver the source `SKILL.md` link.
+Do not access attachments, generate/upload/publish media, edit topic INDEX/NOTES or web scene files, alter settings,
+or wait for installation. Reconcile a trailing local snapshot only when its complete package is a verified ancestor
+with no unique edits; stop on divergence. Documentation completion does not await actual media QA. Implementation,
+encoded optical QA, programme acceptance and publication remain separate gates; no media PASS is claimed here.

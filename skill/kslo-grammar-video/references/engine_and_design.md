@@ -215,6 +215,27 @@ evident earlier-time separation, safe zones, readable type and whole-screen aest
 do not steal clearance from another relationship. Keep implementation and encoded optical QA pending until the
 current media owner supplies evidence. A documentation-only update neither renders nor accepts a revision.
 
+## Arrowless continuous-action intervals — 9 December 2026, 21:48 HKT
+
+Apply Ken's approved convention to *The present and the past* and comparable future series timelines that depict
+an action in progress. Draw the coloured continuous-action interval as one continuous, arrowless strip. Use the
+same plain round cap at BOTH ends, with matching shape and radius. Remove arrowheads from the coloured interval;
+do not leave a pointed, triangular, chevron or arrow-like tip at either end. For an SVG stroke, use round line caps
+with no start/end arrow markers on that interval. Keep both rounded ends visible throughout its reveal and hold.
+
+Keep the separate thin neutral chronological axis distinct from the coloured action interval. The chronological
+axis may retain its directional arrow, as in Ken's chosen example. Preserve the existing event markers and any
+grammar-transfer arrows, such as a form-change or word-docking arrow. This is a timeline interval convention,
+not a ban on every arrow or a requirement to change unrelated videos, accepted historical media or old releases.
+
+Retain all v7 optical-gap rules, including breathing room ABOVE the heading, and the independent v6 tinted
+contextual-capsule-to-example correction. Preserve timeline bands, matched inset 'Now' anchors, earlier-time
+separation, semantic colours, readable type and safe zones. Keep the action's approved timing and meaning intact.
+Inspect both coloured endpoints, the neutral axis and event markers in the current encoded entrance/reveal/hold/exit
+states when media QA is performed. Record the file/hash and checked frames. Documentation approval and sync are
+complete independently of implementation, encoded QA, teacher acceptance and publication; do not wait for media QA
+or generate, upload or publish media as part of a documentation-only update.
+
 ## Add or change a scene safely
 
 1. Read the approved body script, the old/reference scene and its current cue words. Render the reference with `NO_HTML=all python3 build.py stills <SID> ...` only to identify content/timing that must survive.
