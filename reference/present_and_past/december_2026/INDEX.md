@@ -113,3 +113,7 @@ The 54.067 s private review is `short16/review/Kayla_timelines_in_motion_v16.mp4
 ## Private v17: the shared continuous form
 
 The past-only written formula was removed. The replacement is spoken while both examples and timelines remain visible: ‘Both use a form of *be* before the *-ing* form.’ The v16 bell animation is unchanged. For private review: `short17/review/Kayla_approved_line_v17.wav` and `short17/review/Kayla_timelines_in_motion_v17.mp4` (54.067 s; SHA-256 `e14bebe68da65d06009826898e4b871d46ec4af3e77216f2e9ce670e4f68b2cb`). See `short17/qa/v17/final_guard_verified/QA.md`. A slight click at about 22.4 s remains for the teacher to judge. No teacher acceptance, new full-length render or media publication.
+
+## Private v18: naming the -ing form
+
+On 10 December 2026 Ken superseded the v17 single-syllable pronunciation. When naming the written ending, Kayla now says the three letter names I–N–G. The verified revision is `short18/review/Kayla_timelines_in_motion_v18.mp4` (SHA-256 `51e7c1169bb85851a20d36c71d9aa38e9b8fa93451a054d3a9e039a90ca73776`). The private recording, matching English and zh-HK captions and QA are indexed in `short18/records/production_index.json`. Private review only; no full-programme render or release.
