@@ -180,3 +180,25 @@ displays unchanged. Preserve signed previous continuities, the v16 baseline and 
 authorises recording this sentence and preparing a private preview; it records no finished-media verification,
 programme acceptance, full-render or publication permission. This documentation-only update changes no production
 INDEX/NOTES, scene source, media, cache, website or account installation.
+
+## Private v17 pronunciation annotation — 10 December 2026, 07:20:28 HKT
+
+Ken annotated **23.696548 s** of private v17 (SHA-256
+`e14bebe68da65d06009826898e4b871d46ec4af3e77216f2e9ce670e4f68b2cb`):
+'In the voiceover, instead of pronouncing -ing as “the ing form”, say it as the i-n-g form. Make this a rule for all our grammar videos.'
+
+Apply the standing suffix-label rule in `voice_and_audio.md`, requirements K4 and the matching QA gates.
+Whenever Kayla explicitly names `-ing`, say three distinct English letter names **I–N–G**
+(/aɪ ɛn dʒiː/), not one-syllable /ɪŋ/. Speak words such as 'walking' normally. Keep canonical `-ing`
+on screen and in both captions. Preserve the approved shared sentence exactly:
+**Both use a form of ‘be’ before the -ing form.** Change pronunciation only; do not extend the rule to `-ed`.
+
+This supersedes the one-syllable suffix treatment documented for private v17; retain that record as history.
+Preserve v17 and earlier media/publications unchanged. The series rule applies to new videos and explicitly
+requested revisions, not retrospective edits to old releases. The reusable generator now uses a bounded
+TTS-only label map, with functional tests for labels, whole words and unchanged approved line data.
+
+The media owner handles the authorised private revision and fresh normal-speed final-mix listening for
+all three letters and a clean join. This skill-only update changes no production INDEX/NOTES, project
+configuration, media or account installation. Text-map validation and sync do not await preview delivery
+or pass media/listener QA, teacher programme acceptance, full-render or publication gates.

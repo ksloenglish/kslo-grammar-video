@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """TTS text for every spoken line (respellings for the recording only; screens and captions use the approved text)."""
-import json, sys
+import json, re, sys
 sys.path.insert(0, "/home/ubuntu/kslo_grammar/scripts")
 import single_script as SS
 
@@ -8,14 +8,20 @@ BASE = "high pitch, bubbly, playful and energetic"          # approved Voice 2 s
 TEACH = BASE + "; clear and unhurried"
 
 RESPELL = [("K S Lo", "K S Low"), ("Tsing Yi", "Ching Yee"), ("in 2013", "in twenty thirteen"),
-           ("in 2008", "in two thousand and eight"), ("plus -ing", "plus ing"), ("with -ing", "with ing"),
-           ("take -ing", "take ing"), ("so no -ing", "so no ing"), ("add -ed", "add ed"),
+           ("in 2008", "in two thousand and eight"), ("add -ed", "add ed"),
            ("Look! Is, read, was,", "Look! Is, red, was,"), ("gives, saves and live:", "gives, saves and liv:"), ("Read and was: finished", "Red and was: finished")]
+
+# Ken's series rule, 10 Dec 2026 07:20:28 HKT: name the standalone -ing
+# label as three English letter names /aɪ ɛn dʒiː/, never /ɪŋ/. Preserve
+# whole words, attached notation (verb-ing), -ed and all approved display text.
+SUFFIX_LABEL_PRONUNCIATION = [(re.compile(r"(?<![\w-])-ing(?![\w-])", re.IGNORECASE), "I, N, G")]
 
 
 def tts(text):
     for a, b in RESPELL:
         text = text.replace(a, b)
+    for label, spoken in SUFFIX_LABEL_PRONUNCIATION:
+        text = label.sub(spoken, text)
     return text
 
 

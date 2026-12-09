@@ -58,7 +58,9 @@ content as described below and keep `$P/reference/` for consulting. Never edit t
 3. **Voice.** `python3 scripts/tts_lines.py` (TTS respellings for recording only, e.g. `K S Low`, `Ching Yee`; add
    new ones to its `RESPELL` list before take 1) → one `generate_speech` call per line with the recorded Kayla
    settings → `prep_voice.py` → `word_times.py`. Blind-check only risky words
-   (`voice_and_audio.md`). Fix a single word by splicing a short re-take. Never re-record the library lines.
+   (`voice_and_audio.md`). Name the standalone `-ing` label as three distinct English letters **I–N–G**
+   (/aɪ ɛn dʒiː/), using the generator's suffix-label map for TTS only; keep whole words and approved text intact.
+   Fix a single word by splicing a short re-take. Never re-record the library lines.
 4. **Scenes.** Edit `render/scenes.py` (scene list, voice ids, layouts, SFX). Write `proto/scenes/<SID>.js` per scene
    from DESIGN.md and the reference scenes. Level cards and quiz questions use `_level.js` / `_quiz.js`. Holds go in
    `proto/holds/<SID>.txt` (focus-dimmed review scenes `3.9`; level cards `1.2`). For 5+ new scenes, parallel
@@ -156,6 +158,11 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   after a bell, to fill narration or to fit the screen. Plan geometry and duration together while preserving cue and
   visibility; reserve genuine deceleration for a semantic stop, such as school arrival (`engine_and_design.md`).
   Check both event sides, the reported time and the action's end in actual encoded 1× playback, normal-size and enlarged.
+- Apply Ken's **10 December 2026, 07:20:28 HKT** pronunciation rule to every new or explicitly revised Kayla grammar
+  video: when naming `-ing`, say **I–N–G** (/aɪ ɛn dʒiː/), never one-syllable /ɪŋ/. Speak actual words such as
+  'walking' normally. Keep canonical `-ing` on screen/in captions and the shared sentence unchanged. Do not extend
+  this to `-ed`, rewrite old records or alter older publications. Listen for all three letters in the final mix;
+  the earlier one-syllable v17 treatment is superseded (`voice_and_audio.md`, `qa_checklist.md`, December handover).
 - Use no Unicode symbols missing from the fonts (glyph check). Use British spelling and single quotes.
 - ASR and automated video analysis do not prove pronunciation or layout. Look at full-resolution frames and listen in
   context.

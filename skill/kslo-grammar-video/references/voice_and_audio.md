@@ -33,7 +33,7 @@ The British language setting does **not** prove a British accent. Kayla was sele
 | Tsing Yi | `Ching Yee`; listen for /tʃɪŋ jiː/ |
 | in 2013 | `in twenty thirteen` |
 | in 2008 | `in two thousand and eight` |
-| plus/with/take/so no `-ing` | `plus ing`, `with ing`, `take ing`, `so no ing` |
+| Standalone `-ing` label, including 'the -ing form' and plus/with/take/so no `-ing` | TTS only: `I, N, G`; say the three English letter names /aɪ ɛn dʒiː/ distinctly. |
 | add `-ed` | `add ed` |
 | past *read* | `red` |
 | *gives, saves and live* | `gives, saves and liv` |
@@ -41,6 +41,27 @@ The British language setting does **not** prove a British accent. Kayla was sele
 | *mum* | Do **not** use `mumm` or `muhm`: add `; British English pronunciation` to the style, then listen. |
 
 Use the approved visible spellings (*Tsing Yi*, *read*, *live*, *mum*, `-ing`, `-ed`) in the script, picture and captions. Treat new risky proper names, homographs, final stops and UK/US-sensitive vowels as candidates for an isolated listening test.
+
+### Naming the -ing label — standing rule, 10 December 2026, 07:20:28 HKT
+
+When Kayla explicitly names the written `-ing` ending or form, pronounce **I–N–G**, three distinct English
+letter names ('eye, en, gee', /aɪ ɛn dʒiː/). Do not say one-syllable /ɪŋ/. Apply this to all new or explicitly
+revised grammar videos. Keep actual words such as 'walking', 'singing' and 'bringing' natural and unchanged.
+Keep canonical `-ing` in the approved script, picture and both caption tracks; this is pronunciation only.
+Do not change the approved shared sentence or extend letter-name reading to `-ed` or other endings.
+
+Use `SUFFIX_LABEL_PRONUNCIATION` in public `engine/scripts/tts_lines.py`: bounded standalone `-ing` →
+`I, N, G` in the TTS `text` only. The previous plus/with/take/so no `-ing` → `ing` fallbacks are removed.
+Do not globally replace `ing` substrings or automatically split attached notation such as `verb-ing`.
+For a legacy project generator, port this narrow map before an authorised new take, preserving other respellings.
+Run `python3 scripts/test_tts_pronunciation.py` in an updated project (or public `engine/scripts/`) to verify
+common labels, untouched whole words, `-ed`, existing respellings and unchanged `approved` line data.
+
+This rule supersedes the one-syllable suffix treatment in private v17 and the old live respelling map.
+Preserve past production records, selected historical takes and older publications; do not back-edit them.
+Listen to the current final encoded mix at normal speed for all three letter names, natural rhythm and a clean join.
+Record file/hash, line/SID, time range, listener/method and findings. ASR or a successful text-map test does not pass
+the listening gate. Documentation-only updates require no recording/render and leave media QA pending.
 
 ## Choose takes by listening, not ASR
 

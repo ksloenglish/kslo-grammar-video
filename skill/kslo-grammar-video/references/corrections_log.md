@@ -343,3 +343,16 @@ topic INDEX/NOTES, project settings and account installation to their authorised
 histories before edits, guard divergence, and verify committed copies including anonymous public raw bytes.
 Use the official private vault script without force and report exact public/vault SHAs and the local SKILL.md path.
 Implementation, replacement encoded QA and teacher acceptance remain pending with the media owner.
+
+## Naming the -ing label — 10 December 2026, 07:20:28 HKT
+
+Ken's private v17 annotation at 23.696548 s supersedes the earlier one-syllable suffix treatment.
+The live plus/with/take/so no `-ing` → `ing` respellings encouraged /ɪŋ/ when naming the label.
+For all new or explicitly revised Kayla grammar videos, use the TTS-only bounded standalone-label map
+`-ing` → `I, N, G`, targeting three distinct English letter names /aɪ ɛn dʒiː/.
+
+Keep whole words natural, canonical `-ing` on screen/in captions and the approved shared sentence unchanged.
+Leave `-ed` teaching, unrelated respellings, historical records and older publications intact.
+Run the reusable generator's `test_tts_pronunciation.py`; then require actual normal-speed final-mix listening
+for all three letters and clean joins. Functional text tests and ASR do not prove pronunciation.
+This documentation/generator update performs no media edits and leaves final listener QA with the media owner.
