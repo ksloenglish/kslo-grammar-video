@@ -158,6 +158,35 @@ the elements setting each bound, timestamps/frame indices and any justified exce
 encoded result at full resolution and final viewing size; a settled frame alone cannot pass this gate. Treat this as
 a reusable production/QA rule. Documentation sync does not certify an implementation or advance teacher approval.
 
+## Polished timeline composition — 9 December 2026, 20:50 HKT
+
+Treat aesthetics as an acceptance criterion. Balance the whole screen, preserve a clear teaching hierarchy and use
+deliberate guides and negative space. A technically non-overlapping layout still fails if it looks crowded or uneven.
+
+Check the **full clear band above** each timeline across its entire occupied horizontal span. Its lower boundary is
+the highest actual visible figure or mark: include the full character pose, action marks, ticks, labels and strokes.
+Its upper boundary is the preceding sentence's lowest actual ink, including the full phrase underline or highlight.
+Record `above_gap = highest_timeline_ink_y − preceding_sentence_last_ink_y`. The whole intervening band must be clear;
+a local gap over the axis or a nominal container margin cannot pass while a figure rises into it elsewhere.
+
+Keep the existing clearances below the last visible ink, between timeline bands and to the frame bottom. Do not gain
+space above by sacrificing the lower gaps, readable type or safe zones. Recompose the sentence/art/whole bands if needed.
+Inspect the moving figure's highest pose and every reveal state, not just a settled still. Record the controlling
+bounds and the minimum gaps alongside the chosen scene-specific spacing; verify native encoded frames and final-size
+playback. The existing 48/64 px targets remain practical guides, not a universal margin above every timeline.
+
+Where paired timelines compare the same present anchor, label both **'Now'**, with the same font, case, weight and size.
+Align the Now ticks on one shared guide and give labels the same offset from their ticks. Inset this guide enough
+from the right safe edge to leave visible room for labels and the axis continuation. Keep the earlier event mark
+and its time label clearly to the left, with an evident horizontal gap from the Now marker/label at viewing size.
+Measure the gap using the nearest visible edges of the two groups, including label ink and strokes, not tick centres
+alone. Choose and record a deliberate gap appropriate to the composition; a barely positive gap is not sufficient.
+
+For the current annotated comparison, first move both Now anchors left together, then separate **'8:00 yesterday'**
+further from the second Now. Review the resulting horizontal and vertical balance together. This movement order and
+specific time label belong to that revision; other layouts inherit the consistency, inset and clear-gap principles,
+not an arbitrary coordinate, minimum distance or requirement that unrelated timelines share a present anchor.
+
 ## Add or change a scene safely
 
 1. Read the approved body script, the old/reference scene and its current cue words. Render the reference with `NO_HTML=all python3 build.py stills <SID> ...` only to identify content/timing that must survive.

@@ -1,6 +1,6 @@
 # The present and the past: December rebuild handover
 
-Decision cut-off: **9 December 2026, 20:16 Hong Kong Time (GMT+8)**. Read this before resuming this topic. The shortened script passed its first approval gate at 18:08:54; private visual revision 3 was delivered for review at 20:12, then received new feedback at 20:16. Isolated short04 visual revision 4 is **private WIP**, not accepted. Preserve the signed script, delivered v3/v2 and earlier review files. Obtain current visual approval before a full lesson render; acceptance and publication remain separate gates.
+Decision cut-off: **9 December 2026, 20:50 Hong Kong Time (GMT+8)**. Read this before resuming this topic. The shortened script passed its first approval gate at 18:08:54; private visual revision 4 was delivered after the 20:16 request and received new spacing/typography feedback at 20:50. Isolated short05 visual revision 5 is **private WIP**, not accepted. Preserve the signed script, delivered v4/v3/v2 and earlier review files. Obtain current visual approval before a full lesson render; acceptance and publication remain separate gates.
 
 ## Which version can I use?
 
@@ -12,7 +12,8 @@ Decision cut-off: **9 December 2026, 20:16 Hong Kong Time (GMT+8)**. Read this b
 | Horizontal Editorial sweep and five numbered effects | The 6.5-second ink-to-cream sweep was approved at 15:32. At 17:18, ‘All good’ accepted the revised five-effect reel including recoloured no. 8. | These are six available section treatments, **not** an approved sequence of cuts. Choose placements in the script according to what changes in the grammar. Do not replace the reusable Kayla library transition by default. |
 | Shortened script / private short03 review | Edited Word script approved at 18:08:54; narration and gallery authorised. Private gallery v1 and visual revision v2 were supplied for review. At 19:23 the v2 walker/cyclist were rejected. | Preserve the signed source and delivered files. Script approval is not gallery approval, programme acceptance or permission to publish. |
 | Private short03 visual revision 3 | The 37.133-second excerpt was delivered at 20:12 for visual review, not accepted. At 20:16, Ken requested nested suffix highlighting and more timeline breathing space at review time 16.20 seconds. | Preserve delivered v3 unchanged. Retain its unresolved naturalness limitation; technical motion checks are not teacher sign-off. This is distinct from the accepted B · Editorial Type v3 prototype. |
-| Isolated short04 visual revision 4 | Private WIP addressing the 20:16 annotation; implementation and current encoded QA are separate from this documentation update. | Keep the primary phrase underline, highlight its nested suffix and measure timeline-band clearance. Seek a new private visual review; no full lesson render, acceptance or release. |
+| Private short04 visual revision 4 | The checked 37.133-second excerpt was delivered for private review; its 20:25 record documents nested highlighting and lower timeline clearance. Ken requested further changes at 20:50. | Protect delivered v4 unchanged. Earlier encoded checks belong to v4, not v5; teacher acceptance remains outstanding. |
+| Isolated short05 visual revision 5 | Private WIP addressing the 20:50 request for upper breathing space, matched 'Now' labels, inset shared anchors and more separation from '8:00 yesterday'. | Apply the new composition criteria while retaining v4's lower gaps and approved wording/voice. Implementation, current encoded optical QA and teacher review remain separate; no full lesson render or release. |
 
 ## Requirements retained by the approved shortened script
 
@@ -57,6 +58,16 @@ timeline clearance from all visible content, especially the lowest labels, notes
 the reusable spacing targets and in-between-pose checks in `engine_and_design.md` and `qa_checklist.md`. This annotation
 requests a revision; it grants no visual acceptance or full-render/publication permission.
 
+At 20:50 Ken requested breathing space **above** the timelines, consistent 'Now' typography and a less right-heavy
+composition. In the current comparison move both Now anchors left together on their shared guide, then separate
+'8:00 yesterday' further from the second Now. Match the labels' font, case, weight and size and their offsets from
+the ticks. Leave an evident horizontal gap at viewing size. Check the full clear band across each timeline's occupied
+width from the preceding sentence's last ink, including underline, to the highest actual figure/mark. Preserve lower,
+inter-band and bottom gaps. **Aesthetics is an acceptance criterion**, not merely absence of overlap. Apply the reusable
+measurement/optical checks in `engine_and_design.md` and `qa_checklist.md`; choose spacing for this composition rather
+than fixed coordinates for all scenes. Protect v4 and earlier media. Revision 5 remains private WIP pending current
+encoded checks and visual review; this documentation update claims neither.
+
 ## Which section transitions survived review?
 
 The numbered IDs below are from [Spidy Intro](https://www.youtube.com/watch?v=WCcL67LS88Q), not times in another video. The private comparison used the actual keyed overlays at their native speed. Its four-second chapters start at 0, 4, 8, 12 and 16 seconds; those are review timings only. The cut frames below are **zero-based in the source overlay**, not in the whole reel.
@@ -78,8 +89,9 @@ Ken marked **5.31 seconds** in the first comparison (5.306833 s, decoded frame 1
 Consult the [December production index](https://github.com/ksloenglish/kslo-grammar-video/blob/main/reference/present_and_past/december_2026/INDEX.md) for file names, checksums, private recovery inputs, the decision chronology and source recipes. Do not reconstruct December by rendering the October default. If private media is unavailable, recover it from the owner’s working archive or originating task and verify hashes before use. Do not publish private preview binaries.
 
 Recover the approved shortened Word and current private short03 production records; verify hashes before editing.
-Do not rebuild from the superseded 34-row script or modify delivered v3/v2 in place. Work in isolated short04 revision 4;
-self-review nested emphasis, timeline bands and retained motion, then present a new private gallery/excerpt for visual approval. Stop before a
+Do not rebuild from the superseded 34-row script or modify delivered v4/v3/v2 in place. Work in isolated short05 revision 5;
+self-review full upper/lower timeline bands, matched inset Now anchors, time-label gaps and retained emphasis/motion,
+then present a new private gallery/excerpt for visual approval. Stop before a
 full lesson render. At final QA, audit **every** scene, including intermediate reveals, captions and metadata.
 Recalculate timings, regenerate audio stems and two independent transcripts, and run the normal listening, encoding
 and end-state checks. Deliver for review; log acceptance and publishing permission separately.

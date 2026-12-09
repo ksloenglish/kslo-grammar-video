@@ -115,6 +115,10 @@ frames with the links. Publish an accepted revision as the next release tag; nev
 - Give each timeline its own band. Measure clearance from all visible labels, notes and brackets, not the axis;
   target roughly ≥48 px between bands and ≥64 px to the frame bottom at 1080p where practical, including entrance poses
   (`engine_and_design.md`, `qa_checklist.md`).
+- Treat aesthetics as an acceptance criterion, not merely absence of overlap. Preserve a full clear band from the
+  preceding sentence's last ink/underline to the timeline's highest actual figure/mark without sacrificing lower gaps.
+  In paired comparisons, use matching 'Now' case, weight and size on one inset anchor guide; leave an evident horizontal
+  gap from earlier time labels. Choose spacing for the composition, not universal coordinates (`engine_and_design.md`).
 - Review actual character anatomy and gait: coherent neck/limbs, credible foot contact and knee/pedal cycles. Inspect
   the encoded motion at normal speed and enlarged; pixel movement alone never certifies believable movement
   (`qa_checklist.md`).

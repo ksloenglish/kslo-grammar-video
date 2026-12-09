@@ -167,3 +167,19 @@ revision request, not acceptance. V3 remains preserved; isolated short04 revisio
 
 This entry records documentation requirements only. Revision-4 implementation, encoded QA and teacher visual review
 remain separate gates; no full lesson render, media release or project-setting change forms part of this sync.
+
+## Private v4 feedback — 9 December 2026, 20:50 HKT
+
+Ken requested more breathing space above the timelines, consistent 'Now' typography, both Now anchors moved left,
+and greater separation between '8:00 yesterday' and Now on the second timeline. He explicitly made aesthetics a
+standing priority. Preserve delivered v4 and earlier files; short05 revision 5 is private WIP, not accepted or released.
+
+| Reported defect or risk | Prevention and required check |
+|---|---|
+| Space above a timeline looks cramped although its axis clears the sentence. | Inspect a full clear band across the occupied width from the preceding sentence's lowest ink, including underline/highlight, to the highest actual figure/mark. Include moving poses. Preserve lower/inter-band/bottom gaps rather than transferring crowding downward. |
+| 'Now' and 'NOW' differ, and the two anchors sit too far right. | Use 'Now' in matching font, case, weight and size with the same label offset; align paired markers on a shared inset guide. For this revision move both anchors left together. |
+| '8:00 yesterday' crowds Now on the second timeline. | After moving Now, separate the earlier event/time label further left. Measure nearest visible edges of the groups and require an evident horizontal gap at final viewing size, not only non-overlap. |
+| A collision-free arrangement is still visually unbalanced. | Treat aesthetics as an acceptance criterion. Review the whole composition's hierarchy, alignment and negative space; record native encoded and final-size optical checks. Use composition-specific spacing, not fixed coordinates for every layout. |
+
+This entry records standing requirements only. Revision-5 implementation, encoded optical QA and teacher review are
+separate gates. No user attachment or private review media is distributed by the documentation/skill sync.
