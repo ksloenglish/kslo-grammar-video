@@ -103,3 +103,9 @@ At 34.372803 s of v13 the teacher asked to move ‘bell rang’ towards the midd
 At 29.935877 s of v14, the bell had been centred on the screen but not on its coloured walking strip. Private v15 removes the separate ‘walking’ label from the first timeline only. The painted strip runs equally far on either side of the bell at x960 in the 1920 px picture. The walker crosses on the original spoken cue at 26.587 s and keeps the same stride through the explanation. The example sentence and the later two-action diagram are unchanged.
 
 Private preview: `short15/review/Kayla_timelines_in_motion_v15.mp4`, 1,622 frames (54.067 s), SHA-256 `645910a8a0a442fd4d2bfae2aebd2c733f1e9afd7a77770e81870e5b2ba0ab13`. See `short15/records/production_index.json` for the verified footage, frame 898, bilingual captions and implementation. This supersedes v14 for review, not for release. No full five-minute programme has been rendered. Teacher acceptance is pending.
+
+## 10 December 2026 — larger walker and shorter interval, private review 16
+
+At 29.700485 s of v15, Ken requested the scale of the previous walker, less colour on the timeline and an earlier start. V16 matches the 116 px walker from the preceding past-continuous example. The red path is 1,470 px wide and still centred on the bell. The first audible mention introduces the marker. The figure crosses it on the second ‘bell’ in ‘The bell rang once’ (32.487 s), then keeps walking until the diagram changes. The narration was not retimed.
+
+The 54.067 s private review is `short16/review/Kayla_timelines_in_motion_v16.mp4`, SHA-256 `1b57ebe6f2c11e84eafe12ee90024282ebbe1ae545c4a62d9c39756257e3a1ba`. The private `short16/records/production_index.json` identifies frame 891, the route calculation, motion and foot-contact checks, and bilingual captions. The shortened full lesson has not been rendered. Teacher acceptance remains pending.
