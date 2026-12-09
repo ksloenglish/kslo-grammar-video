@@ -40,3 +40,10 @@ Neither unaccepted lessons nor third-party overlays or derived reels are distrib
 Next working state: finish and review the **private isolated visual revision 3**, preserving the signed shortened script and delivered v2. Apply the one-line/capsule principles and topic-only monochrome timeline figures in the [handover](../../../skill/kslo-grammar-video/references/present_and_past_rebuild_2026-12.md). Seek current visual approval before a full lesson render. The whole programme must fit in five minutes; all five questions are spoken, in teaching order. Check all scenes for erroneous auxiliary + bare forms, including partial animation frames. No media release or upload forms part of this records update.
 
 **Latest private review record (9 December 2026, 20:11 HKT):** timeline excerpt v3 and its normal-speed travelling close-ups are now available for teacher review; see [production notes](NOTES.md). The previous “finish revision 3” instruction is superseded for this excerpt. No public media, new release or full-render approval.
+
+**Latest revision request (9 December 2026, 20:16 HKT):** the private v3 annotation at 16.20 seconds requests a
+contrasting fill highlight for nested suffix emphasis and more space below each timeline's visible content. Delivered
+v3 is preserved; isolated short04 revision 4 is **private WIP**, with implementation, encoded QA and teacher visual
+approval pending as separate gates. Apply the reusable rules in the [skill handover](../../../skill/kslo-grammar-video/references/present_and_past_rebuild_2026-12.md)
+and [QA checklist](../../../skill/kslo-grammar-video/references/qa_checklist.md). This text-only update publishes no review
+media and grants no full-render or release permission; project settings remain unchanged.

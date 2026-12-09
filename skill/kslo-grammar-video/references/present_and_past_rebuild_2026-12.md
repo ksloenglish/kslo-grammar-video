@@ -1,6 +1,6 @@
 # The present and the past: December rebuild handover
 
-Decision cut-off: **9 December 2026, 19:31 Hong Kong Time (GMT+8)**. Read this before resuming this topic. The shortened script passed its first approval gate at 18:08:54; isolated visual revision 3 is now **private WIP**, not a finished programme. Preserve the signed script, delivered v2 and earlier review files. Obtain current visual approval before a full lesson render; acceptance and publication remain separate gates.
+Decision cut-off: **9 December 2026, 20:16 Hong Kong Time (GMT+8)**. Read this before resuming this topic. The shortened script passed its first approval gate at 18:08:54; private visual revision 3 was delivered for review at 20:12, then received new feedback at 20:16. Isolated short04 visual revision 4 is **private WIP**, not accepted. Preserve the signed script, delivered v3/v2 and earlier review files. Obtain current visual approval before a full lesson render; acceptance and publication remain separate gates.
 
 ## Which version can I use?
 
@@ -11,7 +11,8 @@ Decision cut-off: **9 December 2026, 19:31 Hong Kong Time (GMT+8)**. Read this b
 | B · Editorial Type v3 | At 15:20 on 9 December, ‘This is good’ approved the 11-second comparison and the body design direction. | Use its type, colour and spacing as the model for this rebuild. A · Guided Diagram and C · Magnetic Type were not selected. The previously selected *slower* clean `-ed` letter-dock remains a useful motion reference. |
 | Horizontal Editorial sweep and five numbered effects | The 6.5-second ink-to-cream sweep was approved at 15:32. At 17:18, ‘All good’ accepted the revised five-effect reel including recoloured no. 8. | These are six available section treatments, **not** an approved sequence of cuts. Choose placements in the script according to what changes in the grammar. Do not replace the reusable Kayla library transition by default. |
 | Shortened script / private short03 review | Edited Word script approved at 18:08:54; narration and gallery authorised. Private gallery v1 and visual revision v2 were supplied for review. At 19:23 the v2 walker/cyclist were rejected. | Preserve the signed source and delivered files. Script approval is not gallery approval, programme acceptance or permission to publish. |
-| Isolated short03 visual revision 3 | In progress from 19:26; no finished revision-3 gallery, excerpt or programme is accepted. | Replace rejected figures and review actual anatomy/action. Keep all media private; no full lesson render or release. This is distinct from the accepted B · Editorial Type v3 prototype. |
+| Private short03 visual revision 3 | The 37.133-second excerpt was delivered at 20:12 for visual review, not accepted. At 20:16, Ken requested nested suffix highlighting and more timeline breathing space at review time 16.20 seconds. | Preserve delivered v3 unchanged. Retain its unresolved naturalness limitation; technical motion checks are not teacher sign-off. This is distinct from the accepted B · Editorial Type v3 prototype. |
+| Isolated short04 visual revision 4 | Private WIP addressing the 20:16 annotation; implementation and current encoded QA are separate from this documentation update. | Keep the primary phrase underline, highlight its nested suffix and measure timeline-band clearance. Seek a new private visual review; no full lesson render, acceptance or release. |
 
 ## Requirements retained by the approved shortened script
 
@@ -49,6 +50,13 @@ family; vary its density where needed so limbs remain distinct. Keep credible mo
 This changes those timeline figures only, not Kayla, the series palette or every illustration. Preserve v2 unchanged;
 revision 3 and its review media remain private WIP.
 
+At 20:16 Ken annotated the private v3 review at **16.20 seconds**: replace the second underline with highlighting and
+add breathing space below each timeline. Retain the primary whole-verb/phrase underline; give its nested inflectional
+suffix a contrasting fill highlight. Leave independent suffix marks without a parent underline unchanged. Measure
+timeline clearance from all visible content, especially the lowest labels, notes and brackets, not the axis. Apply
+the reusable spacing targets and in-between-pose checks in `engine_and_design.md` and `qa_checklist.md`. This annotation
+requests a revision; it grants no visual acceptance or full-render/publication permission.
+
 ## Which section transitions survived review?
 
 The numbered IDs below are from [Spidy Intro](https://www.youtube.com/watch?v=WCcL67LS88Q), not times in another video. The private comparison used the actual keyed overlays at their native speed. Its four-second chapters start at 0, 4, 8, 12 and 16 seconds; those are review timings only. The cut frames below are **zero-based in the source overlay**, not in the whole reel.
@@ -70,8 +78,8 @@ Ken marked **5.31 seconds** in the first comparison (5.306833 s, decoded frame 1
 Consult the [December production index](https://github.com/ksloenglish/kslo-grammar-video/blob/main/reference/present_and_past/december_2026/INDEX.md) for file names, checksums, private recovery inputs, the decision chronology and source recipes. Do not reconstruct December by rendering the October default. If private media is unavailable, recover it from the owner’s working archive or originating task and verify hashes before use. Do not publish private preview binaries.
 
 Recover the approved shortened Word and current private short03 production records; verify hashes before editing.
-Do not rebuild from the superseded 34-row script or modify delivered v2 in place. Finish and self-review the isolated
-revision-3 layouts and replacement motion; present a new private gallery/excerpt for visual approval. Stop before a
+Do not rebuild from the superseded 34-row script or modify delivered v3/v2 in place. Work in isolated short04 revision 4;
+self-review nested emphasis, timeline bands and retained motion, then present a new private gallery/excerpt for visual approval. Stop before a
 full lesson render. At final QA, audit **every** scene, including intermediate reveals, captions and metadata.
 Recalculate timings, regenerate audio stems and two independent transcripts, and run the normal listening, encoding
 and end-state checks. Deliver for review; log acceptance and publishing permission separately.

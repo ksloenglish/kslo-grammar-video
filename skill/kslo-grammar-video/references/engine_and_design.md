@@ -135,6 +135,29 @@ high-contrast text. Keep clear space between the capsule and the example's visib
 stretch the capsule across the full row or apply the treatment to unrelated text or ordinary timeline labels.
 Check the capsule's bounds, text contrast and separation at full resolution and final viewing size.
 
+## Nested suffix emphasis and timeline bands — 9 December 2026, 20:16 HKT
+
+Keep the primary underline beneath the whole verb or verb phrase. When an inflectional suffix inside that underlined
+span needs its own emphasis, replace the nested second underline with a contrasting fill highlight behind the suffix
+letters only. Keep the suffix attached, legible and morphologically correct throughout the reveal. Preserve the
+existing semantic palette and surrounding wording. Leave independent suffix marks with no parent underline unchanged;
+this rule does not remove all suffix underlines or highlight whole sentences.
+
+Give each timeline a separate band, including its axis, ticks, action marks, labels, notes, brackets and relevant
+illustration. Measure the union of their actually visible bounds after fonts load and transforms apply. The lowest
+visible label, note or bracket sets the bottom clearance when it extends below the axis. Do not measure from the axis
+or nominal container alone. Use visible ink for text; include stroke and fill extents for graphics.
+
+At native 1920×1080, target roughly ≥48 px of clear vertical space between neighbouring bands and ≥64 px from the
+lowest visible timeline content to the frame bottom, where practical. For other render sizes, scale these targets
+proportionally. Measure `next_band_top − previous_band_bottom` and `frame_height − lowest_band_bottom`. Apply any
+stricter panel/header/avatar safe-zone rules too. Reflow or move a whole band rather than shrinking readable type.
+
+Check the entrance, busiest state, stable hold and exit, including in-between entrance poses. Record the minimum gaps,
+the elements setting each bound, timestamps/frame indices and any justified exception in scene QA. Verify the actual
+encoded result at full resolution and final viewing size; a settled frame alone cannot pass this gate. Treat this as
+a reusable production/QA rule. Documentation sync does not certify an implementation or advance teacher approval.
+
 ## Add or change a scene safely
 
 1. Read the approved body script, the old/reference scene and its current cue words. Render the reference with `NO_HTML=all python3 build.py stills <SID> ...` only to identify content/timing that must survive.

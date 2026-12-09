@@ -53,3 +53,19 @@ full render, acceptance and permission to publish remain separate gates.
 The private review file `short03/review/Kayla_timelines_in_motion_v3.mp4` is 1,114 frames (37.133 s) at 1920 × 1080/30. SHA-256 `6af86ce74e25e7e4f42d9e7bf57ff32c1a90074407ddb08b632c54a505366e8a`. Its first 29.133 s preserve the three native-timed teaching excerpts and recorded voice; the last eight seconds show the replacement walker and cyclist enlarged at normal cadence, travelling rightwards against a fixed ground. Both use one ink. A measured deceleration and planted-foot settle replace the abrupt arrival; the endpoint marker sits below the feet. The rider’s shoulders and elbows absorb the pedal movement, with hands and feet held to their targets. A slight crease behind the far knee may be visible enlarged. The annotated sentence remains unboxed on one line under a tinted round-ended remark.
 
 Local recovery: `short03/records/production_index.json`, `web/`, `artwork/walk/actor.json`, `artwork/cycle/actor.json`, `qa/v3/render/travel_qa.json`, `qa/v3/encoded/checks.json`. The original signed Word, v2 gallery and v2 MP4 remain unchanged. The updated layout and movement review rules are in the shared skill. This private excerpt is **not** teacher acceptance, a new full-programme render or publication. The next gate is the teacher’s visual review.
+
+### 9 December 2026, 20:16 HKT — nested emphasis and timeline clearance
+
+Ken annotated the private v3 review at **16.20 seconds**: replace the second underline with highlighting and add
+breathing space below each timeline. Retain the primary whole-verb/phrase underline; highlight its nested inflectional
+suffix with a contrasting fill. Independent suffix marks without a parent underline stay unchanged.
+
+Measure each timeline band's complete visible bounds, including its lowest labels, notes and brackets. At 1080p,
+target roughly ≥48 px between bands and ≥64 px to the frame bottom where practical. Include in-between entrance poses,
+not only settled layouts. The shared skill records this as a reusable production/QA rule, with measurement and encoded
+verification gates.
+
+The delivered short03 v3 is preserved. Isolated short04 revision 4 is **private WIP**; this records-only sync does not
+certify its implementation, encoded QA or teacher acceptance. Visual approval, full render and publication remain
+separate gates. No screenshot, private review media or earlier version is changed or distributed here. Project settings
+are unchanged. Local documentation evidence: `short04/records/revision4/SKILL_SYNC.md`.

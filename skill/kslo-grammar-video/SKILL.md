@@ -110,6 +110,11 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   wrap by native-render width (`engine_and_design.md`).
 - Put a remark introducing the main example in a subtle, content-width, fully rounded capsule with dark legible text,
   inset padding and clear space before the unboxed sentence. Do not apply this decoration to unrelated elements.
+- Retain the primary whole-verb/phrase underline; use a contrasting fill highlight for a nested inflectional suffix,
+  never a second underline. Leave independent suffix marks without a parent underline unchanged.
+- Give each timeline its own band. Measure clearance from all visible labels, notes and brackets, not the axis;
+  target roughly ≥48 px between bands and ≥64 px to the frame bottom at 1080p where practical, including entrance poses
+  (`engine_and_design.md`, `qa_checklist.md`).
 - Review actual character anatomy and gait: coherent neck/limbs, credible foot contact and knee/pedal cycles. Inspect
   the encoded motion at normal speed and enlarged; pixel movement alone never certifies believable movement
   (`qa_checklist.md`).

@@ -153,3 +153,17 @@ standing prevention rules, not evidence that replacement media or the full lesso
 
 Preserve delivered v2, its sources, signed wording and voice. Keep revision-3 recovery and review media private;
 do not amend historical v2 or publish an unfinished programme as part of a skill sync.
+
+## Private v3 annotation — 9 December 2026, 20:16 HKT
+
+Ken's annotation at **16.20 seconds** of the private v3 review requested a highlight instead of the second underline
+and more breathing space below each timeline. Classify both as reusable production/QA rules; the annotation is a
+revision request, not acceptance. V3 remains preserved; isolated short04 revision 4 is private WIP.
+
+| Reported defect or risk | Prevention and required check |
+|---|---|
+| Nested suffix emphasis produces two underlines beneath the same verb/phrase. | Retain the primary whole-verb/phrase underline; replace only its nested inflectional suffix's second underline with a contrasting fill highlight. Keep the suffix attached and readable across reveals. Leave independent suffix marks without a parent underline unchanged. |
+| Timeline content crowds another band or the screen bottom; axis-based placement misses lower labels, notes or brackets. | Measure the complete visible band bounds, including in-between entrance poses. At 1080p target roughly ≥48 px between bands and ≥64 px to the frame bottom where practical. Record minimum gaps and controlling elements; verify the current encoded result at full resolution and final viewing size. See `engine_and_design.md` and `qa_checklist.md`. |
+
+This entry records documentation requirements only. Revision-4 implementation, encoded QA and teacher visual review
+remain separate gates; no full lesson render, media release or project-setting change forms part of this sync.
