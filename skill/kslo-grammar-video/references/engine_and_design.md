@@ -203,33 +203,47 @@ further from the second Now. Review the resulting horizontal and vertical balanc
 specific time label belong to that revision; other layouts inherit the consistency, inset and clear-gap principles,
 not an arbitrary coordinate, minimum distance or requirement that unrelated timelines share a present anchor.
 
-## Heading and contextual-example optical gaps — corrected 9 December 2026, 21:39:48 HKT
+## First-body-content and contextual-example optical gaps — guide approved 10 December 2026, 03:05 HKT
 
-Ken corrected the v6 heading interpretation: give 'Simple past · Finished' breathing room ABOVE the heading.
-Apply this to comparable mast-to-heading relationships. Retain the separate v6 tinted contextual-label-to-example
-correction. Measure the two optical gaps independently; the 21:20 heading-to-lower-divider interpretation is superseded.
+Ken made the padding ABOVE 'Simple past · Finished' in private v9 at **2.12008 s** the standard for comparable
+first-body-content layouts. Apply it explicitly to 'Today · In progress now' at **9.518316 s** and comparable future
+series situations. This refines the 9 December, 21:39:48 HKT upper-gap correction; the 21:20 heading-to-lower-divider
+interpretation remains superseded. Link the implementation and QA record to [standing requirement L19](requirements.md#layout-clarity-and-reading-time).
 
-Measure `mast_heading_gap = heading_top_visible_y − dark_mast_bottom_visible_y`.
-Use the dark mast's lower visible edge and the uppermost printed title extent, including the full heading, suffix
-and any highlight. Measure actual rendered bounds after fonts and transforms, not the title's line box or CSS margin.
-Increase this upper clear band relative to v6 and review the whole composition. Preserve a reasonable lower gap to
-the heading's following divider, without treating that gap as the request or blindly expanding it.
+At the supplied 1920×1080 reference, the header's last visible row is **y105** and the paper's first row is **y106**.
+The heading's first visible foreground row is **y147**. Rows y106–y146 are therefore **41 clear rows**. Use
+`first_body_clear_rows = first_foreground_top_y − first_paper_row_y`, giving `147 − 106 = 41`. The historical
+last-header-row-to-first-ink index difference is `147 − 105 = 42`; it includes an occupied endpoint and is not the
+clear-row count. Record both physical boundaries consistently; do not change the standard by an off-by-one conversion.
 
-For a tinted contextual label followed by its example, measure
+Measure to the **physical visible top edge** of the first foreground heading, including any suffix, highlight or
+stroke extending above its letters. When the title sits in the mast, use the **first context pill's exterior top**
+(complete visible tint/border), not the text inside it. Measure the rendered foreground after fonts and transforms.
+Calibrate the clear upper band to the 41-row guide; at another proportional 16:9 resolution use `41 × frame_height / 1080`
+and record raster rounding. Do not use CSS/font-box padding, padding inside the capsule or the capsule-to-example gap
+as a proxy. Inspect the full occupied span for intervening foreground content.
+
+Apply this guide only to comparable header/paper/first-body-content compositions. It is not a universal top margin
+for unrelated hero/title screens or ruled compositions. Keep the accepted B v3 example-to-divider reference separate.
+Preserve a reasonable gap below the heading and its following divider without blindly expanding that gap.
+
+Retain the independent v6 tinted contextual-label-to-example correction. For that relationship measure
 `context_example_gap = example_top_visible_ink_y − contextual_capsule_bottom_visible_y`.
 Use the capsule's complete visible tint/border extent, not just the label's text baseline; use the example's actual
 first visible ink/highlight extent. Retain the content-width rounded capsule, inset padding, dark legible text and
-unboxed example. Increase this clear gap independently of the mast-to-heading gap; retain the v6 correction.
+unboxed example. Increase this gap independently against its baseline; the 41-row upper-body guide does not set it.
 
 Measure after final fonts and transforms at native 1920×1080. For each applicable relationship, record baseline and
 revised visible bounds, gap in pixels, controlling elements and timestamp/frame index. Check entrance/reveal, busiest
-state, hold and exit; record the minimum gap when both elements are visible. Require deliberate breathing space at
-final viewing size, not merely positive non-overlap. No universal pixel target was specified for these two gaps.
+state, hold and exit; record the minimum gap when both elements are visible. Compare first-body clearance with the
+scaled guide; the independent capsule-to-example gap retains no universal pixel target. Require deliberate breathing
+space at final viewing size, not merely positive non-overlap.
 
 Preserve all v5 rules: full upper timeline bands, lower/inter-band/bottom clearances, matching inset 'Now' anchors,
 evident earlier-time separation, safe zones, readable type and whole-screen aesthetics. Recompose where needed;
 do not steal clearance from another relationship. Keep implementation and encoded optical QA pending until the
-current media owner supplies evidence. A documentation-only update neither renders nor accepts a revision.
+current media owner supplies evidence. This spacing approval does not accept the whole private v9 programme.
+Complete documentation validation and sync without waiting for media QA; do not render, upload or publish media.
 
 ## Arrowless continuous-action intervals — 9 December 2026, 21:48 HKT
 

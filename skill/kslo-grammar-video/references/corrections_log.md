@@ -264,3 +264,29 @@ correction and the 21:48 arrowless round-capped interval convention. Record this
 commit and sync the public skill package and private vault with the same guards. Leave topic INDEX/NOTES, scene
 files, media, historical releases and settings unchanged. Documentation completion and source delivery do not
 await installation or media QA; rendering, encoded checks, teacher acceptance and publication remain separate.
+
+## Private v9 spacing standard — 10 December 2026, 03:05 HKT
+
+Ken explicitly made the padding above 'Simple past · Finished' in private v9 at **2.12008 s** the guide for comparable
+first-body-content layouts. He explicitly included 'Today · In progress now' at **9.518316 s**. This refines the
+21:39:48 HKT upper-gap correction; the earlier heading-to-lower-divider interpretation remains superseded.
+
+The supplied 1920×1080 reference ends the header at row y105 and starts the paper at row y106. The first heading
+foreground appears at row y147, leaving **41 clear rows**, y106–y146. Measure the physical visible top of the first
+foreground heading, including highlight extents. If the title sits in the mast, measure to the first context pill's
+complete exterior top instead. Use `first_foreground_top_y − first_paper_row_y`; scale the 41-row guide proportionally
+at other resolutions. The last-header-row-to-first-ink index difference of 42 includes an occupied endpoint.
+
+Do not substitute font-box padding, capsule inset padding or capsule-to-example spacing. Calibrate comparable
+header/paper/first-body-content compositions only; unrelated hero/title and ruled compositions retain their own
+spacing. Keep the independent v6 capsule-to-example correction, reasonable lower heading gaps, v5 upper/lower/
+inter-band/bottom timeline clearances, matched inset 'Now' anchors, earlier-time separation, safe zones and readable
+type. Preserve teaching-point suffix scope, no double underline and arrowless round-capped action intervals.
+The active guide is [L19](requirements.md#layout-clarity-and-reading-time), with definitions in `engine_and_design.md`
+and separate media checks in `qa_checklist.md`.
+
+Record this documentation-only update at `short10/records/revision10/RULES.md`. Validate and sync the complete skill
+package in the public skill copy and the private vault through the vault script after checking local/remote divergence.
+Leave public production INDEX/NOTES, source, video, historical releases and account settings unchanged. Use no upload
+file tools and install no account skill. Documentation completion does not wait for media QA; this spacing decision
+approves the guide, not the whole private v9 programme, encoded QA or publication.

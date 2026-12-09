@@ -95,3 +95,21 @@ then present a new private gallery/excerpt for visual approval. Stop before a
 full lesson render. At final QA, audit **every** scene, including intermediate reveals, captions and metadata.
 Recalculate timings, regenerate audio stems and two independent transcripts, and run the normal listening, encoding
 and end-state checks. Deliver for review; log acceptance and publishing permission separately.
+
+## Private v9 first-body spacing guide — 10 December 2026, 03:05 HKT
+
+For comparable first-body-content layouts, use Ken's approved padding above 'Simple past · Finished' in private v9
+at **2.12008 s**. He explicitly included 'Today · In progress now' at **9.518316 s**. The supplied 1920×1080 reference
+has its last header row at y105, first paper row at y106 and first heading foreground at y147: **41 clear rows**.
+
+Measure to the physical visible top of the first foreground heading, including highlights. If the title is in the
+mast, use the first context pill's exterior top instead. Scale proportionally at other resolutions. Use the
+[standing L19 rule](requirements.md#layout-clarity-and-reading-time) and the clear-row convention in `engine_and_design.md`.
+Do not substitute font-box padding, capsule insets or capsule-to-example spacing. Unrelated hero/title and ruled
+compositions, including the accepted B v3 example-to-divider reference, keep their own spacing.
+
+Preserve all earlier upper/lower timeline bands, matching inset 'Now' anchors, earlier-time gaps, independent v6
+capsule-to-example clearance, reasonable lower heading gaps, safe zones and readable type. Retain scoped suffix
+emphasis and the arrowless round-capped action interval rule. This approval sets a spacing guide only; it neither
+accepts private v9 as a whole nor grants a full-render or publishing gate. Skill-only validation and backup do not
+wait for media QA or alter production records, source or media.

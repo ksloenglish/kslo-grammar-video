@@ -110,12 +110,16 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   wrap by native-render width (`engine_and_design.md`).
 - Put a remark introducing the main example in a subtle, content-width, fully rounded capsule with dark legible text,
   inset padding and clear space before the unboxed sentence. Do not apply this decoration to unrelated elements.
-- Measure and increase breathing room ABOVE 'Simple past · Finished' and comparable headings: from the dark mast's
-  lower visible edge to the uppermost printed title, including suffix/highlight extents. Preserve a reasonable gap
-  below the heading; do not blindly expand its lower divider gap. Keep the separate tinted contextual capsule-to-example
-  correction and measure each optical gap independently against its baseline. Preserve v5 timeline clearances and
-  readable type (`engine_and_design.md`, `qa_checklist.md`; Ken corrected the heading interpretation on
-  9 December 2026, 21:39:48 HKT; the 21:20 heading-to-divider interpretation is superseded).
+- Calibrate comparable first-body-content layouts to the padding ABOVE 'Simple past · Finished' in private v9
+  (2.12008 s), explicitly including 'Today · In progress now' (9.518316 s), per Ken's 10 December 2026, 03:05 HKT rule.
+  At 1920×1080 the header ends at row y105, paper starts y106 and the heading first appears y147: **41 clear rows**.
+  Measure to the physical visible top of the first foreground heading (including highlight extents), or the first
+  context pill's exterior when the title sits in the mast; scale proportionally at other resolutions. Do not substitute
+  font-box padding, capsule inset padding or capsule-to-example spacing. Keep unrelated hero/title and ruled
+  compositions separate. Preserve the lower heading gap, independent v6 capsule gap, v5 timeline clearances and readable
+  type; do not transfer crowding downward. See [L19](references/requirements.md#layout-clarity-and-reading-time) and the
+  visible-row measurement in `engine_and_design.md` / `qa_checklist.md`. The 21:39:48 HKT upper-gap correction remains;
+  the superseded 21:20 heading-to-lower-divider interpretation must not return.
 - Highlight or underline only inflectional suffixes directly taught in the current grammar point. Keep the plural
   '-s' in 'Two actions at the same time' plain; mark 'plays', 'walked' or 'walking' only where their suffix is taught.
   Keep headings, labels, incidental examples and quiz instructions plain by default. A future noun-plural lesson may
