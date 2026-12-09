@@ -143,3 +143,5 @@ The media owner must review actual replacement encoded 1× playback before and a
 time and through the action's end, at normal display size and enlarged. Quantitative velocity/cadence and planted-foot
 support checks supplement playback per `qa_checklist.md`. This documentation-only update changes no scene, media,
 public topic INDEX/NOTES, settings or account installation; replacement QA and acceptance remain pending.
+
+**Private v13 bell placement — 10 December 2026:** At **34.372803 s**, Ken requested 'bell rang' near the screen's middle; v13's grouped event was near the left quarter. Preserve the new centre-facing layout. Align the bell glyph, event dot and label to the same actual screen guide near the middle, with clear 'Past' and 'Now'. Maintain the original spoken crossing and steady stride. Accept the actual coordinate and version only after teacher review; v14 remains unverified and unaccepted. This is a topic-specific composition request, not a blanket rule to centre all events.
