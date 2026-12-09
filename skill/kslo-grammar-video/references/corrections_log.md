@@ -183,3 +183,20 @@ standing priority. Preserve delivered v4 and earlier files; short05 revision 5 i
 
 This entry records standing requirements only. Revision-5 implementation, encoded optical QA and teacher review are
 separate gates. No user attachment or private review media is distributed by the documentation/skill sync.
+
+## Private v5 feedback — 9 December 2026, 21:20 HKT
+
+Ken expressly confirmed both: more space from actual heading ink/highlight to its following divider, and more space
+between a tinted contextual label and its example. Apply each relationship wherever comparable. The request is not
+for an additional dark-masthead margin. Preserve every v5 timeline, Now-anchor, lower-clearance and aesthetic rule.
+
+Record two independent baseline/revised pixel measurements: `heading_divider_gap` from the heading's lowest visible
+ink/underline/highlight to the divider's top stroke edge, and `context_example_gap` from the capsule's bottom visible
+tint/border to the example's first visible ink/highlight. Use the measurement definitions in `engine_and_design.md`
+and the separate gates in `qa_checklist.md`. No universal pixel threshold was specified. Implementation, measurement
+results and encoded acceptance remain pending; this entry is a production rule, not a claim that v6 media passed.
+
+The environment reported removal of the managed skill at 21:20:45 HKT. Respect that removal: this authorised
+documentation correction updates version-tracked public/private source packages only. Do not restore the account
+skill or an absent `/home/ubuntu/skills/kslo-grammar-video`, deliver an installation card, generate/publish media,
+edit earlier versions or save project settings as part of this correction.

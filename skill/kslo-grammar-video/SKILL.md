@@ -110,6 +110,10 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   wrap by native-render width (`engine_and_design.md`).
 - Put a remark introducing the main example in a subtle, content-width, fully rounded capsule with dark legible text,
   inset padding and clear space before the unboxed sentence. Do not apply this decoration to unrelated elements.
+- Measure and increase two separate optical gaps wherever comparable: actual heading ink/highlight to the following
+  divider, and tinted contextual capsule to its example's first visible ink. Record each gap independently against
+  its baseline; preserve v5 timeline clearances and readable type. Do not substitute extra dark-masthead margin
+  (`engine_and_design.md`, `qa_checklist.md`; Ken confirmed both on 9 December 2026, 21:20 HKT).
 - Retain the primary whole-verb/phrase underline; use a contrasting fill highlight for a nested inflectional suffix,
   never a second underline. Leave independent suffix marks without a parent underline unchanged.
 - Give each timeline its own band. Measure clearance from all visible labels, notes and brackets, not the axis;

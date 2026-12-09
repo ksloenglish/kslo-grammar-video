@@ -187,6 +187,32 @@ further from the second Now. Review the resulting horizontal and vertical balanc
 specific time label belong to that revision; other layouts inherit the consistency, inset and clear-gap principles,
 not an arbitrary coordinate, minimum distance or requirement that unrelated timelines share a present anchor.
 
+## Heading and contextual-example optical gaps — 9 December 2026, 21:20 HKT
+
+Ken expressly confirmed both spacing changes. Apply them wherever the same relationships occur; measure them as
+two independent optical gaps. Do not reinterpret either as extra margin beneath or around the dark masthead.
+
+For a heading followed by a divider, measure `heading_divider_gap = divider_top_visible_y − heading_bottom_visible_y`.
+Use the heading's lowest actual ink, underline or highlight extent, whichever reaches furthest down. Include the
+divider's stroke thickness when locating its top visible edge. A heading line box, CSS margin or masthead edge is
+not the measurement boundary. Increase the clear gap relative to the corresponding baseline and review its balance.
+
+For a tinted contextual label followed by its example, measure
+`context_example_gap = example_top_visible_ink_y − contextual_capsule_bottom_visible_y`.
+Use the capsule's complete visible tint/border extent, not just the label's text baseline; use the example's actual
+first visible ink/highlight extent. Retain the content-width rounded capsule, inset padding, dark legible text and
+unboxed example. Increase this clear gap independently of the heading-to-divider gap.
+
+Measure after final fonts and transforms at native 1920×1080. For each applicable relationship, record baseline and
+revised visible bounds, gap in pixels, controlling elements and timestamp/frame index. Check entrance/reveal, busiest
+state, hold and exit; record the minimum gap when both elements are visible. Require deliberate breathing space at
+final viewing size, not merely positive non-overlap. No universal pixel target was specified for these two gaps.
+
+Preserve all v5 rules: full upper timeline bands, lower/inter-band/bottom clearances, matching inset 'Now' anchors,
+evident earlier-time separation, safe zones, readable type and whole-screen aesthetics. Recompose where needed;
+do not steal clearance from another relationship. Keep implementation and encoded optical QA pending until the
+current media owner supplies evidence. A documentation-only update neither renders nor accepts a revision.
+
 ## Add or change a scene safely
 
 1. Read the approved body script, the old/reference scene and its current cue words. Render the reference with `NO_HTML=all python3 build.py stills <SID> ...` only to identify content/timing that must survive.
