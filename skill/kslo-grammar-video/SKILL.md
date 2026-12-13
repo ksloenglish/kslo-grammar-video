@@ -163,6 +163,13 @@ frames with the links. Publish an accepted revision as the next release tag; nev
   'walking' normally. Keep canonical `-ing` on screen/in captions and the shared sentence unchanged. Do not extend
   this to `-ed`, rewrite old records or alter older publications. Listen for all three letters in the final mix;
   the earlier one-syllable v17 treatment is superseded (`voice_and_audio.md`, `qa_checklist.md`, December handover).
+- Encode Chromium/HTML motion frames from **lossless sRGB PNGs** with explicit full-range RGB → limited-range BT.709
+  conversion and BT.709 VUI tags (`engine_and_design.md`, `qa_checklist.md`). Never pipe full-range BT.601 Chromium
+  JPEGs into FFmpeg with bare BT.709 tags, which shifts Kayla's hair and UI colours across scene joins (v25 fix).
+- **Fresh-start HyperFrames option (13 Dec 2026):** when starting a topic from scratch or unifying intro, body and
+  outro in one motion system, HeyGen's open-source **HyperFrames** (HTML/CSS/JS deterministic renderer) may be used
+  while reusing Kayla's approved assets (Design A sprites, Laomedeia voice, transparent K S Lo logo, fonts, music/SFX,
+  licensed icons) and every standing pedagogy, pronunciation and QA gate.
 - Use no Unicode symbols missing from the fonts (glyph check). Use British spelling and single quotes.
 - ASR and automated video analysis do not prove pronunciation or layout. Look at full-resolution frames and listen in
   context.

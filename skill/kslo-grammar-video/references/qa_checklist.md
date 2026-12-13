@@ -177,3 +177,11 @@ ffmpeg -v info -sseof -0.7 -i output/Kayla_Grammar_Lab_The_present_and_the_past.
 - A key signal (question mark, tick, warning) must be a solid badge/token readable at a glance in a 960 px thumbnail.
 - Adjoining formula chips: zero visible gap at full resolution.
 - Every icon checked at full resolution for broken paths; prefer MIT catalogue badges.
+
+## Colour-matrix and cross-join palette continuity gate (added 10 Dec 2026)
+- [ ] **BT.709 lossless pipeline PASS:** verify HTML/Chromium frames are captured as lossless sRGB PNGs (never raw
+  BT.601 JPEGs) and explicitly converted to limited-range BT.709 (`ffprobe` shows `color_space=bt709`,
+  `color_primaries=bt709`, `color_transfer=bt709`, `color_range=tv`).
+- [ ] **Cross-join colour continuity PASS:** extract encoded frames immediately before and after every scene join
+  where Kayla or recurring UI swatches appear; verify hair, skin and brand palette match visually and numerically
+  (no warm/cool jump like the v24 BT.601 defect fixed in v25).

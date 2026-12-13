@@ -356,3 +356,31 @@ Leave `-ed` teaching, unrelated respellings, historical records and older public
 Run the reusable generator's `test_tts_pronunciation.py`; then require actual normal-speed final-mix listening
 for all three letters and clean joins. Functional text tests and ASR do not prove pronunciation.
 This documentation/generator update performs no media edits and leaves final listener QA with the media owner.
+
+## Quiz presentation, countdown ticks and single bell ding — 10 December 2026 (v19–v24)
+
+Across private reviews v19–v24 of *The present and the past*, Ken refined the quiz and section hand-off:
+- Placed Kayla enlarged with lip-sync at bottom-right of quiz screens and moved the countdown timer to top-right in
+  the question row.
+- Removed hyphens after `+` in suffix formulas (`watch + es`), highlighted `es`, and added spoken `-es` explanation.
+- Replaced generic small icons in teaching scenes with transparent-background illustrations where imagery aids meaning.
+- Selected #6 rising chevrons into and out of the ‘Five questions’ intro card (rights clearance still required before
+  any public publication of sourced overlays), paired with 3–2–1 countdown ticks and a single clean 0.70 s bell ding
+  (`ding.wav`, SHA-256 `2aab71c5f4e6067004542155d0464472e31e56575d5ea268f1d354cad6d08285`).
+- **Teacher approval:** private v24 quiz excerpt (`Kayla_quiz_v24.mp4`, SHA-256
+  `25fcced242e8f8a396ba721e29f50b16995ea85e0b1c0a69961e7528908b37b3`) accepted on 10 December 2026, 16:35:59 HKT.
+  Nothing published.
+
+## Kayla hair-colour shift across scene joins (BT.601 JPEG vs BT.709) — 10 December 2026 (v25)
+
+- **Defect:** Ken reported a visible shift in Kayla's hair colour between 8.66 s and 9.27 s in private v24.
+- **Root cause:** `v23/tools/native.py` captured full-range BT.601 JPEG frames from Chromium and piped them directly
+  into FFmpeg with `-colorspace bt709` metadata tags without converting the YUV matrix or range. That distorted
+  rendered hues on `13.mp4` and `Q1.mp4` relative to canonical sRGB sprites (no sprite or geometry change occurred).
+- **Fix:** Switched capture to lossless sRGB PNG frames and explicit FFmpeg RGB → limited-range BT.709 conversion
+  (`scale=in_range=full:out_color_matrix=bt709:out_range=tv,format=yuv420p` with matching BT.709 VUI tags) in
+  `v25/engine/native_colour_safe.py` and `v25/tools/build.py`.
+- **Verification & approval:** Private v25 (`Kayla_quiz_v25.mp4`, SHA-256
+  `d2d9d249e0fff226dd67016550b74dccee15dd5cb8e56abd9c61205bf0efebb4`) matched canonical Kayla hair colours across
+  joins with byte-identical audio to v24 (−16.25 LUFS, −1.92 dBTP, 739 frames). Accepted by Ken on 10 December 2026,
+  16:56:06 HKT. Prevention rule added to `engine_and_design.md` and `qa_checklist.md`. Nothing published.

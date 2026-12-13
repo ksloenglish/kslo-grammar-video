@@ -202,3 +202,30 @@ The media owner handles the authorised private revision and fresh normal-speed f
 all three letters and a clean join. This skill-only update changes no production INDEX/NOTES, project
 configuration, media or account installation. Text-map validation and sync do not await preview delivery
 or pass media/listener QA, teacher programme acceptance, full-render or publication gates.
+
+## Private v18–v25 approvals and HyperFrames fresh start — 10–13 December 2026
+
+- **10 December 2026, 07:43:33 HKT (v18 voice acceptance):** Ken accepted the v18 I–N–G voice take (`Kayla_ING_line_v18.wav`,
+  SHA-256 `7cf0087fff0e4f609ac94f2b993b237b28c5be8195b8d3147fea26b5498aa1c9`; private excerpt
+  `Kayla_timelines_in_motion_v18.mp4`, SHA-256 `51e7c1169bb85851a20d36c71d9aa38e9b8fa93451a054d3a9e039a90ca73776`).
+- **10 December 2026, 16:35:59 HKT (v24 quiz excerpt acceptance):** Ken accepted private v24 (`Kayla_quiz_v24.mp4`,
+  SHA-256 `25fcced242e8f8a396ba721e29f50b16995ea85e0b1c0a69961e7528908b37b3`): enlarged lip-synced Kayla bottom-right,
+  top-right countdown timer, 3–2–1 ticks, single 0.70 s bell `ding.wav` (SHA-256
+  `2aab71c5f4e6067004542155d0464472e31e56575d5ea268f1d354cad6d08285`), and #6 rising chevrons into/out of ‘Five questions’.
+- **10 December 2026, 16:56:06 HKT (v25 colour-safe fix acceptance):** After Ken flagged a Kayla hair-colour shift
+  between 8.66 s and 9.27 s in v24, root cause was traced to Chromium full-range BT.601 JPEGs tagged as BT.709 without
+  matrix conversion. Private v25 (`Kayla_quiz_v25.mp4`, SHA-256
+  `d2d9d249e0fff226dd67016550b74dccee15dd5cb8e56abd9c61205bf0efebb4`, audio byte-identical to v24 at −16.25 LUFS /
+  −1.92 dBTP) rebuilt frames via lossless sRGB PNG → explicit limited-range BT.709 (`native_colour_safe.py`) and was
+  accepted. All v18–v25 review media remain private; nothing was published.
+- **13 December 2026, 13:19–13:25 HKT (fresh start from scratch using HyperFrames):** Rather than continuing to patch
+  the mixed Seedance/body rebuild, Ken decided to redo *The present and the past* **from scratch using HyperFrames** in
+  a new chat within the Grammar Videos project:
+  - Ken will rewrite the script himself to make it even more concise.
+  - Intro, body and outro will be unified into one cohesive motion-graphics look with stronger kinetic typography and
+    visualisations.
+  - All rights-cleared reusable Kayla assets (6-frame lip-sync sprites, character expressions, transparent K S Lo logo,
+    Nunito/Fredoka fonts, music, SFX including `countdown_tick.wav` and approved `ding.wav`, MIT icon catalogue, voice
+    samples/library references and standing Neon Pop/pronunciation/QA specs) were packed into
+    `Kayla_reusable_assets_hyperframes_starter.zip` and attached to the new chat.
+  - Preserve all historical v1–v25 records and the October public release untouched; do not publish private review media.

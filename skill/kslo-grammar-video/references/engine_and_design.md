@@ -326,3 +326,31 @@ key = have/own, fork-knife = eating, film-slate = inside a film, globe-hemispher
 book-open-text = story, crown/heart = story details). Never hand-draw icons in SVG paths or use thin outline icons for
 an element the viewer must notice: use `badge()`. For a new icon, add the Phosphor SVGs to `design/phosphor*/`, rerun
 `build_icons.py`, then check the icon at full resolution.
+
+## Colour-safe HTML-to-MP4 encoding and HyperFrames option — 10–13 December 2026
+
+### Lossless sRGB PNG → limited-range BT.709 (mandatory)
+- Never feed Chromium JPEG screenshots (full-range BT.601 YUV) directly into FFmpeg while tagging `-colorspace bt709`.
+  That mismatch shifts Kayla's hair, skin and UI swatches at scene joins (diagnosed and fixed in private v25).
+- Capture **lossless sRGB PNG** frames and convert colour matrix explicitly in FFmpeg:
+  `-vf "scale=in_range=full:out_color_matrix=bt709:out_range=tv,format=yuv420p" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv`.
+- Reference implementation: `v25/engine/native_colour_safe.py` (archived in the reusable starter pack).
+
+### HyperFrames fresh-start path (13 December 2026)
+- For fresh builds from scratch — especially to unify intro, body and outro in one cohesive look with stronger kinetic
+  typography and visualisations — HeyGen's open-source **HyperFrames** (`https://hyperframes.heygen.com/`) may be used
+  as the deterministic HTML/CSS/JS-to-MP4/WebM renderer alongside Node.js, Chromium and FFmpeg.
+- Reuse the canonical Kayla assets: 6-frame lip-sync RGBA sprites (`kayla_smile_*`, `kayla_blink_*`), expression sheets,
+  transparent K S Lo English logo, Nunito/Fredoka fonts, music (`theme.wav`, `study_bed.wav`), SFX (including
+  `countdown_tick.wav` and the v24 approved 0.70 s `ding.wav`), and MIT Phosphor/Fluent icon catalogue.
+- All standing pedagogy, pronunciation (`I–N–G`), audio (−16 LUFS, black/silent ending) and visual QA gates apply unchanged.
+
+### Visual and quiz preferences confirmed in v20–v25
+- **Transparent illustrations over generic small icons:** where a visual prop helps teach a scene (e.g. stories vs plot
+  summaries), prefer a clean generated illustration with a transparent background that blends naturally with the canvas
+  rather than generic-looking small icons.
+- **Quiz layout & audio:** use numbered question headings (`Question 1`, etc.), place Kayla enlarged with lip-sync at
+  bottom-right, place the countdown timer at top-right in the question row, accompany 3–2–1 with `countdown_tick.wav`,
+  and follow with the single clean bell `ding.wav` when time is up.
+- **Plus-formula spelling:** when showing an addition formula with `+`, omit the hyphen before the suffix (e.g. `watch + es`,
+  not `watch + -es`), highlight `es`, and have Kayla explain aloud that we add `-es`.

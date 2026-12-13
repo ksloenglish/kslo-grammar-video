@@ -119,3 +119,21 @@ The past-only written formula was removed. The replacement is spoken while both 
 On 10 December 2026 Ken superseded the v17 single-syllable pronunciation. When naming the written ending, Kayla now says the three letter names I–N–G. The verified revision is `short18/review/Kayla_timelines_in_motion_v18.mp4` (SHA-256 `51e7c1169bb85851a20d36c71d9aa38e9b8fa93451a054d3a9e039a90ca73776`). The private recording, matching English and zh-HK captions and QA are indexed in `short18/records/production_index.json`. Private review only; no full-programme render or release.
 
 10 December 2026, 07:43 HKT — The teacher accepted the v18 I–N–G take. Preserve the selected recording (`Kayla_ING_line_v18.wav`, SHA-256 `7cf0087fff0e4f609ac94f2b993b237b28c5be8195b8d3147fea26b5498aa1c9`) when continuing from private v18. The lesson as a whole has not been accepted or released.
+
+## Private v19–v24: quiz layout, countdown ticks and single bell ding
+
+Across private reviews v19–v24 (10 December 2026), Ken refined the quiz presentation and section hand-off: enlarged lip-synced Kayla at bottom-right, countdown timer at top-right in the question row, `watch + es` formula without a hyphen after `+`, highlighted `es` with spoken `-es` explanation, 3–2–1 ticks (`audio/sfx/countdown_tick.wav`, SHA-256 `deec60c619df81e085fbe3ee00c2c8abc7015ed6be5251c3287ea7dcf03bfc23`), a single 0.70 s bell ding (`audio/sfx/ding.wav`, SHA-256 `2aab71c5f4e6067004542155d0464472e31e56575d5ea268f1d354cad6d08285`), and #6 rising chevrons into and out of ‘Five questions’ (rights clearance still required before any public use of sourced overlays).
+
+10 December 2026, 16:35:59 HKT — Ken accepted the private v24 quiz excerpt (`v24/review/Kayla_quiz_v24.mp4`, SHA-256 `25fcced242e8f8a396ba721e29f50b16995ea85e0b1c0a69961e7528908b37b3`). Private review only; no full-programme render or publication.
+
+## Private v25: colour-safe BT.709 encoding fix
+
+Ken flagged a shift in Kayla’s hair colour between 8.66 s and 9.27 s in private v24. Root cause was `v23/tools/native.py` feeding full-range BT.601 Chromium JPEGs into FFmpeg without colour-matrix conversion while tagging output BT.709. Private v25 rebuilt frames from lossless sRGB PNGs with explicit full-range RGB → limited-range BT.709 conversion (`engine/native_colour_safe.py`).
+
+10 December 2026, 16:56:06 HKT — Ken accepted private v25 (`v25/review/Kayla_quiz_v25.mp4`, SHA-256 `d2d9d249e0fff226dd67016550b74dccee15dd5cb8e56abd9c61205bf0efebb4`; 739 frames, 1920×1080/30, audio byte-identical to v24 at −16.25 LUFS / −1.92 dBTP). Private review only; nothing published.
+
+## 13 December 2026 — fresh rebuild from scratch with HyperFrames
+
+At 13:19–13:25 HKT on 13 December 2026, Ken decided to redo *The present and the past* from scratch in a new chat using HeyGen’s open-source **HyperFrames** framework (`https://hyperframes.heygen.com/`), rewriting the script himself to be more concise, unifying intro, body and outro into one cohesive visual system, and elevating kinetic typography and visualisations.
+
+All 132 rights-cleared reusable Kayla assets (transparent logos, Design A character expressions, 6 full-body RGBA lip-sync sprites in `sprites/lip_sync_frames/`, fonts, music, SFX including `countdown_tick.wav` and `ding.wav`, MIT icons, Laomedeia voice sample/library takes, reference clips and `native_colour_safe.py`) were packed into `Kayla_reusable_assets_hyperframes_starter.zip` (85.76 MB; SHA-256 `e958a13b42646d7ccab89cc292cc446352f194908a4cf46380a314100eb5a30d`) for the new chat. Private review MP4s and uncleared third-party transition overlays were excluded. Historical v1–v25 records and the October public release remain preserved untouched.
